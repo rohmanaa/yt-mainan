@@ -1,0 +1,17 @@
+{
+ "objects": 279,
+ "tris": 82430,
+ "quads": 37842,
+ "faces": 42682,
+ "boundary_edges": {},
+ "nonmanifold": {},
+ "loose_verts": 0,
+ "zero_faces": 0,
+ "unweighted": 0,
+ "floating": {},
+ "lod": {
+  "LOD0": 82430,
+  "LOD1": 48192,
+  "LOD2": 32496
+ }
+}

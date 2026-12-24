@@ -1,0 +1,17 @@
+{
+ "neutral_apose": {
+  "kaki L-R": 0,
+  "pahaR-panel": 0,
+  "pahaL-panel": 0
+ },
+ "squat": {
+  "kaki L-R": 0,
+  "pahaR-panel": 218,
+  "pahaL-panel": 0
+ },
+ "run": {
+  "kaki L-R": 0,
+  "pahaR-panel": 0,
+  "pahaL-panel": 0
+ }
+}
