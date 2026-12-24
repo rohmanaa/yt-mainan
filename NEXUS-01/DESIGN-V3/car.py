@@ -20,7 +20,7 @@ def section(x):
     zs=max(zs,za+.05);zf=max(zf,zs+.03)
     zr=max(float(ZR(x)),zd+.012);k=min(1,max(0,(zr-zd)/.3))
     yg=w*(.50+.08*k)
-    return np.array([(0,zb),(w*.60,zb),(w*.62,za),(w*.97,za),(w,(za+zs)/2),(w*.985,zs),
+    return np.array([(0,zb),(w*.60,zb),(w*.62,min(za,zd-.06)),(w*.97,za),(w,(za+zs)/2),(w*.985,zs),
       (w*.82,zf),(yg,zd),(yg*.80,zd+(zr-zd)*.72),(yg*.45,zd+(zr-zd)*.97),(0,zr)])
 NS=8
 def resample(c):
