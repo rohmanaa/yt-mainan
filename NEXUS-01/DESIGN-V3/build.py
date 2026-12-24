@@ -1,7 +1,7 @@
 import re,numpy as np,bpy,mathutils,math
 src=open('car.py').read().split('sc=trimesh.Scene()')[0]
 src=src.replace("RW,RA,ZW=.36,.43,.36","RW,RA,ZW=.40,.455,.40")
-det=(open('detail.py').read()+open('lamps.py').read()).replace("(2.19,.33)],top(.026),.015","(2.19,.33)],top(.026),.009").replace("'Wheel_'+nm,'red'","'Wheel_'+nm,'gold'").replace('.268,','.305,').replace('(.33,','(.37,').replace('.250,.275','.285,.312').replace('.09,.19','.10,.22').replace('.255,.01','.295,.01').replace('.258,.135','.295,.135').replace('.15,.125','.17,.128').replace('5)*2*np.pi/5','7)*2*np.pi/7')
+det=(open('detail.py').read()+open('lamps.py').read()+open('ref.py').read()).replace("(2.19,.33)],top(.026),.015","(2.19,.33)],top(.026),.009").replace("'Wheel_'+nm,'red'","'Wheel_'+nm,'gold'").replace('.268,','.305,').replace('(.33,','(.37,').replace('.250,.275','.285,.312').replace('.09,.19','.10,.22').replace('.255,.01','.295,.01').replace('.258,.135','.295,.135').replace('.15,.125','.17,.128')
 src=src.replace("exec(open('detail.py').read())","exec(det)")
 # closed wheel wells and floor
 src=src.replace("def build():","""for nm,(xw,yw) in WHEELS.items():

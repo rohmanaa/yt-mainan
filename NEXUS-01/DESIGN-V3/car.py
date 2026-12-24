@@ -55,7 +55,7 @@ def classify(x,k,side,z):
     # silver C-line
     c=-.62+.55*((z-.62)/.42)**2
     
-    if seg==7 and -1.45<x<.25: mat='silver'
+    
     if x<-.95 and x>-1.0+-.0 and False: pass
     # side intake
     if 3<=seg<=4 and -.92<x-(z-.4)*.5<-.66 and .27<z<.6: mat='carbon'
