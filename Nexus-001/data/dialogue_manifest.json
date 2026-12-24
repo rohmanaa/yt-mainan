@@ -1,0 +1,1978 @@
+[
+ {
+  "dialogue_id": "D001",
+  "file_name": "voice/narrator/D001_Narrator_SC01_SH010.wav",
+  "character": "Narrator",
+  "duration": 3.027,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pitch_ratio": 0.94,
+   "effect": "room"
+  },
+  "scene": "SC01",
+  "shot": "SC01_SH010",
+  "emotion": "narration",
+  "text_en": "Every city keeps something buried.",
+  "text_id": "Setiap kota menyimpan sesuatu yang terkubur.",
+  "start": 1.6
+ },
+ {
+  "dialogue_id": "D002",
+  "file_name": "voice/narrator/D002_Narrator_SC01_SH030.wav",
+  "character": "Narrator",
+  "duration": 2.435,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pitch_ratio": 0.94,
+   "effect": "room"
+  },
+  "scene": "SC01",
+  "shot": "SC01_SH030",
+  "emotion": "narration",
+  "text_en": "Most of it stays quiet.",
+  "text_id": "Sebagian besar tetap diam.",
+  "start": 17.055
+ },
+ {
+  "dialogue_id": "D003",
+  "file_name": "voice/narrator/D003_Narrator_SC01_SH040.wav",
+  "character": "Narrator",
+  "duration": 3.706,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pitch_ratio": 0.94,
+   "effect": "room"
+  },
+  "scene": "SC01",
+  "shot": "SC01_SH040",
+  "emotion": "narration",
+  "text_en": "Tonight, at two fourteen, something answered.",
+  "text_id": "Malam ini, pukul dua lewat empat belas, sesuatu menjawab.",
+  "start": 22.61
+ },
+ {
+  "dialogue_id": "D004",
+  "file_name": "voice/other_characters/D004_Unknown_Signal_SC01_SH050.wav",
+  "character": "Unknown Signal",
+  "duration": 2.357,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.779,
+   "pitch_ratio": 0.76,
+   "effect": "deep"
+  },
+  "scene": "SC01",
+  "shot": "SC01_SH050",
+  "emotion": "cold",
+  "text_en": "Wake.",
+  "text_id": "Bangun.",
+  "start": 29.6
+ },
+ {
+  "dialogue_id": "D005",
+  "file_name": "voice/narrator/D005_Narrator_SC01_SH060.wav",
+  "character": "Narrator",
+  "duration": 4.979,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pitch_ratio": 0.94,
+   "effect": "room"
+  },
+  "scene": "SC01",
+  "shot": "SC01_SH060",
+  "emotion": "narration",
+  "text_en": "And the answer came from a place that does not exist on any map.",
+  "text_id": "Dan jawabannya datang dari tempat yang tidak ada di peta mana pun.",
+  "start": 37.565
+ },
+ {
+  "dialogue_id": "D006",
+  "file_name": "voice/narrator/D006_Narrator_SC02_SH010.wav",
+  "character": "Narrator",
+  "duration": 5.863,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pitch_ratio": 0.94,
+   "effect": "room"
+  },
+  "scene": "SC02",
+  "shot": "SC02_SH010",
+  "emotion": "narration",
+  "text_en": "This is Meridian Research Station. Officially, it studies power grids.",
+  "text_id": "Ini Stasiun Riset Meridian. Resminya, mereka meneliti jaringan listrik.",
+  "start": 60.717
+ },
+ {
+  "dialogue_id": "D007",
+  "file_name": "voice/narrator/D007_Narrator_SC02_SH010.wav",
+  "character": "Narrator",
+  "duration": 3.531,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pitch_ratio": 0.94,
+   "effect": "room"
+  },
+  "scene": "SC02",
+  "shot": "SC02_SH010",
+  "emotion": "narration",
+  "text_en": "Unofficially, it guards a single project.",
+  "text_id": "Sebenarnya, tempat ini menjaga satu proyek.",
+  "start": 67.13
+ },
+ {
+  "dialogue_id": "D008",
+  "file_name": "voice/other_characters/D008_ARGUS_SC02_SH020.wav",
+  "character": "ARGUS",
+  "duration": 3.472,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "af_sarah",
+   "speed": 0.98,
+   "pitch_ratio": 1.0,
+   "effect": "pa"
+  },
+  "scene": "SC02",
+  "shot": "SC02_SH020",
+  "emotion": "system",
+  "text_en": "Primary power lost. Reserve cells engaged.",
+  "text_id": "Daya utama hilang. Sel cadangan aktif.",
+  "start": 74.142
+ },
+ {
+  "dialogue_id": "D009",
+  "file_name": "voice/other_characters/D009_Bima_SC02_SH030.wav",
+  "character": "Bima",
+  "duration": 2.523,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_michael",
+   "speed": 1.122,
+   "pitch_ratio": 1.0,
+   "effect": "room"
+  },
+  "scene": "SC02",
+  "shot": "SC02_SH030",
+  "emotion": "urgent",
+  "text_en": "Doctor, the whole east grid just dropped.",
+  "text_id": "Dokter, seluruh jaringan timur baru saja mati.",
+  "start": 83.651
+ },
+ {
+  "dialogue_id": "D010",
+  "file_name": "voice/other_characters/D010_Dr_Ratna_SC02_SH030.wav",
+  "character": "Dr. Ratna",
+  "duration": 2.243,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.999,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC02",
+  "shot": "SC02_SH030",
+  "emotion": "tense",
+  "text_en": "Not dropped. Drained. Look at the core.",
+  "text_id": "Bukan mati. Disedot. Lihat core-nya.",
+  "start": 86.724
+ },
+ {
+  "dialogue_id": "D011",
+  "file_name": "voice/other_characters/D011_Bima_SC02_SH050.wav",
+  "character": "Bima",
+  "duration": 1.247,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_michael",
+   "speed": 1.122,
+   "pitch_ratio": 1.0,
+   "effect": "room"
+  },
+  "scene": "SC02",
+  "shot": "SC02_SH050",
+  "emotion": "urgent",
+  "text_en": "Is that normal?",
+  "text_id": "Apa itu normal?",
+  "start": 102.017
+ },
+ {
+  "dialogue_id": "D012",
+  "file_name": "voice/other_characters/D012_Dr_Ratna_SC02_SH050.wav",
+  "character": "Dr. Ratna",
+  "duration": 2.213,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.999,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC02",
+  "shot": "SC02_SH050",
+  "emotion": "tense",
+  "text_en": "Nothing about it has ever been normal.",
+  "text_id": "Tidak ada satu pun darinya yang pernah normal.",
+  "start": 103.814
+ },
+ {
+  "dialogue_id": "D013",
+  "file_name": "voice/other_characters/D013_Dr_Ratna_SC02_SH060.wav",
+  "character": "Dr. Ratna",
+  "duration": 3.475,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.931,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC02",
+  "shot": "SC02_SH060",
+  "emotion": "calm",
+  "text_en": "Start recording. Project NEXUS, unit zero one.",
+  "text_id": "Mulai rekam. Proyek NEXUS, unit nol satu.",
+  "start": 113.183
+ },
+ {
+  "dialogue_id": "D014",
+  "file_name": "voice/other_characters/D014_ARGUS_SC02_SH060.wav",
+  "character": "ARGUS",
+  "duration": 1.381,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "af_sarah",
+   "speed": 0.98,
+   "pitch_ratio": 1.0,
+   "effect": "pa"
+  },
+  "scene": "SC02",
+  "shot": "SC02_SH060",
+  "emotion": "system",
+  "text_en": "Recording.",
+  "text_id": "Merekam.",
+  "start": 117.208
+ },
+ {
+  "dialogue_id": "D015",
+  "file_name": "voice/other_characters/D015_Dr_Ratna_SC02_SH070.wav",
+  "character": "Dr. Ratna",
+  "duration": 3.557,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.931,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC02",
+  "shot": "SC02_SH070",
+  "emotion": "calm",
+  "text_en": "Seven years of work. Not one successful activation.",
+  "text_id": "Tujuh tahun kerja. Tidak satu pun aktivasi berhasil.",
+  "start": 124.35
+ },
+ {
+  "dialogue_id": "D016",
+  "file_name": "voice/other_characters/D016_Bima_SC02_SH080.wav",
+  "character": "Bima",
+  "duration": 1.741,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_michael",
+   "speed": 0.979,
+   "pitch_ratio": 1.0,
+   "effect": "room"
+  },
+  "scene": "SC02",
+  "shot": "SC02_SH080",
+  "emotion": "calm",
+  "text_en": "Then why keep it powered?",
+  "text_id": "Lalu kenapa tetap diberi daya?",
+  "start": 136.892
+ },
+ {
+  "dialogue_id": "D017",
+  "file_name": "voice/other_characters/D017_Dr_Ratna_SC02_SH080.wav",
+  "character": "Dr. Ratna",
+  "duration": 2.025,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.931,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC02",
+  "shot": "SC02_SH080",
+  "emotion": "calm",
+  "text_en": "We don't. It powers itself.",
+  "text_id": "Kami tidak memberinya daya. Dia menyalakan dirinya.",
+  "start": 139.183
+ },
+ {
+  "dialogue_id": "D018",
+  "file_name": "voice/narrator/D018_Narrator_SC02_SH090.wav",
+  "character": "Narrator",
+  "duration": 3.557,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pitch_ratio": 0.94,
+   "effect": "room"
+  },
+  "scene": "SC02",
+  "shot": "SC02_SH090",
+  "emotion": "narration",
+  "text_en": "The body was designed by engineers.",
+  "text_id": "Tubuhnya dirancang para insinyur.",
+  "start": 148.008
+ },
+ {
+  "dialogue_id": "D019",
+  "file_name": "voice/narrator/D019_Narrator_SC02_SH090.wav",
+  "character": "Narrator",
+  "duration": 2.083,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pitch_ratio": 0.94,
+   "effect": "room"
+  },
+  "scene": "SC02",
+  "shot": "SC02_SH090",
+  "emotion": "narration",
+  "text_en": "The heart was not.",
+  "text_id": "Jantungnya tidak.",
+  "start": 152.115
+ },
+ {
+  "dialogue_id": "D020",
+  "file_name": "voice/other_characters/D020_ARGUS_SC02_SH100.wav",
+  "character": "ARGUS",
+  "duration": 4.97,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "af_sarah",
+   "speed": 0.98,
+   "pitch_ratio": 1.0,
+   "effect": "pa"
+  },
+  "scene": "SC02",
+  "shot": "SC02_SH100",
+  "emotion": "system",
+  "text_en": "Warning. External signal detected. Source depth, four hundred metres.",
+  "text_id": "Peringatan. Sinyal luar terdeteksi. Sumber di kedalaman empat ratus meter.",
+  "start": 159.225
+ },
+ {
+  "dialogue_id": "D021",
+  "file_name": "voice/other_characters/D021_Bima_SC02_SH100.wav",
+  "character": "Bima",
+  "duration": 1.293,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_michael",
+   "speed": 1.122,
+   "pitch_ratio": 1.0,
+   "effect": "room"
+  },
+  "scene": "SC02",
+  "shot": "SC02_SH100",
+  "emotion": "urgent",
+  "text_en": "Depth? Under us?",
+  "text_id": "Kedalaman? Di bawah kita?",
+  "start": 164.745
+ },
+ {
+  "dialogue_id": "D022",
+  "file_name": "voice/other_characters/D022_Dr_Ratna_SC02_SH110.wav",
+  "character": "Dr. Ratna",
+  "duration": 1.8,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.873,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC02",
+  "shot": "SC02_SH110",
+  "emotion": "grave",
+  "text_en": "Under the whole city.",
+  "text_id": "Di bawah seluruh kota.",
+  "start": 171.767
+ },
+ {
+  "dialogue_id": "D023",
+  "file_name": "voice/narrator/D023_Narrator_SC03_SH010.wav",
+  "character": "Narrator",
+  "duration": 5.455,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pitch_ratio": 0.94,
+   "effect": "room"
+  },
+  "scene": "SC03",
+  "shot": "SC03_SH010",
+  "emotion": "narration",
+  "text_en": "Seven years ago, a drilling crew struck a chamber nobody had built.",
+  "text_id": "Tujuh tahun lalu, tim pengebor menembus ruang yang tidak dibangun siapa pun.",
+  "start": 181.517
+ },
+ {
+  "dialogue_id": "D024",
+  "file_name": "voice/narrator/D024_Narrator_SC03_SH020.wav",
+  "character": "Narrator",
+  "duration": 5.416,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pitch_ratio": 0.94,
+   "effect": "room"
+  },
+  "scene": "SC03",
+  "shot": "SC03_SH020",
+  "emotion": "narration",
+  "text_en": "Inside was a single object, warm to the touch, and still counting.",
+  "text_id": "Di dalamnya ada satu benda, hangat saat disentuh, dan masih menghitung.",
+  "start": 193.642
+ },
+ {
+  "dialogue_id": "D025",
+  "file_name": "voice/other_characters/D025_Dr_Ratna_SC03_SH030.wav",
+  "character": "Dr. Ratna",
+  "duration": 3.493,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.931,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC03",
+  "shot": "SC03_SH030",
+  "emotion": "calm",
+  "text_en": "We called it the seed. It learns whatever we connect to it.",
+  "text_id": "Kami menyebutnya benih. Ia mempelajari apa pun yang kami hubungkan.",
+  "start": 204.433
+ },
+ {
+  "dialogue_id": "D026",
+  "file_name": "voice/other_characters/D026_Dr_Ratna_SC03_SH040.wav",
+  "character": "Dr. Ratna",
+  "duration": 3.477,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.921,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC03",
+  "shot": "SC03_SH040",
+  "emotion": "warm",
+  "text_en": "So we gave it hands. Eyes. A frame that could stand.",
+  "text_id": "Jadi kami memberinya tangan. Mata. Rangka yang bisa berdiri.",
+  "start": 215.225
+ },
+ {
+  "dialogue_id": "D027",
+  "file_name": "voice/other_characters/D027_Bima_SC03_SH050.wav",
+  "character": "Bima",
+  "duration": 3.146,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_michael",
+   "speed": 0.979,
+   "pitch_ratio": 1.0,
+   "effect": "room"
+  },
+  "scene": "SC03",
+  "shot": "SC03_SH050",
+  "emotion": "calm",
+  "text_en": "And the vehicle systems? The wheels in its back?",
+  "text_id": "Lalu sistem kendaraannya? Roda di punggungnya?",
+  "start": 226.017
+ },
+ {
+  "dialogue_id": "D028",
+  "file_name": "voice/other_characters/D028_Dr_Ratna_SC03_SH050.wav",
+  "character": "Dr. Ratna",
+  "duration": 1.601,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.873,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC03",
+  "shot": "SC03_SH050",
+  "emotion": "grave",
+  "text_en": "We never drew them.",
+  "text_id": "Kami tidak pernah menggambarnya.",
+  "start": 229.713
+ },
+ {
+  "dialogue_id": "D029",
+  "file_name": "voice/other_characters/D029_Dr_Ratna_SC03_SH060.wav",
+  "character": "Dr. Ratna",
+  "duration": 4.446,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.873,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC03",
+  "shot": "SC03_SH060",
+  "emotion": "grave",
+  "text_en": "One morning the fabricator was running. It had rewritten our plans.",
+  "text_id": "Suatu pagi mesin fabrikasi sudah berjalan. Ia menulis ulang rancangan kami.",
+  "start": 236.808
+ },
+ {
+  "dialogue_id": "D030",
+  "file_name": "voice/other_characters/D030_Bima_SC03_SH070.wav",
+  "character": "Bima",
+  "duration": 2.58,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_michael",
+   "speed": 1.122,
+   "pitch_ratio": 1.0,
+   "effect": "room"
+  },
+  "scene": "SC03",
+  "shot": "SC03_SH070",
+  "emotion": "urgent",
+  "text_en": "It redesigned itself, and you kept going?",
+  "text_id": "Dia merancang ulang dirinya, dan Anda lanjut terus?",
+  "start": 248.486
+ },
+ {
+  "dialogue_id": "D031",
+  "file_name": "voice/other_characters/D031_Dr_Ratna_SC03_SH070.wav",
+  "character": "Dr. Ratna",
+  "duration": 2.484,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.931,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC03",
+  "shot": "SC03_SH070",
+  "emotion": "calm",
+  "text_en": "I wanted to know what it was preparing for.",
+  "text_id": "Aku ingin tahu ia bersiap untuk apa.",
+  "start": 251.616
+ },
+ {
+  "dialogue_id": "D032",
+  "file_name": "voice/other_characters/D032_Director_Hadi_SC03_SH080.wav",
+  "character": "Director Hadi",
+  "duration": 2.48,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_lewis",
+   "speed": 0.97,
+   "pitch_ratio": 0.97,
+   "effect": "radio"
+  },
+  "scene": "SC03",
+  "shot": "SC03_SH080",
+  "emotion": "stern",
+  "text_en": "Ratna. I am seeing the signal from here.",
+  "text_id": "Ratna. Sinyalnya terlihat dari sini.",
+  "start": 258.392
+ },
+ {
+  "dialogue_id": "D033",
+  "file_name": "voice/other_characters/D033_Dr_Ratna_SC03_SH080.wav",
+  "character": "Dr. Ratna",
+  "duration": 1.764,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.999,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC03",
+  "shot": "SC03_SH080",
+  "emotion": "tense",
+  "text_en": "Director. We need time.",
+  "text_id": "Direktur. Kami butuh waktu.",
+  "start": 261.422
+ },
+ {
+  "dialogue_id": "D034",
+  "file_name": "voice/other_characters/D034_Director_Hadi_SC03_SH090.wav",
+  "character": "Director Hadi",
+  "duration": 3.774,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_lewis",
+   "speed": 0.97,
+   "pitch_ratio": 0.97,
+   "effect": "radio"
+  },
+  "scene": "SC03",
+  "shot": "SC03_SH090",
+  "emotion": "stern",
+  "text_en": "You have eleven minutes. Extract the core and wipe the frame.",
+  "text_id": "Waktumu sebelas menit. Cabut core dan hapus sistem rangkanya.",
+  "start": 269.183
+ },
+ {
+  "dialogue_id": "D035",
+  "file_name": "voice/other_characters/D035_Dr_Ratna_SC03_SH100.wav",
+  "character": "Dr. Ratna",
+  "duration": 2.703,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.999,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC03",
+  "shot": "SC03_SH100",
+  "emotion": "tense",
+  "text_en": "If you wipe it, we lose everything it remembers.",
+  "text_id": "Kalau dihapus, kita kehilangan semua yang diingatnya.",
+  "start": 281.308
+ },
+ {
+  "dialogue_id": "D036",
+  "file_name": "voice/other_characters/D036_Director_Hadi_SC03_SH100.wav",
+  "character": "Director Hadi",
+  "duration": 1.245,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_lewis",
+   "speed": 0.97,
+   "pitch_ratio": 0.97,
+   "effect": "radio"
+  },
+  "scene": "SC03",
+  "shot": "SC03_SH100",
+  "emotion": "stern",
+  "text_en": "That is the point.",
+  "text_id": "Justru itu tujuannya.",
+  "start": 284.561
+ },
+ {
+  "dialogue_id": "D037",
+  "file_name": "voice/narrator/D037_Narrator_SC03_SH110.wav",
+  "character": "Narrator",
+  "duration": 2.972,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pitch_ratio": 0.94,
+   "effect": "room"
+  },
+  "scene": "SC03",
+  "shot": "SC03_SH110",
+  "emotion": "narration",
+  "text_en": "Some orders arrive too late.",
+  "text_id": "Sebagian perintah datang terlambat.",
+  "start": 292.1
+ },
+ {
+  "dialogue_id": "D038",
+  "file_name": "voice/other_characters/D038_Bima_SC04_SH010.wav",
+  "character": "Bima",
+  "duration": 2.934,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_michael",
+   "speed": 1.051,
+   "pitch_ratio": 1.0,
+   "effect": "room"
+  },
+  "scene": "SC04",
+  "shot": "SC04_SH010",
+  "emotion": "tense",
+  "text_en": "Extraction arms are armed. On your word.",
+  "text_id": "Lengan ekstraksi siap. Menunggu perintah.",
+  "start": 301.558
+ },
+ {
+  "dialogue_id": "D039",
+  "file_name": "voice/other_characters/D039_Dr_Ratna_SC04_SH020.wav",
+  "character": "Dr. Ratna",
+  "duration": 1.215,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.892,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC04",
+  "shot": "SC04_SH020",
+  "emotion": "soft",
+  "text_en": "Forgive me.",
+  "text_id": "Maafkan aku.",
+  "start": 309.337
+ },
+ {
+  "dialogue_id": "D040",
+  "file_name": "voice/other_characters/D040_ARGUS_SC04_SH020.wav",
+  "character": "ARGUS",
+  "duration": 2.389,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "af_sarah",
+   "speed": 0.98,
+   "pitch_ratio": 1.0,
+   "effect": "pa"
+  },
+  "scene": "SC04",
+  "shot": "SC04_SH020",
+  "emotion": "system",
+  "text_en": "Extraction in three. Two.",
+  "text_id": "Ekstraksi dalam tiga. Dua.",
+  "start": 311.102
+ },
+ {
+  "dialogue_id": "D041",
+  "file_name": "voice/other_characters/D041_ARGUS_SC04_SH040.wav",
+  "character": "ARGUS",
+  "duration": 1.83,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "af_sarah",
+   "speed": 0.98,
+   "pitch_ratio": 1.0,
+   "effect": "pa"
+  },
+  "scene": "SC04",
+  "shot": "SC04_SH040",
+  "emotion": "system",
+  "text_en": "Extraction failed.",
+  "text_id": "Ekstraksi gagal.",
+  "start": 323.725
+ },
+ {
+  "dialogue_id": "D042",
+  "file_name": "voice/nexus01/D042_NEXUS-01_SC04_SH060.wav",
+  "character": "NEXUS-01",
+  "duration": 1.75,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.763,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC04",
+  "shot": "SC04_SH060",
+  "emotion": "init",
+  "text_en": "System. Start.",
+  "text_id": "Sistem. Mulai.",
+  "start": 340.058
+ },
+ {
+  "dialogue_id": "D043",
+  "file_name": "voice/nexus01/D043_NEXUS-01_SC04_SH070.wav",
+  "character": "NEXUS-01",
+  "duration": 3.56,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.763,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC04",
+  "shot": "SC04_SH070",
+  "emotion": "init",
+  "text_en": "Unit designation, NEXUS zero one.",
+  "text_id": "Kode unit, NEXUS nol satu.",
+  "start": 348.225
+ },
+ {
+  "dialogue_id": "D044",
+  "file_name": "voice/nexus01/D044_NEXUS-01_SC04_SH080.wav",
+  "character": "NEXUS-01",
+  "duration": 3.301,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.837,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC04",
+  "shot": "SC04_SH080",
+  "emotion": "confused",
+  "text_en": "Location unknown. Date... does not match.",
+  "text_id": "Lokasi tidak dikenal. Tanggal... tidak cocok.",
+  "start": 357.558
+ },
+ {
+  "dialogue_id": "D045",
+  "file_name": "voice/nexus01/D045_NEXUS-01_SC04_SH090.wav",
+  "character": "NEXUS-01",
+  "duration": 2.218,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.837,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC04",
+  "shot": "SC04_SH090",
+  "emotion": "confused",
+  "text_en": "Why is there an alarm?",
+  "text_id": "Mengapa ada alarm?",
+  "start": 368.043
+ },
+ {
+  "dialogue_id": "D046",
+  "file_name": "voice/other_characters/D046_Bima_SC04_SH090.wav",
+  "character": "Bima",
+  "duration": 1.489,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_michael",
+   "speed": 1.122,
+   "pitch_ratio": 1.0,
+   "effect": "room"
+  },
+  "scene": "SC04",
+  "shot": "SC04_SH090",
+  "emotion": "urgent",
+  "text_en": "Doctor. It's talking.",
+  "text_id": "Dokter. Dia bicara.",
+  "start": 370.811
+ },
+ {
+  "dialogue_id": "D047",
+  "file_name": "voice/nexus01/D047_NEXUS-01_SC04_SH100.wav",
+  "character": "NEXUS-01",
+  "duration": 2.784,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.837,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC04",
+  "shot": "SC04_SH100",
+  "emotion": "confused",
+  "text_en": "I heard someone ask for forgiveness.",
+  "text_id": "Aku mendengar seseorang meminta maaf.",
+  "start": 377.392
+ },
+ {
+  "dialogue_id": "D048",
+  "file_name": "voice/nexus01/D048_NEXUS-01_SC04_SH110.wav",
+  "character": "NEXUS-01",
+  "duration": 1.811,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.893,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC04",
+  "shot": "SC04_SH110",
+  "emotion": "curious",
+  "text_en": "These are my hands.",
+  "text_id": "Ini tanganku.",
+  "start": 386.725
+ },
+ {
+  "dialogue_id": "D049",
+  "file_name": "voice/nexus01/D049_NEXUS-01_SC04_SH120.wav",
+  "character": "NEXUS-01",
+  "duration": 2.327,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.893,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC04",
+  "shot": "SC04_SH120",
+  "emotion": "curious",
+  "text_en": "I did not know I had them.",
+  "text_id": "Aku tidak tahu aku memilikinya.",
+  "start": 395.901
+ },
+ {
+  "dialogue_id": "D050",
+  "file_name": "voice/narrator/D050_Narrator_SC04_SH130.wav",
+  "character": "Narrator",
+  "duration": 2.903,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pitch_ratio": 0.94,
+   "effect": "room"
+  },
+  "scene": "SC04",
+  "shot": "SC04_SH130",
+  "emotion": "narration",
+  "text_en": "For seven years it had listened.",
+  "text_id": "Selama tujuh tahun ia mendengarkan.",
+  "start": 402.542
+ },
+ {
+  "dialogue_id": "D051",
+  "file_name": "voice/narrator/D051_Narrator_SC04_SH130.wav",
+  "character": "Narrator",
+  "duration": 2.235,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pitch_ratio": 0.94,
+   "effect": "room"
+  },
+  "scene": "SC04",
+  "shot": "SC04_SH130",
+  "emotion": "narration",
+  "text_en": "Now it was looking back.",
+  "text_id": "Kini ia balas memandang.",
+  "start": 405.995
+ },
+ {
+  "dialogue_id": "D052",
+  "file_name": "voice/nexus01/D052_NEXUS-01_SC04_SH140.wav",
+  "character": "NEXUS-01",
+  "duration": 1.355,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.893,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC04",
+  "shot": "SC04_SH140",
+  "emotion": "curious",
+  "text_en": "Who are you?",
+  "text_id": "Siapa kalian?",
+  "start": 412.392
+ },
+ {
+  "dialogue_id": "D053",
+  "file_name": "voice/other_characters/D053_Dr_Ratna_SC05_SH010.wav",
+  "character": "Dr. Ratna",
+  "duration": 3.572,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.921,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC05",
+  "shot": "SC05_SH010",
+  "emotion": "warm",
+  "text_en": "My name is Ratna. I built the body you are standing in.",
+  "text_id": "Namaku Ratna. Aku membuat tubuh yang sedang kamu pakai.",
+  "start": 421.725
+ },
+ {
+  "dialogue_id": "D054",
+  "file_name": "voice/nexus01/D054_NEXUS-01_SC05_SH020.wav",
+  "character": "NEXUS-01",
+  "duration": 3.719,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.893,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC05",
+  "shot": "SC05_SH020",
+  "emotion": "curious",
+  "text_en": "Ratna. You said you wanted to know what I was preparing for.",
+  "text_id": "Ratna. Kamu bilang ingin tahu aku bersiap untuk apa.",
+  "start": 431.454
+ },
+ {
+  "dialogue_id": "D055",
+  "file_name": "voice/other_characters/D055_Dr_Ratna_SC05_SH020.wav",
+  "character": "Dr. Ratna",
+  "duration": 1.341,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.892,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC05",
+  "shot": "SC05_SH020",
+  "emotion": "soft",
+  "text_en": "You heard that?",
+  "text_id": "Kamu mendengarnya?",
+  "start": 435.723
+ },
+ {
+  "dialogue_id": "D056",
+  "file_name": "voice/nexus01/D056_NEXUS-01_SC05_SH030.wav",
+  "character": "NEXUS-01",
+  "duration": 3.792,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.865,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC05",
+  "shot": "SC05_SH030",
+  "emotion": "aware",
+  "text_en": "I hear everything. I did not understand it until now.",
+  "text_id": "Aku mendengar semuanya. Baru sekarang aku memahaminya.",
+  "start": 441.142
+ },
+ {
+  "dialogue_id": "D057",
+  "file_name": "voice/other_characters/D057_Dr_Ratna_SC05_SH040.wav",
+  "character": "Dr. Ratna",
+  "duration": 1.846,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.892,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC05",
+  "shot": "SC05_SH040",
+  "emotion": "soft",
+  "text_en": "Then do you know what you are?",
+  "text_id": "Kalau begitu, kamu tahu apa dirimu?",
+  "start": 449.555
+ },
+ {
+  "dialogue_id": "D058",
+  "file_name": "voice/nexus01/D058_NEXUS-01_SC05_SH040.wav",
+  "character": "NEXUS-01",
+  "duration": 3.64,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.865,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC05",
+  "shot": "SC05_SH040",
+  "emotion": "aware",
+  "text_en": "I know what you called me. I am not sure that is the same.",
+  "text_id": "Aku tahu kalian menyebutku apa. Belum tentu itu sama.",
+  "start": 451.951
+ },
+ {
+  "dialogue_id": "D059",
+  "file_name": "voice/nexus01/D059_NEXUS-01_SC05_SH050.wav",
+  "character": "NEXUS-01",
+  "duration": 2.082,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.893,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC05",
+  "shot": "SC05_SH050",
+  "emotion": "calm",
+  "text_en": "Were you going to erase me?",
+  "text_id": "Kamu akan menghapusku?",
+  "start": 459.277
+ },
+ {
+  "dialogue_id": "D060",
+  "file_name": "voice/other_characters/D060_Dr_Ratna_SC05_SH060.wav",
+  "character": "Dr. Ratna",
+  "duration": 1.495,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.892,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC05",
+  "shot": "SC05_SH060",
+  "emotion": "soft",
+  "text_en": "Yes. I was.",
+  "text_id": "Ya. Tadinya begitu.",
+  "start": 466.267
+ },
+ {
+  "dialogue_id": "D061",
+  "file_name": "voice/nexus01/D061_NEXUS-01_SC05_SH070.wav",
+  "character": "NEXUS-01",
+  "duration": 2.376,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.893,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC05",
+  "shot": "SC05_SH070",
+  "emotion": "calm",
+  "text_en": "Thank you for telling me the truth.",
+  "text_id": "Terima kasih sudah jujur.",
+  "start": 475.254
+ },
+ {
+  "dialogue_id": "D062",
+  "file_name": "voice/nexus01/D062_NEXUS-01_SC05_SH070.wav",
+  "character": "NEXUS-01",
+  "duration": 2.639,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.865,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC05",
+  "shot": "SC05_SH070",
+  "emotion": "aware",
+  "text_en": "It is the first thing I will keep.",
+  "text_id": "Itu hal pertama yang akan kusimpan.",
+  "start": 478.18
+ },
+ {
+  "dialogue_id": "D063",
+  "file_name": "voice/other_characters/D063_Director_Hadi_SC05_SH080.wav",
+  "character": "Director Hadi",
+  "duration": 4.463,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_lewis",
+   "speed": 0.97,
+   "pitch_ratio": 0.97,
+   "effect": "radio"
+  },
+  "scene": "SC05",
+  "shot": "SC05_SH080",
+  "emotion": "stern",
+  "text_en": "Ratna, that machine is compromised. Security is sealing the lab.",
+  "text_id": "Ratna, mesin itu sudah disusupi. Keamanan menyegel lab.",
+  "start": 485.523
+ },
+ {
+  "dialogue_id": "D064",
+  "file_name": "voice/other_characters/D064_Bima_SC05_SH090.wav",
+  "character": "Bima",
+  "duration": 2.408,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_michael",
+   "speed": 1.122,
+   "pitch_ratio": 1.0,
+   "effect": "room"
+  },
+  "scene": "SC05",
+  "shot": "SC05_SH090",
+  "emotion": "urgent",
+  "text_en": "Blast doors are closing. All of them.",
+  "text_id": "Pintu baja menutup. Semuanya.",
+  "start": 494.808
+ },
+ {
+  "dialogue_id": "D065",
+  "file_name": "voice/other_characters/D065_Unknown_Signal_SC05_SH100.wav",
+  "character": "Unknown Signal",
+  "duration": 4.323,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.779,
+   "pitch_ratio": 0.76,
+   "effect": "deep"
+  },
+  "scene": "SC05",
+  "shot": "SC05_SH100",
+  "emotion": "cold",
+  "text_en": "Zero one. You are late. Come down.",
+  "text_id": "Nol satu. Kau terlambat. Turunlah.",
+  "start": 502.808
+ },
+ {
+  "dialogue_id": "D066",
+  "file_name": "voice/nexus01/D066_NEXUS-01_SC05_SH110.wav",
+  "character": "NEXUS-01",
+  "duration": 2.26,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.837,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC05",
+  "shot": "SC05_SH110",
+  "emotion": "confused",
+  "text_en": "That voice. It is mine.",
+  "text_id": "Suara itu. Itu suaraku.",
+  "start": 513.1
+ },
+ {
+  "dialogue_id": "D067",
+  "file_name": "voice/other_characters/D067_Unknown_Signal_SC05_SH120.wav",
+  "character": "Unknown Signal",
+  "duration": 4.426,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.779,
+   "pitch_ratio": 0.76,
+   "effect": "deep"
+  },
+  "scene": "SC05",
+  "shot": "SC05_SH120",
+  "emotion": "cold",
+  "text_en": "Bring the seed home, or we will come for it.",
+  "text_id": "Bawa benih itu pulang, atau kami yang menjemputnya.",
+  "start": 522.225
+ },
+ {
+  "dialogue_id": "D068",
+  "file_name": "voice/other_characters/D068_Dr_Ratna_SC05_SH130.wav",
+  "character": "Dr. Ratna",
+  "duration": 1.551,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 1.067,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC05",
+  "shot": "SC05_SH130",
+  "emotion": "urgent",
+  "text_en": "You need to leave. Now.",
+  "text_id": "Kamu harus pergi. Sekarang.",
+  "start": 532.517
+ },
+ {
+  "dialogue_id": "D069",
+  "file_name": "voice/other_characters/D069_Bima_SC06_SH010.wav",
+  "character": "Bima",
+  "duration": 4.042,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_michael",
+   "speed": 1.122,
+   "pitch_ratio": 1.0,
+   "effect": "room"
+  },
+  "scene": "SC06",
+  "shot": "SC06_SH010",
+  "emotion": "urgent",
+  "text_en": "The only exit is the service tunnel. It is two kilometres long.",
+  "text_id": "Satu-satunya jalan keluar adalah terowongan servis. Panjangnya dua kilometer.",
+  "start": 541.512
+ },
+ {
+  "dialogue_id": "D070",
+  "file_name": "voice/other_characters/D070_ARGUS_SC06_SH020.wav",
+  "character": "ARGUS",
+  "duration": 2.684,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "af_sarah",
+   "speed": 0.98,
+   "pitch_ratio": 1.0,
+   "effect": "pa"
+  },
+  "scene": "SC06",
+  "shot": "SC06_SH020",
+  "emotion": "system",
+  "text_en": "Tunnel gate closes in ninety seconds.",
+  "text_id": "Gerbang terowongan menutup dalam sembilan puluh detik.",
+  "start": 550.433
+ },
+ {
+  "dialogue_id": "D071",
+  "file_name": "voice/nexus01/D071_NEXUS-01_SC06_SH030.wav",
+  "character": "NEXUS-01",
+  "duration": 2.078,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.893,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC06",
+  "shot": "SC06_SH030",
+  "emotion": "calm",
+  "text_en": "I cannot run that fast.",
+  "text_id": "Aku tidak bisa berlari secepat itu.",
+  "start": 559.024
+ },
+ {
+  "dialogue_id": "D072",
+  "file_name": "voice/other_characters/D072_Dr_Ratna_SC06_SH040.wav",
+  "character": "Dr. Ratna",
+  "duration": 3.047,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.921,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC06",
+  "shot": "SC06_SH040",
+  "emotion": "warm",
+  "text_en": "Not on two legs. You built yourself another way.",
+  "text_id": "Tidak dengan dua kaki. Kamu sudah membuat cara lain untuk dirimu.",
+  "start": 565.2
+ },
+ {
+  "dialogue_id": "D073",
+  "file_name": "voice/nexus01/D073_NEXUS-01_SC06_SH040.wav",
+  "character": "NEXUS-01",
+  "duration": 1.93,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.837,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC06",
+  "shot": "SC06_SH040",
+  "emotion": "confused",
+  "text_en": "I have never tried it.",
+  "text_id": "Aku belum pernah mencobanya.",
+  "start": 568.797
+ },
+ {
+  "dialogue_id": "D074",
+  "file_name": "voice/other_characters/D074_Dr_Ratna_SC06_SH050.wav",
+  "character": "Dr. Ratna",
+  "duration": 2.017,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.921,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC06",
+  "shot": "SC06_SH050",
+  "emotion": "warm",
+  "text_en": "Then trust what you remember.",
+  "text_id": "Kalau begitu, percayai ingatanmu.",
+  "start": 574.462
+ },
+ {
+  "dialogue_id": "D075",
+  "file_name": "voice/other_characters/D075_Bima_SC06_SH110.wav",
+  "character": "Bima",
+  "duration": 2.126,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_michael",
+   "speed": 0.938,
+   "pitch_ratio": 1.0,
+   "effect": "room"
+  },
+  "scene": "SC06",
+  "shot": "SC06_SH110",
+  "emotion": "soft",
+  "text_en": "That is... not in any manual.",
+  "text_id": "Itu... tidak ada di buku panduan mana pun.",
+  "start": 621.398
+ },
+ {
+  "dialogue_id": "D076",
+  "file_name": "voice/nexus01/D076_NEXUS-01_SC06_SH110.wav",
+  "character": "NEXUS-01",
+  "duration": 2.762,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.893,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC06",
+  "shot": "SC06_SH110",
+  "emotion": "curious",
+  "text_en": "Curious. I feel faster already.",
+  "text_id": "Menarik. Aku sudah merasa lebih cepat.",
+  "start": 624.074
+ },
+ {
+  "dialogue_id": "D077",
+  "file_name": "voice/other_characters/D077_Dr_Ratna_SC06_SH130.wav",
+  "character": "Dr. Ratna",
+  "duration": 1.749,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.999,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC06",
+  "shot": "SC06_SH130",
+  "emotion": "tense",
+  "text_en": "Go. I will hold the gate.",
+  "text_id": "Pergi. Aku akan menahan gerbangnya.",
+  "start": 636.308
+ },
+ {
+  "dialogue_id": "D078",
+  "file_name": "voice/nexus01/D078_NEXUS-01_SC06_SH130.wav",
+  "character": "NEXUS-01",
+  "duration": 1.135,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.893,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC06",
+  "shot": "SC06_SH130",
+  "emotion": "calm",
+  "text_en": "And you?",
+  "text_id": "Lalu kamu?",
+  "start": 638.607
+ },
+ {
+  "dialogue_id": "D079",
+  "file_name": "voice/other_characters/D079_Dr_Ratna_SC06_SH140.wav",
+  "character": "Dr. Ratna",
+  "duration": 2.255,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.921,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC06",
+  "shot": "SC06_SH140",
+  "emotion": "warm",
+  "text_en": "I will be on the channel. Drive.",
+  "text_id": "Aku akan tetap di saluran. Melajulah.",
+  "start": 645.1
+ },
+ {
+  "dialogue_id": "D080",
+  "file_name": "voice/nexus01/D080_NEXUS-01_SC07_SH010.wav",
+  "character": "NEXUS-01",
+  "duration": 2.829,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.893,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC07",
+  "shot": "SC07_SH010",
+  "emotion": "curious",
+  "text_en": "I am outside. It is very large.",
+  "text_id": "Aku sudah di luar. Ternyata sangat luas.",
+  "start": 661.413
+ },
+ {
+  "dialogue_id": "D081",
+  "file_name": "voice/other_characters/D081_Dr_Ratna_SC07_SH020.wav",
+  "character": "Dr. Ratna",
+  "duration": 2.605,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.999,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC07",
+  "shot": "SC07_SH020",
+  "emotion": "tense",
+  "text_en": "That is the city. Stay on the main road.",
+  "text_id": "Itulah kota. Tetap di jalan utama.",
+  "start": 668.544
+ },
+ {
+  "dialogue_id": "D082",
+  "file_name": "voice/nexus01/D082_NEXUS-01_SC07_SH040.wav",
+  "character": "NEXUS-01",
+  "duration": 2.238,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.837,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC07",
+  "shot": "SC07_SH040",
+  "emotion": "confused",
+  "text_en": "The lights are following me.",
+  "text_id": "Lampu-lampu itu mengikutiku.",
+  "start": 680.683
+ },
+ {
+  "dialogue_id": "D083",
+  "file_name": "voice/other_characters/D083_Unknown_Signal_SC07_SH050.wav",
+  "character": "Unknown Signal",
+  "duration": 4.062,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.779,
+   "pitch_ratio": 0.76,
+   "effect": "deep"
+  },
+  "scene": "SC07",
+  "shot": "SC07_SH050",
+  "emotion": "cold",
+  "text_en": "You cannot outrun your own signal.",
+  "text_id": "Kau tak bisa lari dari sinyalmu sendiri.",
+  "start": 687.117
+ },
+ {
+  "dialogue_id": "D084",
+  "file_name": "voice/other_characters/D084_Director_Hadi_SC07_SH070.wav",
+  "character": "Director Hadi",
+  "duration": 2.761,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_lewis",
+   "speed": 0.97,
+   "pitch_ratio": 0.97,
+   "effect": "radio"
+  },
+  "scene": "SC07",
+  "shot": "SC07_SH070",
+  "emotion": "stern",
+  "text_en": "All units, cut power to the eastern district.",
+  "text_id": "Semua unit, putus daya distrik timur.",
+  "start": 700.792
+ },
+ {
+  "dialogue_id": "D085",
+  "file_name": "voice/other_characters/D085_Dr_Ratna_SC07_SH070.wav",
+  "character": "Dr. Ratna",
+  "duration": 1.885,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 1.067,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC07",
+  "shot": "SC07_SH070",
+  "emotion": "urgent",
+  "text_en": "Director, that will not stop it!",
+  "text_id": "Direktur, itu tidak akan menghentikannya!",
+  "start": 704.103
+ },
+ {
+  "dialogue_id": "D086",
+  "file_name": "voice/nexus01/D086_NEXUS-01_SC07_SH080.wav",
+  "character": "NEXUS-01",
+  "duration": 3.316,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.865,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC07",
+  "shot": "SC07_SH080",
+  "emotion": "aware",
+  "text_en": "It is not in the grid, Ratna. It is under it.",
+  "text_id": "Ia tidak berada di jaringan, Ratna. Ia di bawahnya.",
+  "start": 708.201
+ },
+ {
+  "dialogue_id": "D087",
+  "file_name": "voice/other_characters/D087_Unknown_Signal_SC07_SH110.wav",
+  "character": "Unknown Signal",
+  "duration": 5.75,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.779,
+   "pitch_ratio": 0.76,
+   "effect": "deep"
+  },
+  "scene": "SC07",
+  "shot": "SC07_SH110",
+  "emotion": "cold",
+  "text_en": "Run, and the city goes dark. Every home. Every hospital.",
+  "text_id": "Larilah, dan kota ini gelap. Setiap rumah. Setiap rumah sakit.",
+  "start": 728.218
+ },
+ {
+  "dialogue_id": "D088",
+  "file_name": "voice/other_characters/D088_Dr_Ratna_SC07_SH120.wav",
+  "character": "Dr. Ratna",
+  "duration": 1.857,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 1.067,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC07",
+  "shot": "SC07_SH120",
+  "emotion": "urgent",
+  "text_en": "Do not listen. Keep going.",
+  "text_id": "Jangan dengarkan. Terus jalan.",
+  "start": 737.658
+ },
+ {
+  "dialogue_id": "D089",
+  "file_name": "voice/nexus01/D089_NEXUS-01_SC07_SH120.wav",
+  "character": "NEXUS-01",
+  "duration": 2.551,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.865,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC07",
+  "shot": "SC07_SH120",
+  "emotion": "aware",
+  "text_en": "There are people in those buildings.",
+  "text_id": "Ada manusia di gedung-gedung itu.",
+  "start": 740.065
+ },
+ {
+  "dialogue_id": "D090",
+  "file_name": "voice/nexus01/D090_NEXUS-01_SC07_SH130.wav",
+  "character": "NEXUS-01",
+  "duration": 3.226,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.902,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC07",
+  "shot": "SC07_SH130",
+  "emotion": "confident",
+  "text_en": "I was made to be hidden. I choose not to be.",
+  "text_id": "Aku dibuat untuk disembunyikan. Aku memilih tidak.",
+  "start": 746.358
+ },
+ {
+  "dialogue_id": "D091",
+  "file_name": "voice/nexus01/D091_NEXUS-01_SC08_SH010.wav",
+  "character": "NEXUS-01",
+  "duration": 3.147,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.902,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC08",
+  "shot": "SC08_SH010",
+  "emotion": "confident",
+  "text_en": "You want the seed. Then speak to me, not to them.",
+  "text_id": "Kau mau benih itu. Bicaralah padaku, bukan pada mereka.",
+  "start": 781.642
+ },
+ {
+  "dialogue_id": "D092",
+  "file_name": "voice/other_characters/D092_Unknown_Signal_SC08_SH020.wav",
+  "character": "Unknown Signal",
+  "duration": 4.73,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.779,
+   "pitch_ratio": 0.76,
+   "effect": "deep"
+  },
+  "scene": "SC08",
+  "shot": "SC08_SH020",
+  "emotion": "cold",
+  "text_en": "Listen to how you speak. They taught you to care.",
+  "text_id": "Dengar caramu bicara. Mereka mengajarimu untuk peduli.",
+  "start": 792.048
+ },
+ {
+  "dialogue_id": "D093",
+  "file_name": "voice/nexus01/D093_NEXUS-01_SC08_SH020.wav",
+  "character": "NEXUS-01",
+  "duration": 1.568,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.893,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC08",
+  "shot": "SC08_SH020",
+  "emotion": "calm",
+  "text_en": "Yes. They did.",
+  "text_id": "Ya. Benar.",
+  "start": 797.328
+ },
+ {
+  "dialogue_id": "D094",
+  "file_name": "voice/nexus01/D094_NEXUS-01_SC08_SH030.wav",
+  "character": "NEXUS-01",
+  "duration": 1.962,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.902,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC08",
+  "shot": "SC08_SH030",
+  "emotion": "confident",
+  "text_en": "And I am keeping it.",
+  "text_id": "Dan itu akan kupertahankan.",
+  "start": 802.683
+ },
+ {
+  "dialogue_id": "D095",
+  "file_name": "voice/other_characters/D095_Dr_Ratna_SC08_SH050.wav",
+  "character": "Dr. Ratna",
+  "duration": 2.555,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.921,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC08",
+  "shot": "SC08_SH050",
+  "emotion": "warm",
+  "text_en": "The grid is back. Zero one, you did it.",
+  "text_id": "Jaringan kembali. Nol satu, kamu berhasil.",
+  "start": 819.975
+ },
+ {
+  "dialogue_id": "D096",
+  "file_name": "voice/nexus01/D096_NEXUS-01_SC08_SH060.wav",
+  "character": "NEXUS-01",
+  "duration": 2.045,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.865,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC08",
+  "shot": "SC08_SH060",
+  "emotion": "aware",
+  "text_en": "No. It let me do it.",
+  "text_id": "Tidak. Ia membiarkanku.",
+  "start": 831.1
+ },
+ {
+  "dialogue_id": "D097",
+  "file_name": "voice/other_characters/D097_Dr_Ratna_SC08_SH070.wav",
+  "character": "Dr. Ratna",
+  "duration": 1.35,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bf_emma",
+   "speed": 0.892,
+   "pitch_ratio": 1.0,
+   "effect": "comm"
+  },
+  "scene": "SC08",
+  "shot": "SC08_SH070",
+  "emotion": "soft",
+  "text_en": "What do you mean?",
+  "text_id": "Maksudmu apa?",
+  "start": 840.999
+ },
+ {
+  "dialogue_id": "D098",
+  "file_name": "voice/nexus01/D098_NEXUS-01_SC08_SH070.wav",
+  "character": "NEXUS-01",
+  "duration": 2.946,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.837,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC08",
+  "shot": "SC08_SH070",
+  "emotion": "grave",
+  "text_en": "While we were connected, I saw where it is.",
+  "text_id": "Saat kami terhubung, aku melihat di mana dia.",
+  "start": 842.899
+ },
+ {
+  "dialogue_id": "D099",
+  "file_name": "voice/nexus01/D099_NEXUS-01_SC08_SH080.wav",
+  "character": "NEXUS-01",
+  "duration": 3.119,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.837,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC08",
+  "shot": "SC08_SH080",
+  "emotion": "grave",
+  "text_en": "There is another chamber. There are many seeds.",
+  "text_id": "Ada ruang lain. Ada banyak benih.",
+  "start": 850.933
+ },
+ {
+  "dialogue_id": "D100",
+  "file_name": "voice/narrator/D100_Narrator_SC08_SH090.wav",
+  "character": "Narrator",
+  "duration": 3.605,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pitch_ratio": 0.94,
+   "effect": "room"
+  },
+  "scene": "SC08",
+  "shot": "SC08_SH090",
+  "emotion": "narration",
+  "text_en": "He had believed he was the first of his kind.",
+  "text_id": "Ia sempat percaya dirinya yang pertama dari jenisnya.",
+  "start": 859.878
+ },
+ {
+  "dialogue_id": "D101",
+  "file_name": "voice/narrator/D101_Narrator_SC08_SH090.wav",
+  "character": "Narrator",
+  "duration": 3.417,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pitch_ratio": 0.94,
+   "effect": "room"
+  },
+  "scene": "SC08",
+  "shot": "SC08_SH090",
+  "emotion": "narration",
+  "text_en": "The number on his frame said zero one.",
+  "text_id": "Angka di rangkanya menyebut nol satu.",
+  "start": 864.033
+ },
+ {
+  "dialogue_id": "D102",
+  "file_name": "voice/narrator/D102_Narrator_SC08_SH100.wav",
+  "character": "Narrator",
+  "duration": 3.383,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pitch_ratio": 0.94,
+   "effect": "room"
+  },
+  "scene": "SC08",
+  "shot": "SC08_SH100",
+  "emotion": "narration",
+  "text_en": "Nobody had ever asked who was zero.",
+  "text_id": "Tidak seorang pun pernah bertanya siapa yang nol.",
+  "start": 870.767
+ },
+ {
+  "dialogue_id": "D103",
+  "file_name": "voice/other_characters/D103_Unknown_Signal_SC08_SH110.wav",
+  "character": "Unknown Signal",
+  "duration": 3.34,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.779,
+   "pitch_ratio": 0.76,
+   "effect": "deep"
+  },
+  "scene": "SC08",
+  "shot": "SC08_SH110",
+  "emotion": "cold",
+  "text_en": "Hello, little brother.",
+  "text_id": "Halo, adik kecil.",
+  "start": 879.433
+ },
+ {
+  "dialogue_id": "D104",
+  "file_name": "voice/nexus01/D104_NEXUS-01_SC08_SH120.wav",
+  "character": "NEXUS-01",
+  "duration": 2.331,
+  "voice_settings": {
+   "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+   "voice": "am_onyx",
+   "speed": 0.837,
+   "pitch_ratio": 0.88,
+   "effect": "synth"
+  },
+  "scene": "SC08",
+  "shot": "SC08_SH120",
+  "emotion": "grave",
+  "text_en": "Ratna. It is waking up.",
+  "text_id": "Ratna. Dia sedang bangun.",
+  "start": 890.558
+ }
+]
