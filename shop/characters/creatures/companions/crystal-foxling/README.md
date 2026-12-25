@@ -4,6 +4,7 @@ Stylized fantasy pet. Proyek terpisah dari Aren. Tanpa ZIP.
 
 | Folder | Status |
 |---|---|
+| 01-master-design (Stage 1, produksi 3D-first) | menunggu pemeriksaan |
 | 01-concept | menunggu pemeriksaan |
 | 02-blueprint | menunggu pemeriksaan |
 | 03-blockout | belum |
