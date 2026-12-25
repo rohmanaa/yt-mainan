@@ -46,6 +46,7 @@ Use Fab Standard license settings unless the listing should be distributed as Cr
 - [ ] Confirm GLB acceptance in the live listing interface
 - [ ] Upload the GLB under 3D exchange formats
 - [ ] Upload the approved preview image
+- [ ] Use `exports/preview/ST001_Liquid_Chrome_Glass_Preview_4K.jpg` (3840 x 2160 JPG, sRGB)
 - [ ] Verify license and pricing
 - [ ] Include only the finalized static source/export files
 - [ ] Submit for review

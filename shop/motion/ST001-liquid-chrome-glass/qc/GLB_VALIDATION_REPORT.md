@@ -66,3 +66,12 @@ Mesh vertices and polygons observed after import:
 ## Limits
 
 The GLB was independently imported through Blender's clean glTF importer, but not yet tested in Sketchfab's or a marketplace's browser viewer. Glass transmission and refraction appearance may differ from the Blender render scene and must be visually spot-checked after marketplace upload.
+
+## Marketplace Preview
+
+- File: `exports/preview/ST001_Liquid_Chrome_Glass_Preview_4K.jpg`
+- Source: approved `assets/ST001_master_visual.png`
+- Resolution: 3840 x 2160
+- Format: JPEG, sRGB ICC profile embedded
+- Size: 968,800 bytes (within the specified 0.5 MB to 80 MB limit)
+- No new render or design variation was created; the approved visual was resized for marketplace preview use.

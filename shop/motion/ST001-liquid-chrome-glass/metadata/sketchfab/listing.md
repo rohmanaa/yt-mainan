@@ -14,7 +14,7 @@ liquid chrome, chrome ribbon, glass sphere, abstract sculpture, champagne gold, 
 
 ## Model Presentation
 
-- Primary preview: `assets/ST001_master_visual.png` or a viewer-generated frame after upload
+- Primary preview: `exports/preview/ST001_Liquid_Chrome_Glass_Preview_4K.jpg` (derived from the approved master visual)
 - Model type: Static
 - Animation: None
 - Viewer note: Confirm glass transmission and chrome reflections after upload

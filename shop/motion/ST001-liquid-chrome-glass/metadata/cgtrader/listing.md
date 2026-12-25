@@ -42,7 +42,7 @@ liquid chrome, glass sphere, abstract sculpture, chrome ribbon, champagne gold, 
 
 ## Preview Selection
 
-Use only `assets/ST001_master_visual.png` as the approved primary preview. Do not generate or substitute a new promotional render.
+Use `exports/preview/ST001_Liquid_Chrome_Glass_Preview_4K.jpg` as the primary preview. It is a 4K JPG resized from the approved `assets/ST001_master_visual.png`; no new promotional render was created.
 
 ## Suggested Pricing
 

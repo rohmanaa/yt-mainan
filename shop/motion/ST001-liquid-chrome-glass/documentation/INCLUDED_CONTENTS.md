@@ -3,6 +3,7 @@
 - `blender/ST001_SOURCE.blend` - original video-production scene saved as a separate source snapshot
 - `blender/ST001_STATIC_EXPORT.blend` - cleaned static export copy
 - `exports/glb/ST001_Liquid_Chrome_Glass_Static.glb` - final GLB 2.0 asset
+- `exports/preview/ST001_Liquid_Chrome_Glass_Preview_4K.jpg` - approved master visual, resized to 4K JPG for marketplace preview
 - `documentation/` - technical and licensing documentation
 - `metadata/cgtrader/listing.md` - CGTrader listing package
 - `metadata/fab/listing.md` - Fab listing package
