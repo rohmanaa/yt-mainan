@@ -1,0 +1,38 @@
+{
+  "status": "draft, menunggu pemeriksaan",
+  "satuan": "cm",
+  "metode": "diukur dari piksel turnaround mockup; tinggi dinormalkan 65 cm; bukan pengukuran model 3D",
+  "toleransi": "\u00b110%",
+  "keseluruhan": {
+    "tinggi_titik_tertinggi": 65,
+    "panjang_hidung_ujung_ekor": 65,
+    "lebar_maks_rentang_telinga": 44
+  },
+  "kepala": {
+    "lebar_tengkorak": 30,
+    "tinggi_tanpa_telinga": 22,
+    "lebar_dengan_jumbai_pipi": 45,
+    "jarak_pusat_mata": 14,
+    "diameter_mata": 6,
+    "tinggi_telinga": 22
+  },
+  "tanduk": {
+    "jumlah": 2,
+    "panjang": 20,
+    "diameter_pangkal": 5,
+    "sapuan_belakang_derajat": 45
+  },
+  "badan": {
+    "hidung_ke_pantat": 38,
+    "lebar_dada": 22,
+    "tinggi_punggung": 24
+  },
+  "kaki": {
+    "lebar_telapak": 8,
+    "jarak_pusat_kaki_depan": 12
+  },
+  "ekor": {
+    "jangkauan_dari_pantat": 27,
+    "tinggi_gugusan": 37
+  }
+}
