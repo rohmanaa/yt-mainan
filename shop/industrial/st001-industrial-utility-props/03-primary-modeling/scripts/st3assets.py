@@ -411,7 +411,12 @@ def D02(a):
     bore = BORE()
     a.add("Stem", rod(.012, (.125, 0, -.068), (.125, 0, .28)), origin=(.125, 0, 0))
     hole = cyl(.012, (.125, 0, -.072), (.125, 0, .3), 0, 24)
-    a.add("ValveBody", outer - bore - hole, env=outer - bore - hole)
+    # ring-spanner pockets (r 19 mm, 30 mm deep) behind every M16 head, both flanges
+    pcd = FL["DN100"]["pcd"] / 2
+    pockets = union([cyl(.019, (x0, pcd * math.cos(t), pcd * math.sin(t)), (x0 + .030, pcd * math.cos(t), pcd * math.sin(t)), 0, 32)
+                     for x0 in (BACK, S - BACK - .030) for t in np.radians(22.5 + 45 * np.arange(8))])
+    body = outer - bore - hole - pockets
+    a.add("ValveBody", body, env=body)
     disc = cyl(.050, (.125, -.005, 0), (.125, .005, 0), .003, 64)
     a.add("Disc", disc, origin=(.125, 0, 0))
     neck = union([cyl(.035, (.125, 0, .06), (.125, 0, .20), .004), box((.09, .09, .02), (.125, 0, .21), .004)])
@@ -453,7 +458,10 @@ def D04(a):
 def D05(a):
     inline_ends(a)
     outer = union([cyl(.098, (.045, 0, 0), (.205, 0, 0), .012, 64), cyl(.075, (BACK, 0, 0), (S - BACK, 0, 0), .004, 64)])
-    a.add("MeterBody", outer - BORE())
+    pcd = FL["DN100"]["pcd"] / 2
+    pockets = union([cyl(.019, (x0, pcd * math.cos(t), pcd * math.sin(t)), (x0 + .030, pcd * math.cos(t), pcd * math.sin(t)), 0, 32)
+                     for x0 in (BACK, S - BACK - .030) for t in np.radians(22.5 + 45 * np.arange(8))])
+    a.add("MeterBody", outer - BORE() - pockets)
     a.add("TransmitterNeck", cyl(.03, (.125, 0, .09), (.125, 0, .19), .002))
     a.add("MeterHousing", box((.15, .11, .11), (.125, 0, .24), .014))
     a.add("Display", box((.10, .010, .064), (.125, -.060, .248), .003) - box((.082, .006, .046), (.125, -.066, .248), 0))
@@ -597,7 +605,9 @@ def F01(a):
     legs = [union([rod(.018, (x, y, .018), (0, y, .36)) for x in (-.24, .24)] + [cyl(.04, (0, y - .016, .36), (0, y + .016, .36), .003)]) - hole
             for y in (-.2295, .2295)]
     a.add("Legs", union(legs))
-    a.add("CrankHandle", union([rod(.012, (.11, -.178, .47), (.11, -.215, .47)), rod(.018, (.11, -.215, .47), (.11, -.30, .47))]), origin=(.11, -.182, .47))
+    # crank keyed to the axle end, outboard of the leg frames so it turns 360 deg
+    a.add("CrankHandle", union([cyl(.025, (0, -.262, .36), (0, -.25, .36), 0, 32), rod(.006, (0, -.256, .36), (.11, -.256, .47)),
+                                rod(.006, (.11, -.256, .47), (.11, -.264, .47)), rod(.018, (.11, -.262, .47), (.11, -.31, .47))]), origin=(0, -.256, .36))
 
 
 def F02(a):

@@ -202,14 +202,14 @@
    "asset": "B05",
    "name": "Cable Distribution Cabinet",
    "x_mm": 905.0,
-   "y_mm": 482.0,
+   "y_mm": 518.0,
    "z_mm": 1800.0,
    "stage02_x": 900.0,
    "stage02_y": 475.0,
    "stage02_z": 1800.0,
    "delta_mm": [
     5.0,
-    7.0,
+    43.0,
     -0.0
    ],
    "min_z_mm": 0.0,
@@ -554,14 +554,14 @@
    "asset": "F01",
    "name": "Cable Reel",
    "x_mm": 600.0,
-   "y_mm": 550.0,
+   "y_mm": 560.0,
    "z_mm": 660.0,
    "stage02_x": 600.0,
    "stage02_y": 500.0,
    "stage02_z": 670.0,
    "delta_mm": [
     0.0,
-    50.0,
+    60.0,
     -10.0
    ],
    "min_z_mm": 0.0,

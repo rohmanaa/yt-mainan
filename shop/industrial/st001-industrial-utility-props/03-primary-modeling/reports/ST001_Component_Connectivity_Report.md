@@ -11,8 +11,8 @@ Connected = gap <= 0.05 mm **and** a measured contact area > 3 mm2. Overlap > 5.
 | A05 | Blades | HubMotor | 54.1 | 0.0 | 18000 | 0.0 | PASS |
 | A05 | HubMotor | GuardSpokes | 42.0 | 0.0 | 2819 | 0.0 | PASS |
 | B05 | CableConduits | ConduitClamps | 3.0 | 0.0 | 5511 | 0.0 | PASS |
-| D05 | Flange_P1 | MeterBody | 5.0 | 0.0 | 6838 | 0.0 | PASS |
-| D05 | Flange_P2 | MeterBody | 5.0 | 0.0 | 6838 | 0.0 | PASS |
+| D05 | Flange_P1 | MeterBody | 5.0 | 0.0 | 6837 | 0.0 | PASS |
+| D05 | Flange_P2 | MeterBody | 5.0 | 0.0 | 6837 | 0.0 | PASS |
 | E01 | Flange_Side | Nozzle_Side | 7.0 | 0.0 | 870 | 0.0 | PASS |
 | E01 | Flange_Top | Nozzle_Top | 7.0 | 0.0 | 870 | 0.0 | PASS |
 | E02 | Flange_End | Nozzle_End | 7.0 | 0.0 | 870 | 0.0 | PASS |
@@ -46,7 +46,7 @@ Connected = gap <= 0.05 mm **and** a measured contact area > 3 mm2. Overlap > 5.
 | B02 | 7 | 18 | 1 | 7 | 0 |
 | B03 | 7 | 29 | 1 | 6 | 0 |
 | B04 | 5 | 10 | 1 | 4 | 0 |
-| B05 | 9 | 17 | 1 | 12 | 0 |
+| B05 | 9 | 17 | 1 | 10 | 0 |
 | C01 | 5 | 5 | 1 | 4 | 0 |
 | C02 | 3 | 3 | 1 | 2 | 0 |
 | C03 | 5 | 5 | 1 | 4 | 0 |

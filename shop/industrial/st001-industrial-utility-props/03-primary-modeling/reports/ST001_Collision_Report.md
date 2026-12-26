@@ -21,6 +21,6 @@ Exact booleans on the saved meshes. Noise floor 5.0 mm3.
 - Non-adjacent interferences in the assembled line: 0 
 - Gauge with C01 plug left in: 11974 mm3 overlap (the plug must be removed before fitting D04).
 - Component pairs overlapping inside an asset: 0
-- Touching pairs with boolean volume above the floor but mean depth <= 0.001 mm (float32 rounding on large faces): 2 {'F01': [{'a': 'Drum', 'b': 'SideDiscs', 'volume_mm3': 52.0, 'mean_depth_mm': 0.00019}], 'F03': [{'a': 'BoxBody', 'b': 'Door', 'volume_mm3': 6.8, 'mean_depth_mm': 0.00042}]}
+- Touching pairs with boolean volume above the floor but mean depth <= 0.001 mm (float32 rounding on large faces): 2 {'F01': [{'a': 'Drum', 'b': 'SideDiscs', 'volume_mm3': 37.5, 'mean_depth_mm': 0.00014}], 'F03': [{'a': 'BoxBody', 'b': 'Door', 'volume_mm3': 6.8, 'mean_depth_mm': 0.00042}]}
 
 Not tested: bolt installation / wrench space, handwheel, lever, door and fan swept-motion clearance.

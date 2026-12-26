@@ -1702,7 +1702,7 @@
    "collection": "ST001_B05_CableDistributionCabinet",
    "dimensions_mm": {
     "width_x": 905,
-    "depth_y": 482,
+    "depth_y": 518,
     "height_z": 1800
    },
    "dimension_status": "PROPOSED",
@@ -4951,7 +4951,7 @@
    "collection": "ST001_F01_CableReel",
    "dimensions_mm": {
     "width_x": 600,
-    "depth_y": 550,
+    "depth_y": 560,
     "height_z": 660
    },
    "dimension_status": "PROPOSED",
@@ -5091,9 +5091,9 @@
      "status": "MODELED_STAGE3",
      "connection": "on disc",
      "bbox_mm": [
-      36.0,
-      118.0,
-      36.0
+      153.0,
+      60.0,
+      153.0
      ],
      "materials": [],
      "material_classes": [],

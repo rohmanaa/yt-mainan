@@ -1,0 +1,345 @@
+{
+ "motion": [
+  {
+   "asset": "D01",
+   "motion": "handwheel",
+   "axis": "Z",
+   "range_deg": [
+    0,
+    360
+   ],
+   "excluded_mates": [
+    "Stem"
+   ],
+   "first_hit_deg": {},
+   "contact_at_0": {}
+  },
+  {
+   "asset": "D02",
+   "motion": "lever +90",
+   "axis": "Z",
+   "range_deg": [
+    0,
+    90
+   ],
+   "excluded_mates": [
+    "Stem"
+   ],
+   "first_hit_deg": {},
+   "contact_at_0": {}
+  },
+  {
+   "asset": "D02",
+   "motion": "disc +90",
+   "axis": "Z",
+   "range_deg": [
+    0,
+    90
+   ],
+   "excluded_mates": [
+    "Stem"
+   ],
+   "first_hit_deg": {},
+   "contact_at_0": {}
+  },
+  {
+   "asset": "D02",
+   "motion": "lever -90",
+   "axis": "Z",
+   "range_deg": [
+    0,
+    -90
+   ],
+   "excluded_mates": [
+    "Stem"
+   ],
+   "first_hit_deg": {},
+   "contact_at_0": {}
+  },
+  {
+   "asset": "D02",
+   "motion": "disc -90",
+   "axis": "Z",
+   "range_deg": [
+    0,
+    -90
+   ],
+   "excluded_mates": [
+    "Stem"
+   ],
+   "first_hit_deg": {},
+   "contact_at_0": {}
+  },
+  {
+   "asset": "D03",
+   "motion": "test lever 0..+20",
+   "axis": "X",
+   "range_deg": [
+    0,
+    20
+   ],
+   "excluded_mates": [
+    "Cap"
+   ],
+   "first_hit_deg": {},
+   "contact_at_0": {}
+  },
+  {
+   "asset": "D03",
+   "motion": "test lever 0..-20",
+   "axis": "X",
+   "range_deg": [
+    0,
+    -20
+   ],
+   "excluded_mates": [
+    "Cap"
+   ],
+   "first_hit_deg": {},
+   "contact_at_0": {}
+  },
+  {
+   "asset": "A05",
+   "motion": "fan",
+   "axis": "Y",
+   "range_deg": [
+    0,
+    360
+   ],
+   "excluded_mates": [
+    "HubMotor"
+   ],
+   "first_hit_deg": {},
+   "contact_at_0": {}
+  },
+  {
+   "asset": "A04",
+   "motion": "fans (3 rotors)",
+   "axis": "Z",
+   "range_deg": [
+    0,
+    360
+   ],
+   "excluded_mates": [],
+   "first_hit_deg": {},
+   "contact_at_0": {}
+  },
+  {
+   "asset": "F01",
+   "motion": "crank + reel",
+   "axis": "Y",
+   "range_deg": [
+    0,
+    360
+   ],
+   "excluded_mates": [
+    "Axle"
+   ],
+   "first_hit_deg": {},
+   "contact_at_0": {}
+  },
+  {
+   "asset": "F04",
+   "motion": "crank + reel",
+   "axis": "Y",
+   "range_deg": [
+    0,
+    360
+   ],
+   "excluded_mates": [
+    "Hub",
+    "Hose"
+   ],
+   "first_hit_deg": {},
+   "contact_at_0": {}
+  }
+ ],
+ "ring_spanner": [
+  {
+   "asset": "A01",
+   "flange": "Flange_Discharge",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "A01",
+   "flange": "Flange_Suction",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "C01",
+   "flange": "Flange_P1",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "C01",
+   "flange": "Flange_P2",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "C02",
+   "flange": "Flange_P1",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "C02",
+   "flange": "Flange_P2",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "C03",
+   "flange": "Flange_P1",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "C03",
+   "flange": "Flange_P2",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "C03",
+   "flange": "Flange_P3",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "C04",
+   "flange": "Flange_P1_DN100",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "C04",
+   "flange": "Flange_P2_DN80",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "C05",
+   "flange": "Flange_P1",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "C05",
+   "flange": "Flange_P2",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "C05",
+   "flange": "Flange_P3",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "C05",
+   "flange": "Flange_P4",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "D01",
+   "flange": "Flange_P1",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "D01",
+   "flange": "Flange_P2",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "D02",
+   "flange": "Flange_P1",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "D02",
+   "flange": "Flange_P2",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "D03",
+   "flange": "Flange_Inlet",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "D03",
+   "flange": "Flange_Outlet",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "D05",
+   "flange": "Flange_P1",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "D05",
+   "flange": "Flange_P2",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "E01",
+   "flange": "Flange_Side",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "E01",
+   "flange": "Flange_Top",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "E02",
+   "flange": "Flange_End",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "E02",
+   "flange": "Flange_Top",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "E04",
+   "flange": "Flange_In",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "E04",
+   "flange": "Flange_Out",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "E05",
+   "flange": "Flange_In",
+   "heads": 8,
+   "blocked_heads": {}
+  },
+  {
+   "asset": "E05",
+   "flange": "Flange_Out",
+   "heads": 8,
+   "blocked_heads": {}
+  }
+ ]
+}

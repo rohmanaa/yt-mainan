@@ -1,6 +1,6 @@
 {
  "summary": {
-  "blender": "5.3.1",
+  "blender": "5.0.1",
   "assets": 30,
   "mesh_objects": 217,
   "component_status": {
@@ -13,7 +13,7 @@
   "meshes_inverted": 0,
   "solid_errors": 0,
   "zero_area_faces": 0,
-  "total_faces": 133932,
+  "total_faces": 134466,
   "assets_fully_connected": 30,
   "component_overlaps": 0,
   "contacts_with_sub_micron_overlap": 2,
@@ -904,7 +904,7 @@
    "ngons": 4,
    "open_edges": 0,
    "non_manifold_edges": 0,
-   "signed_volume_cm3": 63400.94,
+   "signed_volume_cm3": 63400.963,
    "zero_area_faces": 0,
    "topology": "planar-dissolved",
    "solid_status": "No error"
@@ -913,7 +913,7 @@
    "asset": "B05",
    "object": "SM_ST001_B05_CableConduits",
    "faces": 792,
-   "ngons": 17,
+   "ngons": 19,
    "open_edges": 0,
    "non_manifold_edges": 0,
    "signed_volume_cm3": 4826.106,
@@ -924,11 +924,11 @@
   {
    "asset": "B05",
    "object": "SM_ST001_B05_ConduitClamps",
-   "faces": 1428,
-   "ngons": 67,
+   "faces": 1502,
+   "ngons": 87,
    "open_edges": 0,
    "non_manifold_edges": 0,
-   "signed_volume_cm3": 424.159,
+   "signed_volume_cm3": 526.066,
    "zero_area_faces": 0,
    "topology": "planar-dissolved",
    "solid_status": "No error"
@@ -1000,7 +1000,7 @@
    "ngons": 0,
    "open_edges": 0,
    "non_manifold_edges": 0,
-   "signed_volume_cm3": 35900.351,
+   "signed_volume_cm3": 35900.352,
    "zero_area_faces": 0,
    "topology": "planar-dissolved",
    "solid_status": "No error"
@@ -1452,11 +1452,11 @@
   {
    "asset": "D02",
    "object": "SM_ST001_D02_ValveBody",
-   "faces": 411,
-   "ngons": 182,
+   "faces": 523,
+   "ngons": 171,
    "open_edges": 0,
    "non_manifold_edges": 0,
-   "signed_volume_cm3": 2727.009,
+   "signed_volume_cm3": 2583.127,
    "zero_area_faces": 0,
    "topology": "planar-dissolved",
    "solid_status": "No error"
@@ -1680,11 +1680,11 @@
   {
    "asset": "D05",
    "object": "SM_ST001_D05_MeterBody",
-   "faces": 504,
-   "ngons": 6,
+   "faces": 788,
+   "ngons": 195,
    "open_edges": 0,
    "non_manifold_edges": 0,
-   "signed_volume_cm3": 3671.176,
+   "signed_volume_cm3": 3585.371,
    "zero_area_faces": 0,
    "topology": "planar-dissolved",
    "solid_status": "No error"
@@ -2256,11 +2256,11 @@
   {
    "asset": "F01",
    "object": "SM_ST001_F01_CrankHandle",
-   "faces": 124,
-   "ngons": 3,
+   "faces": 189,
+   "ngons": 21,
    "open_edges": 0,
    "non_manifold_edges": 0,
-   "signed_volume_cm3": 99.968,
+   "signed_volume_cm3": 86.442,
    "zero_area_faces": 0,
    "topology": "planar-dissolved",
    "solid_status": "No error"
@@ -2284,7 +2284,7 @@
    "ngons": 4,
    "open_edges": 0,
    "non_manifold_edges": 0,
-   "signed_volume_cm3": 997.749,
+   "signed_volume_cm3": 997.748,
    "zero_area_faces": 0,
    "topology": "planar-dissolved",
    "solid_status": "No error"
@@ -2304,11 +2304,11 @@
   {
    "asset": "F01",
    "object": "SM_ST001_F01_SideDiscs",
-   "faces": 809,
-   "ngons": 19,
+   "faces": 808,
+   "ngons": 20,
    "open_edges": 0,
    "non_manifold_edges": 0,
-   "signed_volume_cm3": 12230.442,
+   "signed_volume_cm3": 12230.438,
    "zero_area_faces": 0,
    "topology": "planar-dissolved",
    "solid_status": "No error"

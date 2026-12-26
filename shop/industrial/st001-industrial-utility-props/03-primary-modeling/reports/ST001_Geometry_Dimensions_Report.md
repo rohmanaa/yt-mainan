@@ -13,7 +13,7 @@ Measured from the saved Stage 03 meshes (mm). All sizes are PROPOSED / CUSTOM. P
 | B02 | Distribution Panel | 600.0 | 256.0 | 962.0 | [0.0, -1.0, 62.0] | [0.0, 0.0, 0.0] |
 | B03 | Transformer Unit | 1200.0 | 904.0 | 1395.0 | [0.0, 4.0, 45.0] | [0.0, 0.0, 0.0] |
 | B04 | Industrial Junction Box | 400.0 | 192.0 | 460.0 | [0.0, -5.0, 0.0] | [0.0, 0.0, 0.0] |
-| B05 | Cable Distribution Cabinet | 905.0 | 482.0 | 1800.0 | [5.0, 7.0, -0.0] | [0.0, 0.0, 0.0] |
+| B05 | Cable Distribution Cabinet | 905.0 | 518.0 | 1800.0 | [5.0, 43.0, -0.0] | [0.0, 0.0, 0.0] |
 | C01 | Straight Flanged Pipe | 1000.0 | 220.0 | 220.0 | [0.0, -0.0, -0.0] | [0.0, 0.0, 0.0] |
 | C02 | 90 Degree Pipe Elbow | 360.0 | 220.0 | 360.0 | [0.0, -0.0, -0.0] | [0.0, 0.0, 0.0] |
 | C03 | T-Junction Pipe | 500.0 | 220.0 | 360.0 | [0.0, -0.0, -0.0] | [0.0, 0.0, 0.0] |
@@ -29,7 +29,7 @@ Measured from the saved Stage 03 meshes (mm). All sizes are PROPOSED / CUSTOM. P
 | E03 | Chemical Storage Container | 1202.0 | 1061.0 | 1150.0 | [0.0, 10.0, -0.0] | [0.0, 0.0, 0.0] |
 | E04 | Industrial Filter Housing | 660.0 | 450.0 | 1395.0 | [0.0, -0.0, -0.0] | [0.0, 0.0, 0.0] |
 | E05 | Water Treatment Vessel | 1700.0 | 710.0 | 1770.0 | [0.0, 0.0, -0.0] | [0.0, -0.0, 0.0] |
-| F01 | Cable Reel | 600.0 | 550.0 | 660.0 | [0.0, 50.0, -10.0] | [0.0, 0.0, 0.0] |
+| F01 | Cable Reel | 600.0 | 560.0 | 660.0 | [0.0, 60.0, -10.0] | [0.0, 0.0, 0.0] |
 | F02 | Industrial Work Light | 800.0 | 686.0 | 1820.0 | [0.0, 25.0, 9.0] | [0.0, 0.0, 0.0] |
 | F03 | Emergency Power Box | 500.0 | 286.0 | 650.0 | [0.0, -9.0, -30.0] | [0.0, 0.0, 0.0] |
 | F04 | Wall-mounted Hose Reel | 558.0 | 295.0 | 770.0 | [3.0, 55.0, 0.0] | [0.0, 0.0, 0.0] |

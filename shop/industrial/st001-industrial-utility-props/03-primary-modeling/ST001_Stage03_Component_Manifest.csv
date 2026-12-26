@@ -74,16 +74,16 @@ B04,Industrial Junction Box,B04-03,SM_ST001_B04_CoverLatch,moving,False,IN_BLOCK
 B04,Industrial Junction Box,B04-04,SM_ST001_B04_CableGlands,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,295.4,64.0,60.0,400,192,460,,bottom of body
 B04,Industrial Junction Box,B04-05,SM_ST001_B04_TerminalBlock,bolted/detachable,True,PLANNED_STAGE3,PLANNED,,,,400,192,460,,interior
 B04,Industrial Junction Box,B04-06,SM_ST001_B04_CoverScrews,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,342.0,7.0,342.0,400,192,460,,cover corners
-B05,Cable Distribution Cabinet,B05-01,SM_ST001_B05_Plinth,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,900.0,400.0,100.0,905,482,1800,,floor anchor
-B05,Cable Distribution Cabinet,B05-02,SM_ST001_B05_CabinetBody,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,900.0,400.0,1700.0,905,482,1800,,on Plinth
-B05,Cable Distribution Cabinet,B05-03,SM_ST001_B05_Door_L,moving,False,IN_BLOCKOUT,MODELED_STAGE3,420.0,12.0,1650.0,905,482,1800,,hinged
-B05,Cable Distribution Cabinet,B05-04,SM_ST001_B05_Handle_L,moving,False,IN_BLOCKOUT,MODELED_STAGE3,22.0,24.0,140.0,905,482,1800,,on Door_L
-B05,Cable Distribution Cabinet,B05-05,SM_ST001_B05_Door_R,moving,False,IN_BLOCKOUT,MODELED_STAGE3,420.0,12.0,1650.0,905,482,1800,,hinged
-B05,Cable Distribution Cabinet,B05-06,SM_ST001_B05_Handle_R,moving,False,IN_BLOCKOUT,MODELED_STAGE3,22.0,24.0,140.0,905,482,1800,,on Door_R
-B05,Cable Distribution Cabinet,B05-07,SM_ST001_B05_CableConduits,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,710.0,60.0,620.0,905,482,1800,,floor to cabinet front
-B05,Cable Distribution Cabinet,B05-08,SM_ST001_B05_Hinges,fixed,False,PLANNED_STAGE3,MODELED_STAGE3,897.0,14.2,1304.0,905,482,1800,,doors to body
-B05,Cable Distribution Cabinet,B05-09,SM_ST001_B05_ConduitClamps,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,905.0,82.0,40.0,905,482,1800,,conduit to door frame
-B05,Cable Distribution Cabinet,B05-10,SM_ST001_B05_BusbarTerminals,bolted/detachable,True,PLANNED_STAGE3,PLANNED,,,,905,482,1800,,interior
+B05,Cable Distribution Cabinet,B05-01,SM_ST001_B05_Plinth,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,900.0,400.0,100.0,905,518,1800,,floor anchor
+B05,Cable Distribution Cabinet,B05-02,SM_ST001_B05_CabinetBody,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,900.0,400.0,1700.0,905,518,1800,,on Plinth
+B05,Cable Distribution Cabinet,B05-03,SM_ST001_B05_Door_L,moving,False,IN_BLOCKOUT,MODELED_STAGE3,420.0,12.0,1650.0,905,518,1800,,hinged
+B05,Cable Distribution Cabinet,B05-04,SM_ST001_B05_Handle_L,moving,False,IN_BLOCKOUT,MODELED_STAGE3,22.0,24.0,140.0,905,518,1800,,on Door_L
+B05,Cable Distribution Cabinet,B05-05,SM_ST001_B05_Door_R,moving,False,IN_BLOCKOUT,MODELED_STAGE3,420.0,12.0,1650.0,905,518,1800,,hinged
+B05,Cable Distribution Cabinet,B05-06,SM_ST001_B05_Handle_R,moving,False,IN_BLOCKOUT,MODELED_STAGE3,22.0,24.0,140.0,905,518,1800,,on Door_R
+B05,Cable Distribution Cabinet,B05-07,SM_ST001_B05_CableConduits,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,710.0,60.0,620.0,905,518,1800,,floor to cabinet front
+B05,Cable Distribution Cabinet,B05-08,SM_ST001_B05_Hinges,fixed,False,PLANNED_STAGE3,MODELED_STAGE3,897.0,14.2,1304.0,905,518,1800,,doors to body
+B05,Cable Distribution Cabinet,B05-09,SM_ST001_B05_ConduitClamps,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,905.0,82.0,40.0,905,518,1800,,conduit to door frame
+B05,Cable Distribution Cabinet,B05-10,SM_ST001_B05_BusbarTerminals,bolted/detachable,True,PLANNED_STAGE3,PLANNED,,,,905,518,1800,,interior
 C01,Straight Flanged Pipe,C01-01,SM_ST001_C01_PipeBody,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,954.0,114.3,114.3,1000,220,220,,OD 114.3 wall 3.6 (solid in blockout)
 C01,Straight Flanged Pipe,C01-02,SM_ST001_C01_Flange_P1,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,1000,220,220,,socket P1
 C01,Straight Flanged Pipe,C01-03,SM_ST001_C01_Flange_P2,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,1000,220,220,,socket P2
@@ -188,13 +188,13 @@ E05,Water Treatment Vessel,E05-09,SM_ST001_E05_PanelPost,fixed,False,IN_BLOCKOUT
 E05,Water Treatment Vessel,E05-10,SM_ST001_E05_ControlBox,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,260.0,160.0,420.0,1700,710,1770,,on PanelPost
 E05,Water Treatment Vessel,E05-11,SM_ST001_E05_VesselSupports,fixed,False,PLANNED_STAGE3,MODELED_STAGE3,1230.0,290.0,58.8,1700,710,1770,,vessel to skid
 E05,Water Treatment Vessel,E05-12,SM_ST001_E05_OutletBranches,fixed,False,PLANNED_STAGE3,MODELED_STAGE3,1020.0,23.6,80.0,1700,710,1770,,vessel to Header_Out
-F01,Cable Reel,F01-01,SM_ST001_F01_SideDiscs,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,600.0,364.0,600.0,600,550,660,,on drum
-F01,Cable Reel,F01-02,SM_ST001_F01_Legs,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,507.7,495.0,391.1,600,550,660,,frame
-F01,Cable Reel,F01-03,SM_ST001_F01_Drum,moving,False,IN_BLOCKOUT,MODELED_STAGE3,420.0,316.0,420.0,600,550,660,,rotates on Y
-F01,Cable Reel,F01-04,SM_ST001_F01_Axle,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,50.0,500.0,50.0,600,550,660,,through drum
-F01,Cable Reel,F01-05,SM_ST001_F01_FootBars,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,516.0,496.0,36.0,600,550,660,,floor contact
-F01,Cable Reel,F01-06,SM_ST001_F01_Cable,moving,False,PLANNED_STAGE3,MODELED_STAGE3,469.0,300.0,469.0,600,550,660,,wound on drum
-F01,Cable Reel,F01-07,SM_ST001_F01_CrankHandle,moving,False,PLANNED_STAGE3,MODELED_STAGE3,36.0,118.0,36.0,600,550,660,,on disc
+F01,Cable Reel,F01-01,SM_ST001_F01_SideDiscs,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,600.0,364.0,600.0,600,560,660,,on drum
+F01,Cable Reel,F01-02,SM_ST001_F01_Legs,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,507.7,495.0,391.1,600,560,660,,frame
+F01,Cable Reel,F01-03,SM_ST001_F01_Drum,moving,False,IN_BLOCKOUT,MODELED_STAGE3,420.0,316.0,420.0,600,560,660,,rotates on Y
+F01,Cable Reel,F01-04,SM_ST001_F01_Axle,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,50.0,500.0,50.0,600,560,660,,through drum
+F01,Cable Reel,F01-05,SM_ST001_F01_FootBars,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,516.0,496.0,36.0,600,560,660,,floor contact
+F01,Cable Reel,F01-06,SM_ST001_F01_Cable,moving,False,PLANNED_STAGE3,MODELED_STAGE3,469.0,300.0,469.0,600,560,660,,wound on drum
+F01,Cable Reel,F01-07,SM_ST001_F01_CrankHandle,moving,False,PLANNED_STAGE3,MODELED_STAGE3,153.0,60.0,153.0,600,560,660,,on disc
 F02,Industrial Work Light,F02-01,SM_ST001_F02_TripodLegs,moving,False,IN_BLOCKOUT,MODELED_STAGE3,783.5,686.0,570.0,800,686,1820,,fold at hub
 F02,Industrial Work Light,F02-02,SM_ST001_F02_Mast,moving,False,IN_BLOCKOUT,MODELED_STAGE3,44.0,44.0,980.0,800,686,1820,,telescopic
 F02,Industrial Work Light,F02-03,SM_ST001_F02_Crossbar,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,560.0,64.0,55.0,800,686,1820,,on Mast
