@@ -1,9 +1,13 @@
 """ST001 Stage 04 pilot: cleanup, UV atlas, procedural PBR bake, GLB round trip, previews.
-One asset per category. Stage 03 blend is read only. Run: python scripts/pilot_stage04.py"""
-import os, sys, math, json
+One asset per category. Stage 03 blend is read only (kept as high-poly source). Run: python scripts/pilot_stage04.py [ID ...]"""
+import os, sys, math, json, struct
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bpy, bmesh, numpy as np
-from mathutils import Vector
-from PIL import Image, ImageDraw
+from mathutils import Vector, Matrix
+import manifold3d as m3
+from PIL import Image, ImageDraw, ImageFont
+from scipy.spatial import cKDTree
+import retopo
 OUT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 S3 = f"{os.path.dirname(OUT)}/03-primary-modeling/ST001_Stage03_Primary_Modeling.blend"
 for d in "source glb textures uv renders reports materials".split(): os.makedirs(f"{OUT}/{d}", exist_ok=True)
@@ -18,7 +22,12 @@ PILOT = {"A05": dict(Frame=PW, HubMotor=BL, Blades=ST, GuardRings=ST, GuardSpoke
          "C01": dict(PipeBody=ST, Flange_P1=ST, Flange_P2=ST, GaugeBoss=ST, GaugePlug=ST),
          "D04": dict(ThreadStem=ST, HexNut=ST, Neck=ST, Case=ST, Lens=GL, Needle=PL, DialPlate="DialFace_White"),
          "E04": dict(BasePlate=PW, Legs=PW, Shell=BL, ClampRing=ST, Lid=ST, Nozzle_In=BL, Flange_In=ST, Nozzle_Out=BL, Flange_Out=ST),
-         "F03": dict(BoxBody=PW, Door=BL, Handle=PL, WarningSymbol="SafetyYellow", Hinges=ST)}
+         "F03": dict(BoxBody=PW, Door=BL, Handle=PL, WarningSymbol="SafetyYellow", WarningMarking=PL, Hinges=ST)}
+# texel density tiers (px/m) and map sizes
+TIER = {"A05": ("Hero", 1500, 2000, 4096), "B04": ("Standard", 1000, 1500, 2048), "C01": ("Hero", 1500, 2000, 2048),
+        "D04": ("Small (2K for dial detail)", 800, 1200, 2048), "E04": ("Hero", 1500, 2000, 4096), "F03": ("Standard", 1000, 1500, 2048)}
+BASE_XY = {"A05": (12.8, -.125, 0), "C01": (0, -5.6, 0), "D04": (9.6, -8.4, 0), "E04": (9.6, -11.2, 0), "F03": (6.4, -14.125, -.325)}
+DIAL_C = Vector((9.6, -8.4, .10)); DIAL_R = .046; POSE_BAR = 5
 
 def noise(p, seed):
     i = np.floor(p).astype(np.int64); f = p - i; f = f * f * (3 - 2 * f)
@@ -53,6 +62,109 @@ def material(name, fam, maps=None):
             g.interface.new_socket("Occlusion", socket_type="NodeSocketFloat")
         gn = nt.nodes.new("ShaderNodeGroup"); gn.node_tree = g; L(tex("AO"), gn.inputs["Occlusion"])
     return m
+
+def new_part(like, name, M):
+    o = like.copy(); o.data = like.data.copy(); o.name = o.data.name = name
+    like.users_collection[0].objects.link(o); M.write(o); return o
+
+def extrude_xz(M, loops_front, y_front, y_back):
+    """Closed prism(s) between matching outline loops in the XZ plane (builder frame)."""
+    F = [M.v((x, y_front, z)) for x, z in loops_front]; B = [M.v((x, y_back, z)) for x, z in loops_front]
+    M.bridge(F, B); return F, B
+
+def warning_marking():
+    """Black triangle border + lightning bolt, 0.3 mm proud of the yellow triangle."""
+    M = retopo.Mesh(); yf, yb = -.1381, -.1378
+    out = [(-.07, .39), (.07, .39), (0, .515)]; inn = [(-.0578, .397), (.0578, .397), (0, .5004)]
+    Of = [M.v((x, yf, z)) for x, z in out]; Ob = [M.v((x, yb, z)) for x, z in out]
+    If = [M.v((x, yf, z)) for x, z in inn]; Ib = [M.v((x, yb, z)) for x, z in inn]
+    for a, b in ((Of, If), (If, Ib), (Ib, Ob), (Ob, Of)): M.bridge(a, b)
+    bolt = [(-.002, .474), (-.016, .434), (-.003, .434), (-.010, .399), (.015, .444), (.002, .444), (.010, .474)]
+    F, B = extrude_xz(M, bolt, yf, yb)
+    for q in ((0, 1, 2, 5), (0, 5, 6), (2, 3, 4, 5)): M.F.append([F[i] for i in q][::-1]); M.F.append([B[i] for i in q])
+    return M
+
+def dial_plate():
+    """Plain 64-sided disc; the Stage 03 raised ticks are replaced by printed dial artwork."""
+    M = retopo.Mesh(); N = 64
+    ring = lambda r, y: [M.v((r * math.cos(retopo.TAU * i / N), y, .10 + r * math.sin(retopo.TAU * i / N))) for i in range(N)]
+    for y, flip in ((.001, 0), (.006, 1)):
+        M.bridge(ring(DIAL_R, y), ring(.030, y)); M.bridge(ring(.030, y), ring(.012, y)); M.fan(ring(.012, y), (0, y, .10))
+    M.bridge(ring(DIAL_R, .001), ring(DIAL_R, .006))
+    for v in M.V:                                  # flat seat on top of the neck (z = 55 mm)
+        if abs(v.x) < .0095 and v.z < .05501: v.z = .05501
+    return M
+
+def bar_angle(v):
+    """Clockwise angle from 12 o'clock seen from the front: 0 bar = -135 deg, 16 bar = +135 deg."""
+    return math.radians(-135 + v * 270 / 16)
+
+def dial_art(n=1400):
+    im = Image.new("RGB", (n, n), (232, 232, 226)); d = ImageDraw.Draw(im); c = n / 2; k = c / DIAL_R
+    pt = lambda r, a: (c + r * k * math.sin(a), c - r * k * math.cos(a))
+    font = lambda h: ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", int(h * k))
+    def arc(r, a0, a1): d.line([pt(r, a0 + (a1 - a0) * i / 200) for i in range(201)], fill=(20, 20, 20), width=int(.0006 * k))
+    arc(.0425, bar_angle(0), bar_angle(16))
+    for half in range(33):
+        v = half / 2; a = bar_angle(v)
+        r0, w = (.0355, .0014) if v % 2 == 0 else (.0378, .0009) if v % 1 == 0 else (.0398, .0005)
+        d.line([pt(r0, a), pt(.0425, a)], fill=(20, 20, 20), width=max(2, int(w * k)))
+        if v % 2 == 0: d.text(pt(.0288, a), str(int(v)), font=font(.0068), fill=(15, 15, 15), anchor="mm")
+    d.text((c, c + .0150 * k), "bar", font=font(.0090), fill=(15, 15, 15), anchor="mm")
+    return np.asarray(im, float)
+
+def pose_needle(o):
+    piv = o.matrix_world.translation.copy(); a = bar_angle(POSE_BAR)
+    R = Matrix.Translation(piv) @ Matrix.Rotation(a, 4, "Y") @ Matrix.Translation(-piv)
+    o.data.transform(o.matrix_world.inverted() @ R @ o.matrix_world)
+
+def edge_points(o, step=.00025):
+    """Points sampled along every sharp convex edge of one object."""
+    bm = bmesh.new(); bm.from_mesh(o.data); mw = o.matrix_world; out = []
+    for e in bm.edges:
+        if e.is_manifold and e.is_convex and e.calc_face_angle(0) > math.radians(35):
+            a, b = (np.array(mw @ v.co) for v in e.verts)
+            n = max(2, int(np.linalg.norm(b - a) / step) + 1); out.append(a + (b - a) * np.linspace(0, 1, n)[:, None])
+    bm.free(); return np.concatenate(out) if out else np.full((1, 3), 1e9)
+
+def solid(o):
+    bm = bmesh.new(); bm.from_mesh(o.data); bmesh.ops.triangulate(bm, faces=bm.faces); bm.verts.index_update()
+    v = np.array([(o.matrix_world @ x.co)[:] for x in bm.verts]) * 1000
+    t = np.array([[x.index for x in f.verts] for f in bm.faces], np.uint32); bm.free()
+    return m3.Manifold(m3.Mesh(vert_properties=v.astype(np.float32), tri_verts=t))
+
+def wire_render(obs, path):
+    """Topology view: clay plus the real polygon edges as thin black wire."""
+    sc = bpy.context.scene; old = [(o, list(o.data.materials)) for o in obs]; extra = []
+    def flat(name, v):
+        m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree
+        e = nt.nodes.new("ShaderNodeEmission"); e.inputs[0].default_value = (v, v, v, 1)
+        if v:
+            d = nt.nodes.new("ShaderNodeBsdfDiffuse"); d.inputs[0].default_value = (v, v, v, 1); e = d
+        nt.links.new(e.outputs[0], nt.nodes["Material Output"].inputs[0]); return m
+    clay, black = flat("clay", .55), flat("wire", 0.0)
+    R = max(max(o.dimensions) for o in obs)
+    obs = [o for o in obs if not o.name.endswith("_Lens")]
+    old = [(o, m) for o, m in old if o in obs]
+    for o in bpy.data.objects:
+        if o.name.endswith("_Lens"): o.hide_render = True
+    for o in obs:
+        o.data.materials.clear(); o.data.materials.append(clay)
+        w = o.copy(); w.data = o.data.copy(); sc.collection.objects.link(w); w.data.materials.clear(); w.data.materials.append(black)
+        md = w.modifiers.new("w", "WIREFRAME"); md.thickness = R * .0011; md.use_even_offset = False; extra.append(w)
+    render(obs + extra, path, samples=8)
+    for w in extra: bpy.data.objects.remove(w)
+    for o, mats in old:
+        o.data.materials.clear(); [o.data.materials.append(m) for m in mats]
+
+def glb_check(path):
+    """Read the GLB JSON chunk: images must be embedded, every textured material complete."""
+    b = open(path, "rb").read(); n = struct.unpack_from("<I", b, 12)[0]; j = json.loads(b[20:20 + n])
+    imgs = j.get("images", [])
+    mats = {m["name"]: dict(baseColor="baseColorTexture" in m.get("pbrMetallicRoughness", {}), metallicRoughness="metallicRoughnessTexture" in m.get("pbrMetallicRoughness", {}),
+                            normal="normalTexture" in m, occlusion="occlusionTexture" in m) for m in j["materials"]}
+    return dict(embedded_images=len(imgs), external_uris=sum("uri" in i for i in imgs), textured_slots=mats,
+                all_primitives_have_uv=all("TEXCOORD_0" in p["attributes"] for m in j["meshes"] for p in m["primitives"]))
 
 def stats(obs):
     s = dict(verts=0, faces=0, tris_faces=0, quads=0, ngons=0, triangles=0, non_manifold_edges=0, zero_area=0)
@@ -130,7 +242,7 @@ def save(arr, path):
     return bpy.data.images.load(path)
 
 def bake_ao(obs, res, path):
-    sc = bpy.context.scene; sc.render.engine = "CYCLES"; sc.cycles.samples = 8
+    sc = bpy.context.scene; sc.render.engine = "CYCLES"; sc.cycles.samples = 48
     img = bpy.data.images.new("ao", res, res); img.colorspace_settings.name = "Non-Color"
     m = bpy.data.materials.new("bake"); m.use_nodes = True; n = m.node_tree.nodes.new("ShaderNodeTexImage"); n.image = img; m.node_tree.nodes.active = n
     bpy.ops.object.select_all(action="DESELECT")
@@ -146,8 +258,8 @@ def bake_ao(obs, res, path):
     img.filepath_raw = path; img.file_format = "PNG"; img.save()
     return bpy.data.images.load(path)
 
-def render(obs, path):
-    sc = bpy.context.scene; sc.render.engine = "CYCLES"; sc.cycles.samples = 20; sc.cycles.use_denoising = True
+def render(obs, path, samples=24, close=None):
+    sc = bpy.context.scene; sc.render.engine = "CYCLES"; sc.cycles.samples = samples; sc.cycles.use_denoising = True
     sc.render.resolution_x, sc.render.resolution_y = 800, 680; sc.render.filepath = path
     sc.render.image_settings.file_format = "JPEG"; sc.view_settings.view_transform = "AgX"
     keep = set(obs)
@@ -167,7 +279,9 @@ def render(obs, path):
         l = bpy.data.objects.new("sun", bpy.data.lights.new("sun", "SUN")); l.data.energy = e; l.data.angle = .3
         l.rotation_euler = [math.radians(a) for a in rot]; sc.collection.objects.link(l); made.append(l)
     cam = bpy.data.objects.new("cam", bpy.data.cameras.new("cam")); cam.data.lens = 70; sc.collection.objects.link(cam); made.append(cam); sc.camera = cam
-    d = Vector((.55, -1, .45)).normalized(); cam.location = mid + d * R / math.sin(math.atan(36 / 2 / 70 * .85))
+    d = Vector((.55, -1, .45)).normalized()
+    if close: mid, R, d = mid if close[0] is None else Vector(close[0]), close[1], Vector(close[2]).normalized()
+    cam.data.clip_start = .005; cam.location = mid + d * R / math.sin(math.atan(36 / 2 / 70 * .85))
     cam.rotation_euler = d.to_track_quat("Z", "Y").to_euler()
     bpy.ops.render.render(write_still=True)
     for o in made: bpy.data.objects.remove(o)
@@ -178,64 +292,112 @@ def bbox_mm(obs):
 def run(aid, fams):
     bpy.ops.wm.open_mainfile(filepath=S3)
     obs = [o for o in bpy.data.objects if o.type == "MESH" and o.name.startswith(f"SM_ST001_{aid}_")]
-    assert {o.name.split("_", 3)[3] for o in obs} == set(fams), (aid, [o.name for o in obs])
+    assert {o.name.split("_", 3)[3] for o in obs} == set(fams) - {"WarningMarking"}, (aid, [o.name for o in obs])
     r = dict(asset=aid, source=stats(obs), dims_source_mm=bbox_mm(obs))
+    hp = {o.name: solid(o) for o in obs}
     socks = {o.name: [round(x, 6) for x in o.matrix_world.translation] for o in bpy.data.objects if o.name.startswith(f"SOCKET_") and o.parent == obs[0].parent}
-    for o in obs: o.data = o.data.copy(); cleanup(o)
+    guided = retopo.GUIDED.get(aid, {}); base_off = Vector(BASE_XY.get(aid, (0, 0, 0)))
+    for o in obs:
+        o.data = o.data.copy(); part = o.name.split("_", 3)[3]
+        if part in guided:
+            M = guided[part](); M.shift = M.shift + base_off; M.write(o)
+        elif part == "DialPlate":
+            M = dial_plate(); M.shift = base_off; M.write(o)
+        else: cleanup(o)
+        if part == "Needle": pose_needle(o)
+    bpy.context.view_layer.update()
+    if aid == "F03":
+        M = warning_marking(); M.shift = base_off
+        obs.append(new_part([o for o in obs if o.name.endswith("WarningSymbol")][0], "SM_ST001_F03_WarningMarking", M))
+    r["guided_retopo"] = sorted(guided)
+    sol = {o.name: solid(o) for o in obs}
+    r["volume_vs_highpoly_pct"] = {n.split("_", 3)[3]: round((sol[n].volume() / hp[n].volume() - 1) * 100, 2) for n in hp if n.split("_", 3)[3] in guided}
+    ks = sorted(sol)
+    r["part_overlaps_mm3"] = {f"{a.split('_', 3)[3]}|{b.split('_', 3)[3]}": round(v) for i, a in enumerate(ks) for b in ks[i + 1:] for v in [(sol[a] ^ sol[b]).volume()] if v > 20}
+    if aid == "A05":
+        blades = [o for o in obs if o.name.endswith("_Blades")][0]; piv = np.array(blades.matrix_world.translation) * 1000; hits = []
+        static = [sol[o.name] for o in obs if o is not blades and not o.name.endswith("HubMotor")]
+        for ang in range(0, 360, 5):
+            R = np.array(Matrix.Rotation(math.radians(ang), 3, "Y")); rot = sol[blades.name].transform(np.column_stack([R, piv - R @ piv]))
+            if any((rot ^ s).volume() > 5 for s in static): hits.append(ang)
+        r["fan_sweep_hits_deg"] = hits
     r["optimized"] = stats(obs); r["dims_optimized_mm"] = bbox_mm(obs); r["sockets"] = len(socks)
     bpy.ops.object.select_all(action="DESELECT")
+    packed = [o for o in obs if fams[o.name.split("_", 3)[3]] != GL]
     for o in obs:
-        o.select_set(True)
+        o.select_set(o in packed)
         while o.data.uv_layers: o.data.uv_layers.remove(o.data.uv_layers[0])
         o.data.uv_layers.new(name="UVMap")
-    bpy.context.view_layer.objects.active = obs[0]
+    res = TIER[aid][3]
+    bpy.context.view_layer.objects.active = packed[0]
     bpy.ops.object.mode_set(mode="EDIT"); bpy.ops.mesh.select_all(action="SELECT")
     bpy.ops.uv.smart_project(angle_limit=math.radians(60), island_margin=0, scale_to_bounds=False)
+    if aid == "A05":          # cut the ring-shaped housing UVs into 8 sectors so the atlas packs tighter
+        bpy.ops.object.mode_set(mode="OBJECT")
+        frame_ob = [o for o in obs if o.name.endswith("_Frame")][0]; L = frame_ob.data.uv_layers.active.data
+        c = np.mean([v.co for v in frame_ob.data.vertices], axis=0)
+        for f in frame_ob.data.polygons:
+            d = np.array(f.center) - c; q = int((math.atan2(d[2], d[0]) + math.pi) / (2 * math.pi) * 8) % 8
+            for i in f.loop_indices: L[i].uv.x += 3 * q
+        bpy.ops.object.mode_set(mode="EDIT")
     bpy.ops.uv.select_all(action="SELECT"); bpy.ops.uv.average_islands_scale()
-    bpy.ops.uv.pack_islands(margin_method="FRACTION", margin=.004, rotate=True)
+    bpy.ops.uv.pack_islands(margin_method="FRACTION", margin=.0012 if res > 2048 else .003, rotate=True, shape_method="CONCAVE")
     bpy.ops.object.mode_set(mode="OBJECT")
-    P, U, F, W = triangles(obs, fams)
-    d1 = uv_metrics(P, U, 1)["texel_density_px_per_m"] if False else None
-    probe = uv_metrics(P, U, 4096)["texel_density_px_per_m"]
-    res = next((s for s in (512, 1024, 2048) if probe * s / 4096 >= 900), 2048)
+    P, U, F, W = triangles(packed, fams)
+    res = TIER[aid][3]
     r["resolution"] = res; r["uv"] = uv_metrics(P, U, res)
     tri, bar, cover = raster(U, res); m = tri >= 0
     r["uv"]["overlap_texels"] = int((cover > 1).sum()); r["uv"]["covered_texels"] = int(m.sum())
-    k = tri[m]; b = bar[m]; pos = (P[k] * b[:, :, None]).sum(1); fam = F[k]
-    # distance to own sharp convex edges -> edge wear
-    dist = np.full(len(k), 1.0)
-    for e, (i, j) in enumerate(((1, 2), (2, 0), (0, 1))):
-        a, c = P[k, i], P[k, j]; ab = c - a
-        d = np.linalg.norm(np.cross(pos - a, ab), axis=1) / np.maximum(np.linalg.norm(ab, axis=1), 1e-9)
-        dist = np.where(W[k, e], np.minimum(dist, d), dist)
-    wear = np.clip(1 - dist / .0025, 0, 1) * np.clip((noise(pos * 180, 3) - .45) * 4, 0, 1)
-    mott = noise(pos * 14, 1) - .5; fine = noise(pos * 350, 2) - .5
-    scratch = np.clip((noise(pos * np.array([60, 60, 900]), 5) - .78) * 6, 0, 1)
-    base = np.array([FAM[f][0] for f in FAM], float)[fam]; met = np.array([FAM[f][1] for f in FAM], float)[fam]
-    rough = np.array([FAM[f][2] for f in FAM], float)[fam]
-    base = base * (1 + .05 * mott + .03 * fine)[:, None]
-    brushed = fam == 0
-    rough = rough + .10 * mott + .05 * fine + .10 * scratch + brushed * .12 * (noise(pos * np.array([25, 25, 1200]), 7) - .5)
-    paint = (fam == 1) | (fam == 2) | (fam == 8)
-    base = np.where((paint * wear)[:, None] > 0, base + (np.array([150, 150, 148]) - base) * (.65 * wear * paint)[:, None], base)
-    base = base + (brushed * wear * 28)[:, None]; met = np.maximum(met, paint * (wear > .6)); rough = rough - .08 * wear
-    if aid == "D04":
-        dial = [o for o in obs if o.name.endswith("DialPlate")][0]
-        front = min((dial.matrix_world @ v.co).y for v in dial.data.vertices)
-        tick = (fam == list(FAM).index("DialFace_White")) & (pos[:, 1] < front + .0008); base[tick] = (20, 20, 20)
-    # normal map: gradient of a very shallow height field in the triangle's tangent frame
+    k = tri[m]; bb = bar[m]; del bar, cover, tri; count = len(k)
+    names = list(FAM); part_of = np.concatenate([np.full(len(o.data.loop_triangles), i) for i, o in enumerate(packed)])
+    trees = [cKDTree(edge_points(o)) for o in packed]
+    axis = [int(np.argmax(o.dimensions)) for o in packed]
     e1, e2 = P[:, 1] - P[:, 0], P[:, 2] - P[:, 0]; u1, u2 = U[:, 1] - U[:, 0], U[:, 2] - U[:, 0]
     det = u1[:, 0] * u2[:, 1] - u2[:, 0] * u1[:, 1]; det = np.where(np.abs(det) < 1e-14, 1e-14, det)[:, None]
     T = (e1 * u2[:, 1:2] - e2 * u1[:, 1:2]) / det; B = (e2 * u1[:, 0:1] - e1 * u2[:, 0:1]) / det
     T /= np.maximum(np.linalg.norm(T, axis=1)[:, None], 1e-12); B /= np.maximum(np.linalg.norm(B, axis=1)[:, None], 1e-12)
-    height = lambda p: (.000012 * noise(p * 400, 9) + .00002 * noise(p * 60, 11))
-    h0 = height(pos); eps = .0005
-    g = np.stack([(height(pos + B_ * eps) - h0) / eps for B_ in (T[k], B[k])], 1)
-    nrm = np.stack([-g[:, 0], -g[:, 1], np.ones(len(k))], 1); nrm /= np.linalg.norm(nrm, axis=1)[:, None]
+    base = np.zeros((count, 3), np.float32); met = np.zeros(count, np.float32); rough = np.zeros(count, np.float32); nrm = np.zeros((count, 3), np.float32)
+    art = dial_art() if aid == "D04" else None
+    height = lambda p: .000006 * noise(p * 400, 9) + .000015 * noise(p * 45, 11)
+    for start in range(0, count, 500000):
+        sl = slice(start, start + 500000); kk = k[sl]; pos = (P[kk] * bb[sl][:, :, None]).sum(1); fam = F[kk]; part = part_of[kk]
+        brushed = fam == names.index(ST); paint = (fam == names.index(BL)) | (fam == names.index(PW))
+        col = np.array([FAM[f][0] for f in FAM], float)[fam]; mt = np.array([FAM[f][1] for f in FAM], float)[fam]
+        ro = np.array([FAM[f][2] for f in FAM], float)[fam]
+        # distance to the nearest sharp convex edge of the same part
+        dist = np.ones(len(kk)); across = np.zeros(len(kk))
+        for i, tree in enumerate(trees):
+            sel = part == i
+            if not sel.any(): continue
+            dist[sel] = tree.query(pos[sel], distance_upper_bound=.004, workers=-1)[0]
+            u, v = [x for x in range(3) if x != axis[i]]
+            q = pos[sel]; sc_ = np.full(3, 600.); sc_[axis[i]] = 25
+            across[sel] = noise(q * sc_, 7) - .5
+        dist = np.where(np.isfinite(dist), dist, 1.0)
+        # wear: one continuous band per edge; width and strength vary slowly along it (no thresholded noise)
+        width = .0016 + .0018 * noise(pos * 9, 3)
+        strength = .45 + .55 * noise(pos * 6, 4)
+        t = np.clip(1 - dist / width, 0, 1); wear = t * t * (3 - 2 * t) * strength
+        low = noise(pos * 7, 1) - .5; mid = noise(pos * 30, 2) - .5; fine = noise(pos * 220, 5) - .5
+        col = col * (1 + .035 * low + .015 * mid)[:, None]
+        hard = paint | brushed
+        ro = ro + hard * (.11 * low + .07 * mid + .025 * fine) + brushed * .05 * across - .10 * wear * hard
+        col = col + (paint * wear * .8)[:, None] * (np.array([188, 188, 184]) - col) + (brushed * wear * 22)[:, None]
+        if art is not None:
+            dial = (fam == names.index("DialFace_White")) & (pos[:, 1] < DIAL_C.y + .0012)
+            n = art.shape[0]; q = pos[dial]
+            x = np.clip((q[:, 0] - DIAL_C.x + DIAL_R) / (2 * DIAL_R) * (n - 1), 0, n - 1.001); y = np.clip((DIAL_C.z + DIAL_R - q[:, 2]) / (2 * DIAL_R) * (n - 1), 0, n - 1.001)
+            x0, y0 = x.astype(int), y.astype(int); fx, fy = (x - x0)[:, None], (y - y0)[:, None]
+            col[dial] = (art[y0, x0] * (1 - fx) * (1 - fy) + art[y0, x0 + 1] * fx * (1 - fy) + art[y0 + 1, x0] * (1 - fx) * fy + art[y0 + 1, x0 + 1] * fx * fy)
+        h0 = height(pos); eps = .0005
+        g = np.stack([(height(pos + B_ * eps) - h0) / eps for B_ in (T[kk], B[kk])], 1)
+        nn = np.stack([-g[:, 0], -g[:, 1], np.ones(len(kk))], 1); nn /= np.linalg.norm(nn, axis=1)[:, None]
+        base[sl], met[sl], rough[sl], nrm[sl] = col, mt, ro, nn
+    del bb
     td = f"{OUT}/textures/{aid}"; os.makedirs(td, exist_ok=True)
     def img(vals, fill):
-        a = np.full((res, res) + vals.shape[1:], fill, float); a[m] = vals; return dilate(a, m, 8)
-    ao = bake_ao(obs, res, f"{td}/T_ST001_{aid}_AO.png")
+        a = np.full((res, res) + vals.shape[1:], fill, np.float32); a[m] = vals; return dilate(a, m, 8)
+    ao = bake_ao(obs, res // 2, f"{td}/T_ST001_{aid}_AO.png")
     maps = dict(BaseColor=save(img(base, 128), f"{td}/T_ST001_{aid}_BaseColor.png"), Metallic=save(img(met * 255, 0), f"{td}/T_ST001_{aid}_Metallic.png"),
                 Roughness=save(img(np.clip(rough, .05, 1) * 255, 128), f"{td}/T_ST001_{aid}_Roughness.png"),
                 Normal=save(img(nrm * 127.5 + 127.5, 128) , f"{td}/T_ST001_{aid}_Normal.png"), AO=ao)
@@ -251,6 +413,14 @@ def run(aid, fams):
     for o in obs:
         o.data.materials.clear(); o.data.materials.append(glass if fams[o.name.split("_", 3)[3]] == GL else atlas)
     render(obs, f"{OUT}/renders/ST001_{aid}_preview.jpg")
+    off = base_off if aid != "B04" else Vector((9.6, -2.8, 0))
+    CLOSE = {"A05": ((.36, -.11, .36), .20, (.45, -1, .35)), "B04": ((.17, -.09, .18), .13, (.7, -1, .5)), "C01": ((.5, 0, .06), .11, (.5, -1, .8)),
+             "D04": ((0, 0, .10), .060, (.08, -1, .06)), "E04": ((.26, 0, 1.06), .20, (.8, -1, .45)), "F03": ((0, -.137, .447), .11, (.25, -1, .12))}[aid]
+    ref = Vector((9.6, -8.4, 0)) if aid == "D04" else Vector((6.4, -14.125, -.325)) if aid == "F03" else Vector((12.8, -.125, 0)) if aid == "A05" else off
+    if aid == "B04":
+        V = [o.matrix_world @ Vector(c) for o in obs for c in o.bound_box]; ref = (Vector(map(min, zip(*V))) + Vector(map(max, zip(*V)))) / 2
+    render(obs, f"{OUT}/renders/closeups/ST001_{aid}_closeup.jpg", close=(ref + Vector(CLOSE[0]), CLOSE[1], CLOSE[2]))
+    wire_render(obs, f"{OUT}/renders/topology/ST001_{aid}_wire.jpg")
     # GLB round trip
     bpy.ops.object.select_all(action="DESELECT")
     for o in obs: o.hide_render = False; o.select_set(True)
@@ -258,14 +428,25 @@ def run(aid, fams):
     bpy.ops.export_scene.gltf(filepath=glb, use_selection=True, export_format="GLB", export_yup=True)
     names = sorted(o.name for o in obs); dims = bbox_mm(obs); tris = r["optimized"]["triangles"]
     _sc = bpy.data.scenes.new(f"ST001_{aid}"); [_sc.collection.objects.link(o) for o in obs]
-    bpy.data.libraries.write(f"{OUT}/source/ST001_{aid}_optimized.blend", {_sc}, path_remap="RELATIVE_ALL", compress=True); bpy.data.scenes.remove(_sc)
+    for i in bpy.data.images:          # store texture paths relative to source/
+        if i.source == "FILE" and i.filepath and not i.filepath.startswith("//"):
+            i.filepath = "//" + os.path.relpath(i.filepath, f"{OUT}/source").replace(os.sep, "/")
+    bpy.data.libraries.write(f"{OUT}/source/ST001_{aid}_optimized.blend", {_sc}, path_remap="NONE", compress=True); bpy.data.scenes.remove(_sc)
     bpy.ops.wm.read_factory_settings(use_empty=True); bpy.ops.import_scene.gltf(filepath=glb)
     io = [o for o in bpy.data.objects if o.type == "MESH"]
     for o in io: o.data.calc_loop_triangles()
+    chk = glb_check(glb)
+    imgs = [i for i in bpy.data.images if i.type == "IMAGE" and i.source == "FILE"]
+    chk["reimported_images_loaded"] = all(i.size[0] > 0 and len(i.pixels) > 0 for i in imgs)
+    r["glb_check"] = chk
     r["glb"] = dict(bytes=os.path.getsize(glb), objects_match=sorted(o.name for o in io) == names,
                     triangles_match=sum(len(o.data.loop_triangles) for o in io) == tris,
                     max_dim_error_mm=round(max(abs(a - b) for a, b in zip(bbox_mm(io), dims)), 3),
-                    materials=sorted(mm.name for mm in bpy.data.materials), images=len(bpy.data.images))
+                    materials=sorted(mm.name for mm in bpy.data.materials), images=chk["embedded_images"])
+    bpy.ops.wm.open_mainfile(filepath=f"{OUT}/source/ST001_{aid}_optimized.blend")
+    paths = {i.name: i.filepath for i in bpy.data.images if i.source == "FILE"}
+    chk["source_blend_image_paths"] = paths
+    chk["source_blend_paths_relative_and_exist"] = len(paths) >= 4 and all(p.startswith("//") and os.path.exists(bpy.path.abspath(p)) for p in paths.values())
     print("DONE", aid, json.dumps(r)); return r
 
 if __name__ == "__main__":
@@ -276,4 +457,5 @@ if __name__ == "__main__":
         res[a] = run(a, PILOT[a]); json.dump(res, open(path, "w"), indent=1)
     bpy.ops.wm.read_factory_settings(use_empty=True)
     for f in FAM: material(f"M_ST001_{f}", f).use_fake_user = True
+    bpy.context.preferences.filepaths.save_version = 0
     bpy.ops.wm.save_as_mainfile(filepath=f"{OUT}/materials/ST001_PBR_Material_Library.blend", compress=True)
