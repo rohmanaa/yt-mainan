@@ -1,346 +1,341 @@
-id,object_name,collection,parent,host,material,dim_x_m,dim_y_m,dim_z_m,origin_xyz_m,modelling_stage
-SP4-001,Fuselage_Main,01_Fuselage,PIVOT_Body,,SP_Graphite+SP_Interior,2.6,7.65,1.62,-0.000 4.517 1.663,3
-SP4-002,Lower_Fuselage,01_Fuselage,PIVOT_Body,,SP_Dark_Alloy,2.34,7.65,1.102,0.000 4.517 0.952,3
-SP-002,Nose_Assembly,01_Fuselage,PIVOT_Body,,SP_Titanium,1.03,0.86,0.58,-0.000 0.445 1.053,3
-SP4-004,Seam_Hull_L,01_Fuselage,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.11,0.018,0.55,1.070 6.600 1.550,4
-SP4-005,Seam_Nose_Ring_L,01_Fuselage,PIVOT_Body,Nose_Assembly,SP_Dark_Alloy,0.151,0.016,0.3,0.366 0.580 1.080,4
-SP4-006,Light_Amber_Nose_L_Bezel,01_Fuselage,PIVOT_Body,Nose_Assembly,SP_Dark_Alloy,0.135,0.25,0.065,0.385 0.560 1.000,4
-SP4-007,Light_Amber_Nose_L,01_Fuselage,PIVOT_Body,Light_Amber_Nose_L_Bezel,SP_Amber_Emit,0.108,0.22,0.035,0.394 0.560 1.000,4
-SP4-008,Seam_Hull_R,01_Fuselage,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.109,0.018,0.55,-1.071 6.600 1.550,4
-SP4-009,Seam_Nose_Ring_R,01_Fuselage,PIVOT_Body,Nose_Assembly,SP_Dark_Alloy,0.151,0.016,0.3,-0.366 0.580 1.080,4
-SP4-010,Light_Amber_Nose_R_Bezel,01_Fuselage,PIVOT_Body,Nose_Assembly,SP_Dark_Alloy,0.135,0.25,0.065,-0.385 0.560 1.000,4
-SP4-011,Light_Amber_Nose_R,01_Fuselage,PIVOT_Body,Light_Amber_Nose_R_Bezel,SP_Amber_Emit,0.108,0.22,0.035,-0.394 0.560 1.000,4
-SP4-012,Hatch_Belly_A_Gap,01_Fuselage,PIVOT_Body,Lower_Fuselage,SP_Dark_Alloy,0.485,0.455,0.053,-0.000 1.600 0.717,4
-SP4-013,Hatch_Belly_A,01_Fuselage,PIVOT_Body,Lower_Fuselage,SP_Graphite,0.45,0.42,0.057,-0.000 1.600 0.712,4
-SP4-014,Hatch_Belly_A_Screws,01_Fuselage,PIVOT_Body,Hatch_Belly_A,SP_Dark_Alloy,0.398,0.369,0.048,-0.000 1.600 0.704,4
-SP4-015,Hatch_Belly_A_Hinge_1,01_Fuselage,PIVOT_Body,Hatch_Belly_A,SP_Dark_Alloy,0.072,0.028,0.024,-0.112 1.775 0.683,4
-SP4-016,Hatch_Belly_A_Hinge_2,01_Fuselage,PIVOT_Body,Hatch_Belly_A,SP_Dark_Alloy,0.072,0.028,0.024,0.112 1.775 0.683,4
-SP4-017,Hatch_Belly_A_Latch,01_Fuselage,PIVOT_Body,Hatch_Belly_A,SP_Dark_Alloy,0.11,0.035,0.018,0.000 1.460 0.715,4
-SP4-018,Hatch_Belly_B_Gap,01_Fuselage,PIVOT_Body,Lower_Fuselage,SP_Dark_Alloy,0.435,0.455,0.07,-0.000 6.550 0.788,4
-SP4-019,Hatch_Belly_B,01_Fuselage,PIVOT_Body,Lower_Fuselage,SP_Graphite,0.4,0.42,0.072,-0.000 6.550 0.784,4
-SP4-020,Hatch_Belly_B_Screws,01_Fuselage,PIVOT_Body,Hatch_Belly_B,SP_Dark_Alloy,0.348,0.369,0.062,-0.000 6.550 0.775,4
-SP4-021,Hatch_Belly_B_Hinge_1,01_Fuselage,PIVOT_Body,Hatch_Belly_B,SP_Dark_Alloy,0.064,0.028,0.025,-0.100 6.725 0.794,4
-SP4-022,Hatch_Belly_B_Hinge_2,01_Fuselage,PIVOT_Body,Hatch_Belly_B,SP_Dark_Alloy,0.064,0.028,0.025,0.100 6.725 0.794,4
-SP4-023,Hatch_Belly_B_Latch,01_Fuselage,PIVOT_Body,Hatch_Belly_B,SP_Dark_Alloy,0.11,0.035,0.018,0.000 6.410 0.756,4
-SP4-024,Seam_Nose_Center,01_Fuselage,PIVOT_Body,Nose_Assembly,SP_Dark_Alloy,0.012,0.42,0.139,-0.000 0.600 1.307,4
-SP4-025,Sensor_Housing,01_Fuselage,PIVOT_Body,Lower_Fuselage,SP_Dark_Alloy,0.297,0.297,0.125,0.000 1.050 0.789,4
-SP4-026,Sensor_Lens,01_Fuselage,PIVOT_Body,Sensor_Housing,SP_Glass_Blue,0.11,0.11,0.022,0.000 1.050 0.789,4
-SP-014,Windshield_L,02_Cockpit,PIVOT_Body,,SP_Glass_Blue,0.914,0.95,0.683,0.385 1.515 1.652,3
-SP-012,Side_Glass_L,02_Cockpit,PIVOT_Body,,SP_Glass_Blue,1.15,1.9,0.987,0.727 2.981 2.026,3
-SP4-029,Frame_Lower_L,02_Cockpit,PIVOT_Body,,SP_Dark_Alloy,0.803,2.877,0.53,0.959 2.525 1.601,3
-SP4-030,Frame_Rear_L,02_Cockpit,PIVOT_Body,,SP_Dark_Alloy,1.205,0.759,0.665,0.738 3.725 2.188,3
-SP4-031,Frame_A_L,02_Cockpit,PIVOT_Body,,SP_Dark_Alloy,0.95,0.06,0.592,0.566 2.000 1.813,3
-SP4-032,Frame_B_L,02_Cockpit,PIVOT_Body,,SP_Dark_Alloy,1.156,0.06,0.85,0.679 2.900 2.063,3
-SP-015,Windshield_R,02_Cockpit,PIVOT_Body,,SP_Glass_Blue,0.914,0.95,0.683,-0.385 1.515 1.652,3
-SP-013,Side_Glass_R,02_Cockpit,PIVOT_Body,,SP_Glass_Blue,1.15,1.9,0.987,-0.727 2.981 2.026,3
-SP4-035,Frame_Lower_R,02_Cockpit,PIVOT_Body,,SP_Dark_Alloy,0.803,2.877,0.531,-0.959 2.525 1.601,3
-SP4-036,Frame_Rear_R,02_Cockpit,PIVOT_Body,,SP_Dark_Alloy,1.204,0.759,0.666,-0.738 3.725 2.188,3
-SP4-037,Frame_A_R,02_Cockpit,PIVOT_Body,,SP_Dark_Alloy,0.95,0.06,0.592,-0.566 2.000 1.813,3
-SP4-038,Frame_B_R,02_Cockpit,PIVOT_Body,,SP_Dark_Alloy,1.156,0.06,0.85,-0.679 2.900 2.063,3
-SP4-039,Frame_Center,02_Cockpit,PIVOT_Body,,SP_Titanium,0.066,2.178,1.018,0.000 2.013 2.011,3
-SP4-040,Seat_Base_L,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.3,0.36,0.18,0.360 2.800 1.329,4
-SP4-041,Seat_Pan_L,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Interior,0.46,0.5,0.11,0.360 2.770 1.459,4
-SP4-042,Seat_Back_L,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Interior,0.46,0.241,0.624,0.360 3.070 1.769,4
-SP4-043,Seat_Headrest_L,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Interior,0.28,0.13,0.169,0.360 3.150 2.149,4
-SP4-044,Seat_Bolster_L_1,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.08,0.242,0.492,0.160 3.010 1.729,4
-SP4-045,Seat_Bolster_L_2,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.08,0.242,0.492,0.560 3.010 1.729,4
-SP4-046,Cyclic_L,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.043,0.113,0.368,0.360 2.415 1.374,4
-SP4-047,Cyclic_Grip_L,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Rubber,0.055,0.06,0.1,0.360 2.455 1.584,4
-SP4-048,Dash_Screen_L,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Cyan_Emit,0.27,0.068,0.147,0.300 2.062 1.461,4
-SP4-049,Dash_Bezel_L,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.33,0.101,0.196,0.300 2.040 1.461,4
-SP4-050,Seat_Base_R,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.3,0.36,0.18,-0.360 2.800 1.329,4
-SP4-051,Seat_Pan_R,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Interior,0.46,0.5,0.11,-0.360 2.770 1.459,4
-SP4-052,Seat_Back_R,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Interior,0.46,0.241,0.624,-0.360 3.070 1.769,4
-SP4-053,Seat_Headrest_R,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Interior,0.28,0.13,0.169,-0.360 3.150 2.149,4
-SP4-054,Seat_Bolster_R_1,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.08,0.242,0.492,-0.560 3.010 1.729,4
-SP4-055,Seat_Bolster_R_2,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.08,0.242,0.492,-0.160 3.010 1.729,4
-SP4-056,Cyclic_R,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.043,0.113,0.368,-0.360 2.415 1.374,4
-SP4-057,Cyclic_Grip_R,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Rubber,0.055,0.06,0.1,-0.360 2.455 1.584,4
-SP4-058,Dash_Screen_R,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Cyan_Emit,0.27,0.068,0.147,-0.300 2.062 1.461,4
-SP4-059,Dash_Bezel_R,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.33,0.101,0.196,-0.300 2.040 1.461,4
-SP4-060,Dashboard,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,1.12,0.24,0.36,-0.000 1.930 1.331,4
-SP4-061,Dash_Glareshield,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Interior,1.18,0.32,0.05,-0.000 1.940 1.561,4
-SP4-062,Center_Console,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.2,0.95,0.24,-0.000 2.550 1.328,4
-SP4-063,Console_Switch_1,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Titanium,0.11,0.07,0.03,0.000 2.300 1.463,4
-SP4-064,Console_Switch_2,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Titanium,0.11,0.07,0.03,0.000 2.440 1.463,4
-SP4-065,Console_Switch_3,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Titanium,0.11,0.07,0.03,0.000 2.580 1.463,4
-SP4-066,Console_Switch_4,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Titanium,0.11,0.07,0.03,0.000 2.720 1.463,4
-SP4-067,Cockpit_Bulkhead,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Interior,1.5,0.08,0.62,0.000 3.660 1.592,4
-SP-026,Armor_Nose_Cheek_L,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.79,2.1,0.651,0.871 1.921 1.122,3
-SP-020,Armor_Door_Upper_L,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.414,0.92,0.774,1.173 4.456 1.794,3
-SP-028,Armor_Side_Mid_L,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.347,1.15,0.567,1.157 3.679 1.045,3
-SP-016,Armor_Aft_Shoulder_L,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.532,1.18,0.584,0.950 6.926 1.745,3
-SP-018,Armor_Belly_Skirt_L,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.33,3.05,0.228,0.887 3.928 0.711,3
-SP4-073,Armor_Keel_L,03_Armor_Panels,PIVOT_Body,,SP_Dark_Alloy,0.549,4.0,0.168,0.466 4.322 0.646,3
-SP-024,Armor_Lower_Aft_L,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.572,0.92,0.667,0.790 7.106 1.146,3
-SP-027,Armor_Nose_Cheek_R,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.79,2.1,0.651,-0.871 1.921 1.122,3
-SP-021,Armor_Door_Upper_R,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.414,0.92,0.774,-1.173 4.456 1.794,3
-SP-029,Armor_Side_Mid_R,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.347,1.15,0.567,-1.157 3.679 1.045,3
-SP-017,Armor_Aft_Shoulder_R,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.532,1.18,0.584,-0.950 6.926 1.745,3
-SP-019,Armor_Belly_Skirt_R,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.33,3.05,0.228,-0.887 3.928 0.711,3
-SP4-080,Armor_Keel_R,03_Armor_Panels,PIVOT_Body,,SP_Dark_Alloy,0.549,4.0,0.168,-0.466 4.322 0.646,3
-SP-025,Armor_Lower_Aft_R,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.572,0.92,0.667,-0.790 7.106 1.146,3
-SP4-082,Hatch_Door_L_Gap,03_Armor_Panels,PIVOT_Body,Armor_Door_Upper_L,SP_Dark_Alloy,0.119,0.585,0.335,1.245 4.450 1.720,4
-SP4-083,Hatch_Door_L,03_Armor_Panels,PIVOT_Body,Armor_Door_Upper_L,SP_Titanium,0.113,0.55,0.3,1.249 4.450 1.720,4
-SP4-084,Hatch_Door_L_Screws,03_Armor_Panels,PIVOT_Body,Hatch_Door_L,SP_Dark_Alloy,0.092,0.498,0.251,1.258 4.450 1.720,4
-SP4-085,Hatch_Door_L_Hinge_1,03_Armor_Panels,PIVOT_Body,Hatch_Door_L,SP_Dark_Alloy,0.029,0.088,0.028,1.226 4.312 1.835,4
-SP4-086,Hatch_Door_L_Hinge_2,03_Armor_Panels,PIVOT_Body,Hatch_Door_L,SP_Dark_Alloy,0.029,0.088,0.028,1.227 4.587 1.835,4
-SP4-087,Hatch_Door_L_Latch,03_Armor_Panels,PIVOT_Body,Hatch_Door_L,SP_Dark_Alloy,0.023,0.11,0.035,1.284 4.450 1.640,4
-SP4-088,Hatch_Cheek_L_Gap,03_Armor_Panels,PIVOT_Body,Armor_Nose_Cheek_L,SP_Dark_Alloy,0.167,0.585,0.205,1.084 2.450 1.120,4
-SP4-089,Hatch_Cheek_L,03_Armor_Panels,PIVOT_Body,Armor_Nose_Cheek_L,SP_Titanium,0.154,0.55,0.17,1.088 2.450 1.120,4
-SP4-090,Hatch_Cheek_L_Screws,03_Armor_Panels,PIVOT_Body,Hatch_Cheek_L,SP_Dark_Alloy,0.122,0.5,0.12,1.094 2.450 1.120,4
-SP4-091,Hatch_Cheek_L_Hinge_1,03_Armor_Panels,PIVOT_Body,Hatch_Cheek_L,SP_Dark_Alloy,0.044,0.088,0.028,1.100 2.313 1.170,4
-SP4-092,Hatch_Cheek_L_Hinge_2,03_Armor_Panels,PIVOT_Body,Hatch_Cheek_L,SP_Dark_Alloy,0.039,0.088,0.028,1.138 2.588 1.170,4
-SP4-093,Hatch_Cheek_L_Latch,03_Armor_Panels,PIVOT_Body,Hatch_Cheek_L,SP_Dark_Alloy,0.036,0.11,0.035,1.097 2.450 1.105,4
-SP4-094,Cover_Mid_L_Gap,03_Armor_Panels,PIVOT_Body,Armor_Side_Mid_L,SP_Dark_Alloy,0.127,0.655,0.255,1.214 3.680 1.100,4
-SP4-095,Cover_Mid_L,03_Armor_Panels,PIVOT_Body,Armor_Side_Mid_L,SP_Graphite,0.121,0.62,0.22,1.218 3.680 1.100,4
-SP4-096,Cover_Mid_L_Screws,03_Armor_Panels,PIVOT_Body,Cover_Mid_L,SP_Dark_Alloy,0.098,0.569,0.17,1.227 3.680 1.100,4
-SP4-097,Cover_Mid_L_Hinge_1,03_Armor_Panels,PIVOT_Body,Cover_Mid_L,SP_Dark_Alloy,0.035,0.099,0.028,1.242 3.525 1.175,4
-SP4-098,Cover_Mid_L_Hinge_2,03_Armor_Panels,PIVOT_Body,Cover_Mid_L,SP_Dark_Alloy,0.035,0.099,0.028,1.264 3.835 1.175,4
-SP4-099,Cover_Mid_L_Latch,03_Armor_Panels,PIVOT_Body,Cover_Mid_L,SP_Dark_Alloy,0.03,0.11,0.035,1.216 3.680 1.060,4
-SP4-100,Cover_Aft_L_Gap,03_Armor_Panels,PIVOT_Body,Armor_Aft_Shoulder_L,SP_Dark_Alloy,0.252,0.515,0.275,0.997 6.950 1.720,4
-SP4-101,Cover_Aft_L,03_Armor_Panels,PIVOT_Body,Armor_Aft_Shoulder_L,SP_Graphite,0.238,0.48,0.24,1.002 6.950 1.720,4
-SP4-102,Cover_Aft_L_Screws,03_Armor_Panels,PIVOT_Body,Cover_Aft_L,SP_Dark_Alloy,0.203,0.43,0.191,1.009 6.950 1.720,4
-SP4-103,Cover_Aft_L_Hinge_1,03_Armor_Panels,PIVOT_Body,Cover_Aft_L,SP_Dark_Alloy,0.052,0.077,0.028,1.036 6.830 1.805,4
-SP4-104,Cover_Aft_L_Hinge_2,03_Armor_Panels,PIVOT_Body,Cover_Aft_L,SP_Dark_Alloy,0.054,0.077,0.028,0.951 7.070 1.805,4
-SP4-105,Cover_Aft_L_Latch,03_Armor_Panels,PIVOT_Body,Cover_Aft_L,SP_Dark_Alloy,0.06,0.11,0.035,1.029 6.950 1.670,4
-SP4-106,Fasteners_Nose_Cheek_L,03_Armor_Panels,PIVOT_Body,Armor_Nose_Cheek_L,SP_Titanium,0.549,1.738,0.038,0.957 2.000 1.220,4
-SP4-107,Fasteners_Side_Mid_L,03_Armor_Panels,PIVOT_Body,Armor_Side_Mid_L,SP_Titanium,0.089,0.987,0.038,1.221 3.675 1.120,4
-SP4-108,Fasteners_Belly_Skirt_L,03_Armor_Panels,PIVOT_Body,Armor_Belly_Skirt_L,SP_Titanium,0.168,2.636,0.034,0.959 3.875 0.750,4
-SP4-109,Fasteners_Aft_Shoulder_L,03_Armor_Panels,PIVOT_Body,Armor_Aft_Shoulder_L,SP_Titanium,0.302,0.938,0.038,0.960 7.000 1.720,4
-SP4-110,Light_Cyan_Nose_L_Bezel,03_Armor_Panels,PIVOT_Body,Armor_Nose_Cheek_L,SP_Dark_Alloy,0.381,0.98,0.075,0.816 1.550 1.040,4
-SP4-111,Light_Cyan_Nose_L,03_Armor_Panels,PIVOT_Body,Light_Cyan_Nose_L_Bezel,SP_Cyan_Emit,0.358,0.95,0.045,0.825 1.550 1.040,4
-SP4-112,Light_Amber_Belly_L_Bezel,03_Armor_Panels,PIVOT_Body,Armor_Belly_Skirt_L,SP_Dark_Alloy,0.09,0.21,0.06,0.911 3.000 0.740,4
-SP4-113,Light_Amber_Belly_L,03_Armor_Panels,PIVOT_Body,Light_Amber_Belly_L_Bezel,SP_Amber_Emit,0.056,0.18,0.03,0.920 3.000 0.740,4
-SP4-114,Hatch_Door_R_Gap,03_Armor_Panels,PIVOT_Body,Armor_Door_Upper_R,SP_Dark_Alloy,0.119,0.585,0.335,-1.245 4.450 1.720,4
-SP4-115,Hatch_Door_R,03_Armor_Panels,PIVOT_Body,Armor_Door_Upper_R,SP_Titanium,0.113,0.55,0.3,-1.249 4.450 1.720,4
-SP4-116,Hatch_Door_R_Screws,03_Armor_Panels,PIVOT_Body,Hatch_Door_R,SP_Dark_Alloy,0.092,0.498,0.251,-1.258 4.450 1.720,4
-SP4-117,Hatch_Door_R_Hinge_1,03_Armor_Panels,PIVOT_Body,Hatch_Door_R,SP_Dark_Alloy,0.029,0.088,0.028,-1.226 4.312 1.835,4
-SP4-118,Hatch_Door_R_Hinge_2,03_Armor_Panels,PIVOT_Body,Hatch_Door_R,SP_Dark_Alloy,0.029,0.088,0.028,-1.227 4.587 1.835,4
-SP4-119,Hatch_Door_R_Latch,03_Armor_Panels,PIVOT_Body,Hatch_Door_R,SP_Dark_Alloy,0.023,0.11,0.035,-1.284 4.450 1.640,4
-SP4-120,Hatch_Cheek_R_Gap,03_Armor_Panels,PIVOT_Body,Armor_Nose_Cheek_R,SP_Dark_Alloy,0.167,0.585,0.205,-1.084 2.450 1.120,4
-SP4-121,Hatch_Cheek_R,03_Armor_Panels,PIVOT_Body,Armor_Nose_Cheek_R,SP_Titanium,0.154,0.55,0.17,-1.088 2.450 1.120,4
-SP4-122,Hatch_Cheek_R_Screws,03_Armor_Panels,PIVOT_Body,Hatch_Cheek_R,SP_Dark_Alloy,0.122,0.5,0.12,-1.094 2.450 1.120,4
-SP4-123,Hatch_Cheek_R_Hinge_1,03_Armor_Panels,PIVOT_Body,Hatch_Cheek_R,SP_Dark_Alloy,0.044,0.088,0.028,-1.100 2.313 1.170,4
-SP4-124,Hatch_Cheek_R_Hinge_2,03_Armor_Panels,PIVOT_Body,Hatch_Cheek_R,SP_Dark_Alloy,0.039,0.088,0.028,-1.138 2.588 1.170,4
-SP4-125,Hatch_Cheek_R_Latch,03_Armor_Panels,PIVOT_Body,Hatch_Cheek_R,SP_Dark_Alloy,0.036,0.11,0.035,-1.097 2.450 1.105,4
-SP4-126,Cover_Mid_R_Gap,03_Armor_Panels,PIVOT_Body,Armor_Side_Mid_R,SP_Dark_Alloy,0.127,0.655,0.255,-1.214 3.680 1.100,4
-SP4-127,Cover_Mid_R,03_Armor_Panels,PIVOT_Body,Armor_Side_Mid_R,SP_Graphite,0.121,0.62,0.22,-1.218 3.680 1.100,4
-SP4-128,Cover_Mid_R_Screws,03_Armor_Panels,PIVOT_Body,Cover_Mid_R,SP_Dark_Alloy,0.098,0.569,0.17,-1.227 3.680 1.100,4
-SP4-129,Cover_Mid_R_Hinge_1,03_Armor_Panels,PIVOT_Body,Cover_Mid_R,SP_Dark_Alloy,0.035,0.099,0.028,-1.242 3.525 1.175,4
-SP4-130,Cover_Mid_R_Hinge_2,03_Armor_Panels,PIVOT_Body,Cover_Mid_R,SP_Dark_Alloy,0.035,0.099,0.028,-1.264 3.835 1.175,4
-SP4-131,Cover_Mid_R_Latch,03_Armor_Panels,PIVOT_Body,Cover_Mid_R,SP_Dark_Alloy,0.03,0.11,0.035,-1.216 3.680 1.060,4
-SP4-132,Cover_Aft_R_Gap,03_Armor_Panels,PIVOT_Body,Armor_Aft_Shoulder_R,SP_Dark_Alloy,0.252,0.515,0.275,-0.997 6.950 1.720,4
-SP4-133,Cover_Aft_R,03_Armor_Panels,PIVOT_Body,Armor_Aft_Shoulder_R,SP_Graphite,0.238,0.48,0.24,-1.002 6.950 1.720,4
-SP4-134,Cover_Aft_R_Screws,03_Armor_Panels,PIVOT_Body,Cover_Aft_R,SP_Dark_Alloy,0.203,0.43,0.191,-1.009 6.950 1.720,4
-SP4-135,Cover_Aft_R_Hinge_1,03_Armor_Panels,PIVOT_Body,Cover_Aft_R,SP_Dark_Alloy,0.052,0.077,0.028,-1.036 6.830 1.805,4
-SP4-136,Cover_Aft_R_Hinge_2,03_Armor_Panels,PIVOT_Body,Cover_Aft_R,SP_Dark_Alloy,0.054,0.077,0.028,-0.951 7.070 1.805,4
-SP4-137,Cover_Aft_R_Latch,03_Armor_Panels,PIVOT_Body,Cover_Aft_R,SP_Dark_Alloy,0.06,0.11,0.035,-1.029 6.950 1.670,4
-SP4-138,Fasteners_Nose_Cheek_R,03_Armor_Panels,PIVOT_Body,Armor_Nose_Cheek_R,SP_Titanium,0.549,1.738,0.038,-0.957 2.000 1.220,4
-SP4-139,Fasteners_Side_Mid_R,03_Armor_Panels,PIVOT_Body,Armor_Side_Mid_R,SP_Titanium,0.089,0.987,0.038,-1.221 3.675 1.120,4
-SP4-140,Fasteners_Belly_Skirt_R,03_Armor_Panels,PIVOT_Body,Armor_Belly_Skirt_R,SP_Titanium,0.168,2.636,0.033,-0.959 3.875 0.750,4
-SP4-141,Fasteners_Aft_Shoulder_R,03_Armor_Panels,PIVOT_Body,Armor_Aft_Shoulder_R,SP_Titanium,0.302,0.938,0.038,-0.960 7.000 1.720,4
-SP4-142,Light_Cyan_Nose_R_Bezel,03_Armor_Panels,PIVOT_Body,Armor_Nose_Cheek_R,SP_Dark_Alloy,0.381,0.98,0.075,-0.816 1.550 1.040,4
-SP4-143,Light_Cyan_Nose_R,03_Armor_Panels,PIVOT_Body,Light_Cyan_Nose_R_Bezel,SP_Cyan_Emit,0.358,0.95,0.045,-0.825 1.550 1.040,4
-SP4-144,Light_Amber_Belly_R_Bezel,03_Armor_Panels,PIVOT_Body,Armor_Belly_Skirt_R,SP_Dark_Alloy,0.09,0.21,0.06,-0.911 3.000 0.740,4
-SP4-145,Light_Amber_Belly_R,03_Armor_Panels,PIVOT_Body,Light_Amber_Belly_R_Bezel,SP_Amber_Emit,0.056,0.18,0.03,-0.920 3.000 0.740,4
-SP-042,Rotor_Fairing,04_Main_Rotor,PIVOT_Body,,SP_Titanium,1.0,1.0,0.56,0.000 4.000 2.700,3
-SP-046,Rotor_Mast,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Dark_Alloy,0.28,0.28,0.26,0.000 4.000 3.220,3
-SP-043,Rotor_Hub,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Titanium,1.0,1.0,0.28,0.000 4.000 3.220,3
-SP4-149,Blade_Grip_01,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Dark_Alloy,0.583,0.583,0.19,0.000 4.000 3.220,3
-SP4-150,Rotor_Blade_01,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Graphite+SP_Tip_Amber,4.426,4.426,0.061,0.000 4.000 3.220,3
-SP4-151,Blade_Grip_02,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Dark_Alloy,0.583,0.583,0.19,0.000 4.000 3.220,3
-SP4-152,Rotor_Blade_02,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Graphite+SP_Tip_Amber,4.426,4.426,0.061,0.000 4.000 3.220,3
-SP4-153,Blade_Grip_03,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Dark_Alloy,0.583,0.583,0.19,0.000 4.000 3.220,3
-SP4-154,Rotor_Blade_03,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Graphite+SP_Tip_Amber,4.426,4.426,0.061,0.000 4.000 3.220,3
-SP4-155,Blade_Grip_04,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Dark_Alloy,0.583,0.583,0.19,0.000 4.000 3.220,3
-SP4-156,Rotor_Blade_04,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Graphite+SP_Tip_Amber,4.426,4.426,0.061,0.000 4.000 3.220,3
-SP4-157,Swashplate_Lower,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Mast,SP_Dark_Alloy,0.6,0.6,0.045,0.000 4.000 0.000,4
-SP4-158,Swashplate_Upper,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Mast,SP_Titanium,0.56,0.56,0.035,0.000 4.000 0.000,4
-SP4-159,Hub_Cyan_Ring,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Hub,SP_Cyan_Emit,0.904,0.904,0.04,0.000 4.000 0.000,4
-SP4-160,Pitch_Link_01,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Mast,SP_Titanium,0.213,0.265,0.167,0.219 4.346 3.123,4
-SP4-161,Pitch_Horn_01,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_01,SP_Dark_Alloy,0.126,0.126,0.092,0.346 4.431 3.200,4
-SP4-162,Grip_Collar_01_1,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_01,SP_Titanium,0.195,0.195,0.206,0.354 4.354 3.220,4
-SP4-163,Grip_Collar_01_2,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_01,SP_Dark_Alloy,0.181,0.181,0.187,0.566 4.566 3.220,4
-SP4-164,Hub_Bolts_01,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Hub,SP_Dark_Alloy,0.155,0.155,0.023,0.177 4.177 3.388,4
-SP4-165,Pitch_Link_02,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Mast,SP_Titanium,0.265,0.213,0.167,-0.346 4.219 3.123,4
-SP4-166,Pitch_Horn_02,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_02,SP_Dark_Alloy,0.125,0.125,0.092,-0.431 4.346 3.200,4
-SP4-167,Grip_Collar_02_1,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_02,SP_Titanium,0.195,0.195,0.206,-0.354 4.354 3.220,4
-SP4-168,Grip_Collar_02_2,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_02,SP_Dark_Alloy,0.181,0.181,0.187,-0.566 4.566 3.220,4
-SP4-169,Hub_Bolts_02,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Hub,SP_Dark_Alloy,0.155,0.155,0.023,-0.177 4.177 3.388,4
-SP4-170,Pitch_Link_03,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Mast,SP_Titanium,0.214,0.265,0.168,-0.219 3.654 3.123,4
-SP4-171,Pitch_Horn_03,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_03,SP_Dark_Alloy,0.125,0.125,0.092,-0.346 3.569 3.200,4
-SP4-172,Grip_Collar_03_1,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_03,SP_Titanium,0.195,0.195,0.206,-0.354 3.646 3.220,4
-SP4-173,Grip_Collar_03_2,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_03,SP_Dark_Alloy,0.181,0.181,0.187,-0.566 3.434 3.220,4
-SP4-174,Hub_Bolts_03,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Hub,SP_Dark_Alloy,0.155,0.155,0.023,-0.177 3.823 3.388,4
-SP4-175,Pitch_Link_04,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Mast,SP_Titanium,0.265,0.214,0.168,0.346 3.781 3.123,4
-SP4-176,Pitch_Horn_04,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_04,SP_Dark_Alloy,0.126,0.126,0.092,0.431 3.654 3.200,4
-SP4-177,Grip_Collar_04_1,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_04,SP_Titanium,0.195,0.195,0.206,0.354 3.646 3.220,4
-SP4-178,Grip_Collar_04_2,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_04,SP_Dark_Alloy,0.181,0.181,0.187,0.566 3.434 3.220,4
-SP4-179,Hub_Bolts_04,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Hub,SP_Dark_Alloy,0.155,0.155,0.023,0.177 3.823 3.388,4
-SP-054,Tail_Boom,05_Tail_Assembly,PIVOT_Tail,,SP_Graphite,0.924,3.22,0.85,-0.000 9.424 1.990,3
-SP-047,Fan_Duct,05_Tail_Assembly,PIVOT_Tail,,SP_Titanium,0.676,1.844,1.844,0.000 11.900 1.950,3
-SP-056,Tail_Fin,05_Tail_Assembly,PIVOT_Tail,,SP_Graphite,0.18,1.923,0.897,0.000 12.180 2.964,3
-SP-058,Tail_Ventral_Skeg,05_Tail_Assembly,PIVOT_Tail,,SP_Graphite,0.14,1.341,0.249,-0.000 12.075 1.105,3
-SP-055,Tail_Boom_Fairing,05_Tail_Assembly,PIVOT_Tail,,SP_Graphite,0.12,2.293,0.378,0.000 10.400 2.365,3
-SP-052,Stabilizer_L,05_Tail_Assembly,PIVOT_Tail,,SP_Graphite,0.87,1.045,0.08,0.615 10.325 2.020,3
-SP-050,Stabilizer_Endplate_L,05_Tail_Assembly,PIVOT_Tail,,SP_Graphite,0.06,0.545,0.44,1.070 10.613 2.080,3
-SP-053,Stabilizer_R,05_Tail_Assembly,PIVOT_Tail,,SP_Graphite,0.87,1.045,0.08,-0.615 10.325 2.020,3
-SP-051,Stabilizer_Endplate_R,05_Tail_Assembly,PIVOT_Tail,,SP_Graphite,0.06,0.545,0.44,-1.070 10.613 2.080,3
-SP4-189,Fan_Stator_01,05_Tail_Assembly,PIVOT_Tail,,SP_Dark_Alloy,0.059,0.059,0.68,-0.200 11.900 2.290,3
-SP4-190,Fan_Stator_02,05_Tail_Assembly,PIVOT_Tail,,SP_Dark_Alloy,0.058,0.619,0.392,-0.200 11.606 1.780,3
-SP4-191,Fan_Stator_03,05_Tail_Assembly,PIVOT_Tail,,SP_Dark_Alloy,0.058,0.619,0.392,-0.200 12.194 1.780,3
-SP4-192,Seam_Boom_A_L,05_Tail_Assembly,PIVOT_Tail,Tail_Boom,SP_Dark_Alloy,0.068,0.016,0.36,0.319 8.850 1.980,4
-SP4-193,Seam_Boom_B_L,05_Tail_Assembly,PIVOT_Tail,Tail_Boom,SP_Dark_Alloy,0.048,0.016,0.28,0.211 10.150 2.020,4
-SP4-194,Cover_Boom_L_Gap,05_Tail_Assembly,PIVOT_Tail,Tail_Boom,SP_Dark_Alloy,0.073,0.785,0.205,0.258 9.500 2.010,4
-SP4-195,Cover_Boom_L,05_Tail_Assembly,PIVOT_Tail,Tail_Boom,SP_Titanium,0.068,0.75,0.17,0.263 9.500 2.010,4
-SP4-196,Cover_Boom_L_Screws,05_Tail_Assembly,PIVOT_Tail,Cover_Boom_L,SP_Dark_Alloy,0.06,0.699,0.118,0.273 9.500 2.010,4
-SP4-197,Cover_Boom_L_Hinge_1,05_Tail_Assembly,PIVOT_Tail,Cover_Boom_L,SP_Dark_Alloy,0.029,0.12,0.028,0.287 9.312 2.060,4
-SP4-198,Cover_Boom_L_Hinge_2,05_Tail_Assembly,PIVOT_Tail,Cover_Boom_L,SP_Dark_Alloy,0.029,0.12,0.028,0.265 9.687 2.060,4
-SP4-199,Cover_Boom_L_Latch,05_Tail_Assembly,PIVOT_Tail,Cover_Boom_L,SP_Dark_Alloy,0.02,0.11,0.035,0.272 9.500 1.995,4
-SP4-200,Fasteners_Boom_L,05_Tail_Assembly,PIVOT_Tail,Tail_Boom,SP_Titanium,0.21,2.525,0.184,0.299 9.563 2.010,4
-SP4-201,Light_Amber_Endplate_L_Bezel,05_Tail_Assembly,PIVOT_Tail,Stabilizer_Endplate_L,SP_Dark_Alloy,0.012,0.19,0.07,1.100 10.650 2.080,4
-SP4-202,Light_Amber_Endplate_L,05_Tail_Assembly,PIVOT_Tail,Light_Amber_Endplate_L_Bezel,SP_Amber_Emit,0.008,0.16,0.04,1.108 10.650 2.080,4
-SP4-203,Seam_Boom_A_R,05_Tail_Assembly,PIVOT_Tail,Tail_Boom,SP_Dark_Alloy,0.071,0.016,0.36,-0.319 8.850 1.980,4
-SP4-204,Seam_Boom_B_R,05_Tail_Assembly,PIVOT_Tail,Tail_Boom,SP_Dark_Alloy,0.048,0.016,0.28,-0.211 10.150 2.020,4
-SP4-205,Cover_Boom_R_Gap,05_Tail_Assembly,PIVOT_Tail,Tail_Boom,SP_Dark_Alloy,0.074,0.785,0.205,-0.258 9.500 2.010,4
-SP4-206,Cover_Boom_R,05_Tail_Assembly,PIVOT_Tail,Tail_Boom,SP_Titanium,0.068,0.75,0.17,-0.263 9.500 2.010,4
-SP4-207,Cover_Boom_R_Screws,05_Tail_Assembly,PIVOT_Tail,Cover_Boom_R,SP_Dark_Alloy,0.06,0.699,0.118,-0.273 9.500 2.010,4
-SP4-208,Cover_Boom_R_Hinge_1,05_Tail_Assembly,PIVOT_Tail,Cover_Boom_R,SP_Dark_Alloy,0.029,0.12,0.028,-0.287 9.312 2.060,4
-SP4-209,Cover_Boom_R_Hinge_2,05_Tail_Assembly,PIVOT_Tail,Cover_Boom_R,SP_Dark_Alloy,0.029,0.12,0.028,-0.265 9.687 2.060,4
-SP4-210,Cover_Boom_R_Latch,05_Tail_Assembly,PIVOT_Tail,Cover_Boom_R,SP_Dark_Alloy,0.02,0.11,0.035,-0.272 9.500 1.995,4
-SP4-211,Fasteners_Boom_R,05_Tail_Assembly,PIVOT_Tail,Tail_Boom,SP_Titanium,0.21,2.525,0.184,-0.299 9.563 2.010,4
-SP4-212,Light_Amber_Endplate_R_Bezel,05_Tail_Assembly,PIVOT_Tail,Stabilizer_Endplate_R,SP_Dark_Alloy,0.012,0.19,0.07,-1.100 10.650 2.080,4
-SP4-213,Light_Amber_Endplate_R,05_Tail_Assembly,PIVOT_Tail,Light_Amber_Endplate_R_Bezel,SP_Amber_Emit,0.008,0.16,0.04,-1.108 10.650 2.080,4
-SP4-214,Hatch_Boom_Top_Gap,05_Tail_Assembly,PIVOT_Tail,Tail_Boom,SP_Dark_Alloy,0.215,0.635,0.041,-0.000 9.400 2.287,4
-SP4-215,Hatch_Boom_Top,05_Tail_Assembly,PIVOT_Tail,Tail_Boom,SP_Graphite,0.18,0.6,0.042,0.000 9.400 2.291,4
-SP4-216,Hatch_Boom_Top_Screws,05_Tail_Assembly,PIVOT_Tail,Hatch_Boom_Top,SP_Dark_Alloy,0.128,0.549,0.036,0.000 9.400 2.300,4
-SP4-217,Hatch_Boom_Top_Hinge_1,05_Tail_Assembly,PIVOT_Tail,Hatch_Boom_Top,SP_Dark_Alloy,0.029,0.028,0.023,-0.045 9.665 2.294,4
-SP4-218,Hatch_Boom_Top_Hinge_2,05_Tail_Assembly,PIVOT_Tail,Hatch_Boom_Top,SP_Dark_Alloy,0.029,0.028,0.023,0.045 9.665 2.294,4
-SP4-219,Hatch_Boom_Top_Latch,05_Tail_Assembly,PIVOT_Tail,Hatch_Boom_Top,SP_Dark_Alloy,0.11,0.035,0.015,0.000 9.170 2.310,4
-SP4-220,Duct_Cyan_Ring_L,05_Tail_Assembly,PIVOT_Tail,Fan_Duct,SP_Cyan_Emit,0.028,1.479,1.479,0.000 11.900 1.950,4
-SP4-221,Duct_Lip_L,05_Tail_Assembly,PIVOT_Tail,Fan_Duct,SP_Dark_Alloy,0.033,1.653,1.653,0.000 11.900 1.950,4
-SP4-222,Duct_Bolts_L,05_Tail_Assembly,PIVOT_Tail,Fan_Duct,SP_Titanium,0.018,1.725,1.725,0.297 11.900 1.950,4
-SP4-223,Duct_Cyan_Ring_R,05_Tail_Assembly,PIVOT_Tail,Fan_Duct,SP_Cyan_Emit,0.028,1.479,1.479,0.000 11.900 1.950,4
-SP4-224,Duct_Lip_R,05_Tail_Assembly,PIVOT_Tail,Fan_Duct,SP_Dark_Alloy,0.033,1.653,1.653,0.000 11.900 1.950,4
-SP4-225,Duct_Bolts_R,05_Tail_Assembly,PIVOT_Tail,Fan_Duct,SP_Titanium,0.018,1.725,1.725,-0.297 11.900 1.950,4
-SP4-226,Light_Amber_Skeg_L_Bezel,05_Tail_Assembly,PIVOT_Tail,Tail_Ventral_Skeg,SP_Dark_Alloy,0.012,0.23,0.06,0.070 11.950 1.150,4
-SP4-227,Light_Amber_Skeg_L,05_Tail_Assembly,PIVOT_Tail,Light_Amber_Skeg_L_Bezel,SP_Amber_Emit,0.008,0.2,0.03,0.078 11.950 1.150,4
-SP4-228,Light_Amber_Skeg_R_Bezel,05_Tail_Assembly,PIVOT_Tail,Tail_Ventral_Skeg,SP_Dark_Alloy,0.012,0.23,0.06,-0.070 11.950 1.150,4
-SP4-229,Light_Amber_Skeg_R,05_Tail_Assembly,PIVOT_Tail,Light_Amber_Skeg_R_Bezel,SP_Amber_Emit,0.008,0.2,0.03,-0.078 11.950 1.150,4
-SP-070,Fan_Hub,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.44,0.435,0.435,0.000 11.900 1.950,3
-SP-059,Fan_Blade_01,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.214,0.443,0.000 11.900 1.950,3
-SP-060,Fan_Blade_02,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.377,0.461,0.000 11.900 1.950,3
-SP-061,Fan_Blade_03,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.471,0.333,0.000 11.900 1.950,3
-SP-062,Fan_Blade_04,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.462,0.225,0.000 11.900 1.950,3
-SP-063,Fan_Blade_05,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.442,0.414,0.000 11.900 1.950,3
-SP-064,Fan_Blade_06,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.282,0.471,0.000 11.900 1.950,3
-SP-065,Fan_Blade_07,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.282,0.471,0.000 11.900 1.950,3
-SP-066,Fan_Blade_08,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.442,0.414,0.000 11.900 1.950,3
-SP-067,Fan_Blade_09,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.462,0.225,0.000 11.900 1.950,3
-SP-068,Fan_Blade_10,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.471,0.333,0.000 11.900 1.950,3
-SP-069,Fan_Blade_11,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.377,0.461,0.000 11.900 1.950,3
-SP4-242,Fan_Spinner_L,06_Tail_Fan,PIVOT_Tail_Fan,Fan_Hub,SP_Titanium,0.105,0.261,0.261,0.000 11.900 1.950,4
-SP4-243,Fan_Spinner_R,06_Tail_Fan,PIVOT_Tail_Fan,Fan_Hub,SP_Titanium,0.105,0.261,0.261,0.000 11.900 1.950,4
-SP4-244,Wheel_Nose_R,07_Landing_Gear,PIVOT_Gear_Nose,,SP_Rubber,0.23,0.56,0.56,-0.170 1.850 0.280,3
-SP4-245,Wheel_Nose_L,07_Landing_Gear,PIVOT_Gear_Nose,,SP_Rubber,0.23,0.56,0.56,0.170 1.850 0.280,3
-SP-084,Nose_Axle,07_Landing_Gear,PIVOT_Gear_Nose,,SP_Dark_Alloy,0.4,0.1,0.1,-0.000 1.850 0.280,3
-SP-085,Nose_Strut_Lower,07_Landing_Gear,PIVOT_Gear_Nose,,SP_Titanium,0.11,0.204,0.335,0.000 1.900 0.430,3
-SP-086,Nose_Strut_Upper,07_Landing_Gear,PIVOT_Gear_Nose,,SP_Titanium,0.17,0.242,0.31,0.000 1.980 0.670,3
-SP4-249,Wheel_Main_L_Inner,07_Landing_Gear,PIVOT_Gear_Main_L,,SP_Rubber,0.31,0.76,0.76,1.400 6.000 0.380,3
-SP4-250,Wheel_Main_L_Outer,07_Landing_Gear,PIVOT_Gear_Main_L,,SP_Rubber,0.33,0.76,0.76,1.735 6.000 0.380,3
-SP-076,Main_Axle_L,07_Landing_Gear,PIVOT_Gear_Main_L,,SP_Dark_Alloy,0.67,0.13,0.13,1.415 6.000 0.380,3
-SP-080,Main_Strut_Lower_L,07_Landing_Gear,PIVOT_Gear_Main_L,,SP_Titanium,0.16,0.234,0.38,1.140 5.950 0.550,3
-SP-082,Main_Strut_Upper_L,07_Landing_Gear,PIVOT_Gear_Main_L,,SP_Titanium,0.2,0.273,0.428,1.165 5.855 0.870,3
-SP-078,Main_Drag_Brace_L,07_Landing_Gear,PIVOT_Gear_Main_L,,SP_Dark_Alloy,0.11,0.325,0.698,1.115 6.125 0.785,3
-SP-074,Gear_Sponson_L,07_Landing_Gear,PIVOT_Body,,SP_Graphite,0.75,2.3,0.478,1.119 5.450 1.172,3
-SP4-256,Wheel_Main_R_Inner,07_Landing_Gear,PIVOT_Gear_Main_R,,SP_Rubber,0.31,0.76,0.76,-1.400 6.000 0.380,3
-SP4-257,Wheel_Main_R_Outer,07_Landing_Gear,PIVOT_Gear_Main_R,,SP_Rubber,0.33,0.76,0.76,-1.735 6.000 0.380,3
-SP-077,Main_Axle_R,07_Landing_Gear,PIVOT_Gear_Main_R,,SP_Dark_Alloy,0.67,0.13,0.13,-1.415 6.000 0.380,3
-SP-081,Main_Strut_Lower_R,07_Landing_Gear,PIVOT_Gear_Main_R,,SP_Titanium,0.16,0.234,0.38,-1.140 5.950 0.550,3
-SP-083,Main_Strut_Upper_R,07_Landing_Gear,PIVOT_Gear_Main_R,,SP_Titanium,0.199,0.273,0.429,-1.165 5.855 0.870,3
-SP-079,Main_Drag_Brace_R,07_Landing_Gear,PIVOT_Gear_Main_R,,SP_Dark_Alloy,0.11,0.325,0.698,-1.115 6.125 0.785,3
-SP-075,Gear_Sponson_R,07_Landing_Gear,PIVOT_Body,,SP_Graphite,0.75,2.3,0.478,-1.119 5.450 1.172,3
-SP4-263,Light_Amber_Sponson_L_Bezel,07_Landing_Gear,PIVOT_Body,Gear_Sponson_L,SP_Dark_Alloy,0.012,0.37,0.07,1.600 5.450 1.140,4
-SP4-264,Light_Amber_Sponson_L,07_Landing_Gear,PIVOT_Body,Light_Amber_Sponson_L_Bezel,SP_Amber_Emit,0.008,0.34,0.04,1.608 5.450 1.140,4
-SP4-265,Seam_Sponson_L,07_Landing_Gear,PIVOT_Body,Gear_Sponson_L,SP_Dark_Alloy,0.156,0.016,0.3,1.586 4.950 1.170,4
-SP4-266,Light_Amber_Sponson_R_Bezel,07_Landing_Gear,PIVOT_Body,Gear_Sponson_R,SP_Dark_Alloy,0.012,0.37,0.07,-1.600 5.450 1.140,4
-SP4-267,Light_Amber_Sponson_R,07_Landing_Gear,PIVOT_Body,Light_Amber_Sponson_R_Bezel,SP_Amber_Emit,0.008,0.34,0.04,-1.608 5.450 1.140,4
-SP4-268,Seam_Sponson_R,07_Landing_Gear,PIVOT_Body,Gear_Sponson_R,SP_Dark_Alloy,0.156,0.016,0.3,-1.586 4.950 1.170,4
-SP-100,Wheel_Nose_L_Rim,07_Landing_Gear,PIVOT_Gear_Nose,Wheel_Nose_L,SP_Titanium,0.022,0.314,0.314,0.170 1.850 0.280,4
-SP-099,Wheel_Nose_L_Cap,07_Landing_Gear,PIVOT_Gear_Nose,Wheel_Nose_L,SP_Dark_Alloy,0.04,0.112,0.112,0.170 1.850 0.280,4
-SP4-271,Wheel_Nose_L_Lugs,07_Landing_Gear,PIVOT_Gear_Nose,Wheel_Nose_L,SP_Titanium,0.018,0.199,0.176,0.263 1.850 0.280,4
-SP4-272,Wheel_Main_L_Rim,07_Landing_Gear,PIVOT_Gear_Main_L,Wheel_Main_L_Outer,SP_Titanium,0.022,0.426,0.426,1.735 6.000 0.380,4
-SP4-273,Wheel_Main_L_Cap,07_Landing_Gear,PIVOT_Gear_Main_L,Wheel_Main_L_Outer,SP_Dark_Alloy,0.038,0.152,0.152,1.735 6.000 0.380,4
-SP4-274,Wheel_Main_L_Lugs,07_Landing_Gear,PIVOT_Gear_Main_L,Wheel_Main_L_Outer,SP_Titanium,0.018,0.27,0.238,1.878 6.000 0.380,4
-SP4-275,Main_Shock_Collar_L_1,07_Landing_Gear,PIVOT_Gear_Main_L,Main_Strut_Upper_L,SP_Dark_Alloy,0.203,0.227,0.176,1.150 5.910 0.705,4
-SP4-276,Main_Shock_Collar_L_2,07_Landing_Gear,PIVOT_Gear_Main_L,Main_Strut_Upper_L,SP_Dark_Alloy,0.228,0.244,0.184,1.176 5.810 1.000,4
-SP4-277,Main_Shock_Collar_L_3,07_Landing_Gear,PIVOT_Gear_Main_L,Main_Strut_Lower_L,SP_Dark_Alloy,0.192,0.211,0.153,1.131 5.995 0.410,4
-SP4-278,Main_Damper_Rod_L,07_Landing_Gear,PIVOT_Gear_Main_L,Main_Strut_Lower_L,SP_Titanium,0.065,0.153,0.308,1.135 5.730 0.595,4
-SP4-279,Main_Damper_Body_L,07_Landing_Gear,PIVOT_Gear_Main_L,Main_Strut_Upper_L,SP_Dark_Alloy,0.115,0.173,0.381,1.150 5.640 0.880,4
-SP4-280,Main_Damper_Clevis_L,07_Landing_Gear,PIVOT_Gear_Main_L,Main_Strut_Lower_L,SP_Dark_Alloy,0.079,0.218,0.069,1.125 5.882 0.450,4
-SP4-281,Main_Bracket_L,07_Landing_Gear,PIVOT_Body,Gear_Sponson_L,SP_Dark_Alloy,0.109,0.33,0.109,1.180 5.715 1.070,4
-SP-103,Wheel_Nose_R_Rim,07_Landing_Gear,PIVOT_Gear_Nose,Wheel_Nose_R,SP_Titanium,0.022,0.314,0.314,-0.170 1.850 0.280,4
-SP-102,Wheel_Nose_R_Cap,07_Landing_Gear,PIVOT_Gear_Nose,Wheel_Nose_R,SP_Dark_Alloy,0.04,0.112,0.112,-0.170 1.850 0.280,4
-SP4-284,Wheel_Nose_R_Lugs,07_Landing_Gear,PIVOT_Gear_Nose,Wheel_Nose_R,SP_Titanium,0.018,0.199,0.176,-0.263 1.850 0.280,4
-SP4-285,Wheel_Main_R_Rim,07_Landing_Gear,PIVOT_Gear_Main_R,Wheel_Main_R_Outer,SP_Titanium,0.022,0.426,0.426,-1.735 6.000 0.380,4
-SP4-286,Wheel_Main_R_Cap,07_Landing_Gear,PIVOT_Gear_Main_R,Wheel_Main_R_Outer,SP_Dark_Alloy,0.038,0.152,0.152,-1.735 6.000 0.380,4
-SP4-287,Wheel_Main_R_Lugs,07_Landing_Gear,PIVOT_Gear_Main_R,Wheel_Main_R_Outer,SP_Titanium,0.018,0.27,0.238,-1.878 6.000 0.380,4
-SP4-288,Main_Shock_Collar_R_1,07_Landing_Gear,PIVOT_Gear_Main_R,Main_Strut_Upper_R,SP_Dark_Alloy,0.202,0.226,0.179,-1.150 5.910 0.705,4
-SP4-289,Main_Shock_Collar_R_2,07_Landing_Gear,PIVOT_Gear_Main_R,Main_Strut_Upper_R,SP_Dark_Alloy,0.227,0.242,0.184,-1.176 5.810 1.000,4
-SP4-290,Main_Shock_Collar_R_3,07_Landing_Gear,PIVOT_Gear_Main_R,Main_Strut_Lower_R,SP_Dark_Alloy,0.192,0.21,0.155,-1.131 5.995 0.410,4
-SP4-291,Main_Damper_Rod_R,07_Landing_Gear,PIVOT_Gear_Main_R,Main_Strut_Lower_R,SP_Titanium,0.065,0.152,0.308,-1.135 5.730 0.595,4
-SP4-292,Main_Damper_Body_R,07_Landing_Gear,PIVOT_Gear_Main_R,Main_Strut_Upper_R,SP_Dark_Alloy,0.114,0.173,0.381,-1.150 5.640 0.880,4
-SP4-293,Main_Damper_Clevis_R,07_Landing_Gear,PIVOT_Gear_Main_R,Main_Strut_Lower_R,SP_Dark_Alloy,0.079,0.218,0.069,-1.125 5.882 0.450,4
-SP4-294,Main_Bracket_R,07_Landing_Gear,PIVOT_Body,Gear_Sponson_R,SP_Dark_Alloy,0.109,0.33,0.109,-1.180 5.715 1.070,4
-SP4-295,Nose_Shock_Collar_1,07_Landing_Gear,PIVOT_Gear_Nose,Nose_Strut_Upper,SP_Dark_Alloy,0.197,0.203,0.088,-0.000 1.950 0.588,4
-SP4-296,Nose_Shock_Collar_2,07_Landing_Gear,PIVOT_Gear_Nose,Nose_Strut_Upper,SP_Dark_Alloy,0.226,0.232,0.113,-0.000 2.015 0.778,4
-SP4-297,Nose_Torque_Link_A,07_Landing_Gear,PIVOT_Gear_Nose,Nose_Strut_Lower,SP_Titanium,0.051,0.245,0.165,0.000 2.010 0.460,4
-SP4-298,Nose_Torque_Link_B,07_Landing_Gear,PIVOT_Gear_Nose,Nose_Strut_Upper,SP_Titanium,0.05,0.159,0.174,-0.000 2.060 0.590,4
-SP4-299,Air_Intake_Side_L,08_Engine_Housing,PIVOT_Body,,SP_Graphite,0.365,1.3,0.477,1.224 5.653 1.672,3
-SP4-300,Air_Intake_Side_R,08_Engine_Housing,PIVOT_Body,,SP_Graphite,0.365,1.3,0.477,-1.224 5.653 1.672,3
-SP-105,Engine_Housing,08_Engine_Housing,PIVOT_Body,,SP_Graphite,1.718,3.53,0.759,-0.000 5.845 2.434,3
-SP-106,Engine_TopCover,08_Engine_Housing,PIVOT_Body,,SP_Graphite,0.957,1.75,0.339,0.000 5.587 2.866,3
-SP4-303,Intake_Dark_L,08_Engine_Housing,PIVOT_Body,Air_Intake_Side_L,SP_Dark_Alloy,0.181,0.95,0.292,1.238 5.650 1.672,4
-SP4-304,Intake_Louver_L_1,08_Engine_Housing,PIVOT_Body,Intake_Dark_L,SP_Titanium,0.117,0.9,0.038,1.301 5.650 1.555,4
-SP4-305,Intake_Louver_L_2,08_Engine_Housing,PIVOT_Body,Intake_Dark_L,SP_Titanium,0.132,0.9,0.038,1.279 5.650 1.614,4
-SP4-306,Intake_Louver_L_3,08_Engine_Housing,PIVOT_Body,Intake_Dark_L,SP_Titanium,0.132,0.9,0.038,1.261 5.650 1.672,4
-SP4-307,Intake_Louver_L_4,08_Engine_Housing,PIVOT_Body,Intake_Dark_L,SP_Titanium,0.132,0.9,0.038,1.244 5.650 1.731,4
-SP4-308,Intake_Louver_L_5,08_Engine_Housing,PIVOT_Body,Intake_Dark_L,SP_Titanium,0.135,0.9,0.038,1.228 5.650 1.790,4
-SP4-309,Engine_Grille_Mid_Back_L,08_Engine_Housing,PIVOT_Body,Engine_Housing,SP_Dark_Alloy,0.099,0.92,0.13,0.691 5.000 2.470,4
-SP4-310,Engine_Louver_Mid_L_1,08_Engine_Housing,PIVOT_Body,Engine_Grille_Mid_Back_L,SP_Titanium,0.103,0.045,0.12,0.708 4.679 2.470,4
-SP4-311,Engine_Louver_Mid_L_2,08_Engine_Housing,PIVOT_Body,Engine_Grille_Mid_Back_L,SP_Titanium,0.084,0.045,0.12,0.710 4.893 2.470,4
-SP4-312,Engine_Louver_Mid_L_3,08_Engine_Housing,PIVOT_Body,Engine_Grille_Mid_Back_L,SP_Titanium,0.064,0.045,0.12,0.712 5.107 2.470,4
-SP4-313,Engine_Louver_Mid_L_4,08_Engine_Housing,PIVOT_Body,Engine_Grille_Mid_Back_L,SP_Titanium,0.046,0.045,0.12,0.714 5.321 2.470,4
-SP4-314,Engine_Grille_Aft_Back_L,08_Engine_Housing,PIVOT_Body,Engine_Housing,SP_Dark_Alloy,0.339,0.55,0.13,0.456 7.100 2.470,4
-SP4-315,Engine_Louver_Aft_L_1,08_Engine_Housing,PIVOT_Body,Engine_Grille_Aft_Back_L,SP_Titanium,0.117,0.045,0.12,0.563 6.933 2.470,4
-SP4-316,Engine_Louver_Aft_L_2,08_Engine_Housing,PIVOT_Body,Engine_Grille_Aft_Back_L,SP_Titanium,0.152,0.045,0.12,0.485 7.100 2.470,4
-SP4-317,Engine_Louver_Aft_L_3,08_Engine_Housing,PIVOT_Body,Engine_Grille_Aft_Back_L,SP_Titanium,0.165,0.045,0.12,0.402 7.267 2.470,4
-SP4-318,Hatch_Engine_L_Gap,08_Engine_Housing,PIVOT_Body,Engine_Housing,SP_Dark_Alloy,0.142,0.615,0.205,0.751 6.100 2.430,4
-SP4-319,Hatch_Engine_L,08_Engine_Housing,PIVOT_Body,Engine_Housing,SP_Graphite,0.139,0.58,0.17,0.755 6.100 2.430,4
-SP4-320,Hatch_Engine_L_Screws,08_Engine_Housing,PIVOT_Body,Hatch_Engine_L,SP_Dark_Alloy,0.119,0.53,0.119,0.764 6.100 2.430,4
-SP4-321,Hatch_Engine_L_Latch,08_Engine_Housing,PIVOT_Body,Hatch_Engine_L,SP_Dark_Alloy,0.036,0.11,0.035,0.766 6.100 2.415,4
-SP4-322,Intake_Dark_R,08_Engine_Housing,PIVOT_Body,Air_Intake_Side_R,SP_Dark_Alloy,0.181,0.95,0.292,-1.238 5.650 1.672,4
-SP4-323,Intake_Louver_R_1,08_Engine_Housing,PIVOT_Body,Intake_Dark_R,SP_Titanium,0.117,0.9,0.038,-1.301 5.650 1.555,4
-SP4-324,Intake_Louver_R_2,08_Engine_Housing,PIVOT_Body,Intake_Dark_R,SP_Titanium,0.132,0.9,0.038,-1.279 5.650 1.614,4
-SP4-325,Intake_Louver_R_3,08_Engine_Housing,PIVOT_Body,Intake_Dark_R,SP_Titanium,0.132,0.9,0.038,-1.261 5.650 1.672,4
-SP4-326,Intake_Louver_R_4,08_Engine_Housing,PIVOT_Body,Intake_Dark_R,SP_Titanium,0.132,0.9,0.038,-1.244 5.650 1.731,4
-SP4-327,Intake_Louver_R_5,08_Engine_Housing,PIVOT_Body,Intake_Dark_R,SP_Titanium,0.135,0.9,0.038,-1.228 5.650 1.790,4
-SP4-328,Engine_Grille_Mid_Back_R,08_Engine_Housing,PIVOT_Body,Engine_Housing,SP_Dark_Alloy,0.099,0.92,0.13,-0.691 5.000 2.470,4
-SP4-329,Engine_Louver_Mid_R_1,08_Engine_Housing,PIVOT_Body,Engine_Grille_Mid_Back_R,SP_Titanium,0.103,0.045,0.12,-0.708 4.679 2.470,4
-SP4-330,Engine_Louver_Mid_R_2,08_Engine_Housing,PIVOT_Body,Engine_Grille_Mid_Back_R,SP_Titanium,0.084,0.045,0.12,-0.710 4.893 2.470,4
-SP4-331,Engine_Louver_Mid_R_3,08_Engine_Housing,PIVOT_Body,Engine_Grille_Mid_Back_R,SP_Titanium,0.063,0.045,0.12,-0.712 5.107 2.470,4
-SP4-332,Engine_Louver_Mid_R_4,08_Engine_Housing,PIVOT_Body,Engine_Grille_Mid_Back_R,SP_Titanium,0.046,0.045,0.12,-0.714 5.321 2.470,4
-SP4-333,Engine_Grille_Aft_Back_R,08_Engine_Housing,PIVOT_Body,Engine_Housing,SP_Dark_Alloy,0.339,0.55,0.13,-0.460 7.100 2.470,4
-SP4-334,Engine_Louver_Aft_R_1,08_Engine_Housing,PIVOT_Body,Engine_Grille_Aft_Back_R,SP_Titanium,0.111,0.045,0.12,-0.565 6.933 2.470,4
-SP4-335,Engine_Louver_Aft_R_2,08_Engine_Housing,PIVOT_Body,Engine_Grille_Aft_Back_R,SP_Titanium,0.142,0.045,0.12,-0.490 7.100 2.470,4
-SP4-336,Engine_Louver_Aft_R_3,08_Engine_Housing,PIVOT_Body,Engine_Grille_Aft_Back_R,SP_Titanium,0.162,0.045,0.12,-0.408 7.267 2.470,4
-SP4-337,Hatch_Engine_R_Gap,08_Engine_Housing,PIVOT_Body,Engine_Housing,SP_Dark_Alloy,0.142,0.615,0.205,-0.752 6.100 2.430,4
-SP4-338,Hatch_Engine_R,08_Engine_Housing,PIVOT_Body,Engine_Housing,SP_Graphite,0.139,0.58,0.17,-0.756 6.100 2.430,4
-SP4-339,Hatch_Engine_R_Screws,08_Engine_Housing,PIVOT_Body,Hatch_Engine_R,SP_Dark_Alloy,0.119,0.53,0.119,-0.765 6.100 2.430,4
-SP4-340,Hatch_Engine_R_Latch,08_Engine_Housing,PIVOT_Body,Hatch_Engine_R,SP_Dark_Alloy,0.036,0.11,0.035,-0.767 6.100 2.415,4
-SP4-341,Engine_Top_Vent_1,08_Engine_Housing,PIVOT_Body,Engine_TopCover,SP_Dark_Alloy,0.46,0.06,0.018,-0.000 5.350 3.024,4
-SP4-342,Engine_Top_Vent_2,08_Engine_Housing,PIVOT_Body,Engine_TopCover,SP_Dark_Alloy,0.46,0.06,0.018,-0.000 5.550 3.011,4
-SP4-343,Engine_Top_Vent_3,08_Engine_Housing,PIVOT_Body,Engine_TopCover,SP_Dark_Alloy,0.46,0.06,0.022,-0.000 5.750 2.997,4
-SP4-344,Engine_Top_Vent_4,08_Engine_Housing,PIVOT_Body,Engine_TopCover,SP_Dark_Alloy,0.46,0.06,0.036,-0.000 5.950 2.980,4
-SP4-345,Seam_Aft_Deck,08_Engine_Housing,PIVOT_Body,Engine_Housing,SP_Dark_Alloy,0.7,0.016,0.012,-0.000 6.750 2.743,4
+id,object_name,function,collection,parent,host,material,dim_x_m,dim_y_m,dim_z_m,origin_xyz_m,vertices,triangles,stage2_ids
+SP4-001,Fuselage_Main,hull shell,01_Fuselage,PIVOT_Body,,SP_Graphite+SP_Interior,2.6,7.65,1.62,-0.000 4.517 1.663,247,490,SP-001
+SP4-002,Lower_Fuselage,hull shell,01_Fuselage,PIVOT_Body,,SP_Dark_Alloy,2.34,7.65,1.102,0.000 4.517 0.952,140,276,SP-001
+SP4-003,Nose_Assembly,nose shell,01_Fuselage,PIVOT_Body,,SP_Titanium,1.03,0.86,0.58,-0.000 0.445 1.053,193,382,SP-002
+SP4-004,Light_Amber_Nose_L_Bezel,light housing,01_Fuselage,PIVOT_Body,Nose_Assembly,SP_Dark_Alloy,0.135,0.25,0.065,0.385 0.560 1.000,28,52,SP-168
+SP4-005,Light_Amber_Nose_L,navigation / accent light,01_Fuselage,PIVOT_Body,Light_Amber_Nose_L_Bezel,SP_Amber_Emit,0.108,0.22,0.035,0.394 0.560 1.000,28,52,SP-131
+SP4-006,Light_Amber_Nose_R_Bezel,light housing,01_Fuselage,PIVOT_Body,Nose_Assembly,SP_Dark_Alloy,0.135,0.25,0.065,-0.385 0.560 1.000,28,52,SP-168
+SP4-007,Light_Amber_Nose_R,navigation / accent light,01_Fuselage,PIVOT_Body,Light_Amber_Nose_R_Bezel,SP_Amber_Emit,0.108,0.22,0.035,-0.394 0.560 1.000,28,52,SP-132
+SP4-008,Sensor_Housing,enclosed nose sensor,01_Fuselage,PIVOT_Body,Lower_Fuselage,SP_Dark_Alloy,0.297,0.297,0.125,0.000 1.050 0.789,218,432,
+SP4-009,Sensor_Lens,enclosed nose sensor,01_Fuselage,PIVOT_Body,Sensor_Housing,SP_Glass_Blue,0.11,0.11,0.022,0.000 1.050 0.789,50,96,
+SP4-010,Hatch_Belly_A,access hatch,01_Fuselage,PIVOT_Body,Lower_Fuselage,SP_Graphite,0.45,0.42,0.059,-0.000 1.600 0.728,160,316,
+SP4-011,Hatch_Belly_A_Screws,hatch screws,01_Fuselage,PIVOT_Body,Hatch_Belly_A,SP_Dark_Alloy,0.398,0.369,0.048,-0.000 1.600 0.719,64,112,
+SP4-012,Hatch_Belly_A_Hinge_1,hatch hinge,01_Fuselage,PIVOT_Body,Hatch_Belly_A,SP_Dark_Alloy,0.072,0.028,0.012,-0.112 1.775 0.704,68,132,
+SP4-013,Hatch_Belly_A_Hinge_2,hatch hinge,01_Fuselage,PIVOT_Body,Hatch_Belly_A,SP_Dark_Alloy,0.072,0.028,0.012,0.112 1.775 0.704,68,132,
+SP4-014,Hatch_Belly_A_Latch,hatch latch,01_Fuselage,PIVOT_Body,Hatch_Belly_A,SP_Dark_Alloy,0.11,0.035,0.013,0.000 1.460 0.733,68,132,
+SP4-015,Hatch_Belly_B,access hatch,01_Fuselage,PIVOT_Body,Lower_Fuselage,SP_Graphite,0.4,0.42,0.074,-0.000 6.550 0.800,160,316,
+SP4-016,Hatch_Belly_B_Screws,hatch screws,01_Fuselage,PIVOT_Body,Hatch_Belly_B,SP_Dark_Alloy,0.348,0.369,0.062,-0.000 6.550 0.790,64,112,
+SP4-017,Hatch_Belly_B_Hinge_1,hatch hinge,01_Fuselage,PIVOT_Body,Hatch_Belly_B,SP_Dark_Alloy,0.064,0.028,0.013,-0.100 6.725 0.815,68,132,
+SP4-018,Hatch_Belly_B_Hinge_2,hatch hinge,01_Fuselage,PIVOT_Body,Hatch_Belly_B,SP_Dark_Alloy,0.064,0.028,0.013,0.100 6.725 0.815,68,132,
+SP4-019,Hatch_Belly_B_Latch,hatch latch,01_Fuselage,PIVOT_Body,Hatch_Belly_B,SP_Dark_Alloy,0.11,0.035,0.013,0.000 6.410 0.774,68,132,
+SP4-020,Windshield_L,glazing,02_Cockpit,PIVOT_Body,,SP_Glass_Blue,0.914,0.95,0.683,0.385 1.515 1.652,130,256,SP-014
+SP4-021,Side_Glass_L,glazing,02_Cockpit,PIVOT_Body,,SP_Glass_Blue,1.15,1.9,0.987,0.727 2.981 2.026,234,464,SP-012
+SP4-022,Frame_Lower_L,canopy frame,02_Cockpit,PIVOT_Body,,SP_Dark_Alloy,0.803,2.877,0.53,0.959 2.525 1.601,80,156,SP-008
+SP4-023,Frame_Rear_L,canopy frame,02_Cockpit,PIVOT_Body,,SP_Dark_Alloy,1.205,0.759,0.665,0.738 3.725 2.188,60,116,SP-010
+SP4-024,Frame_A_L,canopy frame,02_Cockpit,PIVOT_Body,,SP_Dark_Alloy,0.95,0.06,0.592,0.566 2.000 1.813,60,116,SP-003
+SP4-025,Frame_B_L,canopy frame,02_Cockpit,PIVOT_Body,,SP_Dark_Alloy,1.156,0.06,0.85,0.679 2.900 2.063,60,116,SP-005
+SP4-026,Windshield_R,glazing,02_Cockpit,PIVOT_Body,,SP_Glass_Blue,0.914,0.95,0.683,-0.385 1.515 1.652,130,256,SP-015
+SP4-027,Side_Glass_R,glazing,02_Cockpit,PIVOT_Body,,SP_Glass_Blue,1.15,1.9,0.987,-0.727 2.981 2.026,234,464,SP-013
+SP4-028,Frame_Lower_R,canopy frame,02_Cockpit,PIVOT_Body,,SP_Dark_Alloy,0.803,2.877,0.531,-0.959 2.525 1.601,80,156,SP-009
+SP4-029,Frame_Rear_R,canopy frame,02_Cockpit,PIVOT_Body,,SP_Dark_Alloy,1.204,0.759,0.666,-0.738 3.725 2.188,60,116,SP-011
+SP4-030,Frame_A_R,canopy frame,02_Cockpit,PIVOT_Body,,SP_Dark_Alloy,0.95,0.06,0.592,-0.566 2.000 1.813,60,116,SP-004
+SP4-031,Frame_B_R,canopy frame,02_Cockpit,PIVOT_Body,,SP_Dark_Alloy,1.156,0.06,0.85,-0.679 2.900 2.063,60,116,SP-006
+SP4-032,Frame_Center,canopy frame,02_Cockpit,PIVOT_Body,,SP_Titanium,0.066,2.178,1.018,0.000 2.013 2.011,40,76,SP-007
+SP4-033,Seat_Base_L,crew seat,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.3,0.36,0.18,0.360 2.800 1.329,56,108,
+SP4-034,Seat_Pan_L,crew seat,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Interior,0.46,0.5,0.11,0.360 2.770 1.459,56,108,
+SP4-035,Seat_Back_L,crew seat,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Interior,0.46,0.241,0.624,0.360 3.070 1.769,56,108,
+SP4-036,Seat_Headrest_L,crew seat,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Interior,0.28,0.13,0.169,0.360 3.150 2.149,56,108,
+SP4-037,Seat_Bolster_L_1,crew seat,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.08,0.242,0.492,0.160 3.010 1.729,56,108,
+SP4-038,Seat_Bolster_L_2,crew seat,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.08,0.242,0.492,0.560 3.010 1.729,56,108,
+SP4-039,Cyclic_L,flight control,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.043,0.113,0.368,0.360 2.415 1.374,20,36,
+SP4-040,Cyclic_Grip_L,flight control,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Rubber,0.055,0.06,0.1,0.360 2.455 1.584,56,108,
+SP4-041,Dash_Screen_L,instrument panel,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Cyan_Emit,0.27,0.068,0.147,0.300 2.062 1.461,8,12,
+SP4-042,Dash_Bezel_L,light housing,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.33,0.101,0.196,0.300 2.040 1.461,56,108,
+SP4-043,Seat_Base_R,crew seat,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.3,0.36,0.18,-0.360 2.800 1.329,56,108,
+SP4-044,Seat_Pan_R,crew seat,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Interior,0.46,0.5,0.11,-0.360 2.770 1.459,56,108,
+SP4-045,Seat_Back_R,crew seat,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Interior,0.46,0.241,0.624,-0.360 3.070 1.769,56,108,
+SP4-046,Seat_Headrest_R,crew seat,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Interior,0.28,0.13,0.169,-0.360 3.150 2.149,56,108,
+SP4-047,Seat_Bolster_R_1,crew seat,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.08,0.242,0.492,-0.560 3.010 1.729,56,108,
+SP4-048,Seat_Bolster_R_2,crew seat,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.08,0.242,0.492,-0.160 3.010 1.729,56,108,
+SP4-049,Cyclic_R,flight control,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.043,0.113,0.368,-0.360 2.415 1.374,20,36,
+SP4-050,Cyclic_Grip_R,flight control,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Rubber,0.055,0.06,0.1,-0.360 2.455 1.584,56,108,
+SP4-051,Dash_Screen_R,instrument panel,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Cyan_Emit,0.27,0.068,0.147,-0.300 2.062 1.461,8,12,
+SP4-052,Dash_Bezel_R,light housing,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.33,0.101,0.196,-0.300 2.040 1.461,56,108,
+SP4-053,Dashboard,instrument panel,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,1.12,0.24,0.36,-0.000 1.930 1.331,56,108,
+SP4-054,Dash_Glareshield,instrument panel,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Interior,1.18,0.32,0.05,-0.000 1.940 1.561,56,108,
+SP4-055,Center_Console,center console,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Dark_Alloy,0.2,0.95,0.24,-0.000 2.550 1.328,56,108,
+SP4-056,Console_Switch_1,center console,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Titanium,0.11,0.07,0.03,0.000 2.300 1.463,56,108,
+SP4-057,Console_Switch_2,center console,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Titanium,0.11,0.07,0.03,0.000 2.440 1.463,56,108,
+SP4-058,Console_Switch_3,center console,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Titanium,0.11,0.07,0.03,0.000 2.580 1.463,56,108,
+SP4-059,Console_Switch_4,center console,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Titanium,0.11,0.07,0.03,0.000 2.720 1.463,56,108,
+SP4-060,Cockpit_Bulkhead,cockpit structure,02_Cockpit,PIVOT_Body,Fuselage_Main,SP_Interior,1.5,0.08,0.62,0.000 3.660 1.592,56,108,SP-163
+SP4-061,Armor_Nose_Cheek_L,armor panel,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.798,2.1,0.656,0.871 1.921 1.122,762,1520,SP-026
+SP4-062,Armor_Door_Upper_L,armor panel,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.419,0.92,0.78,1.173 4.456 1.794,481,958,SP-020
+SP4-063,Armor_Side_Mid_L,armor panel,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.353,1.15,0.573,1.157 3.679 1.045,558,1112,SP-028
+SP4-064,Armor_Aft_Shoulder_L,armor panel,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.54,1.18,0.589,0.950 6.926 1.745,504,1004,SP-016
+SP4-065,Armor_Belly_Skirt_L,armor panel,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.336,3.05,0.234,0.887 3.928 0.711,710,1420,SP-018
+SP4-066,Armor_Keel_L,armor panel,03_Armor_Panels,PIVOT_Body,,SP_Dark_Alloy,0.549,4.0,0.168,0.466 4.322 0.646,426,848,SP-022
+SP4-067,Armor_Lower_Aft_L,armor panel,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.572,0.92,0.667,0.790 7.106 1.146,290,576,SP-024
+SP4-068,Armor_Nose_Cheek_R,armor panel,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.798,2.1,0.656,-0.871 1.921 1.122,762,1520,SP-027
+SP4-069,Armor_Door_Upper_R,armor panel,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.419,0.92,0.78,-1.173 4.456 1.794,481,958,SP-021
+SP4-070,Armor_Side_Mid_R,armor panel,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.353,1.15,0.573,-1.157 3.679 1.045,558,1112,SP-029
+SP4-071,Armor_Aft_Shoulder_R,armor panel,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.54,1.18,0.589,-0.950 6.926 1.745,504,1004,SP-017
+SP4-072,Armor_Belly_Skirt_R,armor panel,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.336,3.05,0.234,-0.887 3.928 0.711,710,1420,SP-019
+SP4-073,Armor_Keel_R,armor panel,03_Armor_Panels,PIVOT_Body,,SP_Dark_Alloy,0.549,4.0,0.168,-0.466 4.322 0.646,426,848,SP-023
+SP4-074,Armor_Lower_Aft_R,armor panel,03_Armor_Panels,PIVOT_Body,,SP_Titanium,0.572,0.92,0.667,-0.790 7.106 1.146,290,576,SP-025
+SP4-075,Fasteners_Nose_Cheek_L,grouped fasteners,03_Armor_Panels,PIVOT_Body,Armor_Nose_Cheek_L,SP_Titanium,0.549,1.738,0.038,0.957 2.000 1.220,64,112,SP-147;SP-148;SP-149;SP-150;SP-151;SP-152
+SP4-076,Fasteners_Side_Mid_L,grouped fasteners,03_Armor_Panels,PIVOT_Body,Armor_Side_Mid_L,SP_Titanium,0.089,0.987,0.038,1.221 3.675 1.120,32,56,SP-147;SP-148;SP-149;SP-150;SP-151;SP-152
+SP4-077,Fasteners_Belly_Skirt_L,grouped fasteners,03_Armor_Panels,PIVOT_Body,Armor_Belly_Skirt_L,SP_Titanium,0.168,2.636,0.034,0.959 3.875 0.750,64,112,SP-147;SP-148;SP-149;SP-150;SP-151;SP-152
+SP4-078,Fasteners_Aft_Shoulder_L,grouped fasteners,03_Armor_Panels,PIVOT_Body,Armor_Aft_Shoulder_L,SP_Titanium,0.302,0.938,0.038,0.960 7.000 1.720,32,56,SP-147;SP-148;SP-149;SP-150;SP-151;SP-152
+SP4-079,Light_Cyan_Nose_L_Bezel,light housing,03_Armor_Panels,PIVOT_Body,Armor_Nose_Cheek_L,SP_Dark_Alloy,0.381,0.98,0.075,0.816 1.550 1.040,28,52,SP-168
+SP4-080,Light_Cyan_Nose_L,navigation / accent light,03_Armor_Panels,PIVOT_Body,Light_Cyan_Nose_L_Bezel,SP_Cyan_Emit,0.358,0.95,0.045,0.825 1.550 1.040,28,52,SP-136
+SP4-081,Light_Amber_Belly_L_Bezel,light housing,03_Armor_Panels,PIVOT_Body,Armor_Belly_Skirt_L,SP_Dark_Alloy,0.09,0.21,0.06,0.911 3.000 0.740,28,52,SP-168
+SP4-082,Light_Amber_Belly_L,navigation / accent light,03_Armor_Panels,PIVOT_Body,Light_Amber_Belly_L_Bezel,SP_Amber_Emit,0.056,0.18,0.03,0.920 3.000 0.740,28,52,SP-129
+SP4-083,Fasteners_Nose_Cheek_R,grouped fasteners,03_Armor_Panels,PIVOT_Body,Armor_Nose_Cheek_R,SP_Titanium,0.549,1.738,0.038,-0.957 2.000 1.220,64,112,SP-153;SP-154;SP-155;SP-156;SP-157;SP-158
+SP4-084,Fasteners_Side_Mid_R,grouped fasteners,03_Armor_Panels,PIVOT_Body,Armor_Side_Mid_R,SP_Titanium,0.089,0.987,0.038,-1.221 3.675 1.120,32,56,SP-153;SP-154;SP-155;SP-156;SP-157;SP-158
+SP4-085,Fasteners_Belly_Skirt_R,grouped fasteners,03_Armor_Panels,PIVOT_Body,Armor_Belly_Skirt_R,SP_Titanium,0.168,2.636,0.033,-0.959 3.875 0.750,64,112,SP-153;SP-154;SP-155;SP-156;SP-157;SP-158
+SP4-086,Fasteners_Aft_Shoulder_R,grouped fasteners,03_Armor_Panels,PIVOT_Body,Armor_Aft_Shoulder_R,SP_Titanium,0.302,0.938,0.038,-0.960 7.000 1.720,32,56,SP-153;SP-154;SP-155;SP-156;SP-157;SP-158
+SP4-087,Light_Cyan_Nose_R_Bezel,light housing,03_Armor_Panels,PIVOT_Body,Armor_Nose_Cheek_R,SP_Dark_Alloy,0.381,0.98,0.075,-0.816 1.550 1.040,28,52,SP-168
+SP4-088,Light_Cyan_Nose_R,navigation / accent light,03_Armor_Panels,PIVOT_Body,Light_Cyan_Nose_R_Bezel,SP_Cyan_Emit,0.358,0.95,0.045,-0.825 1.550 1.040,28,52,SP-137
+SP4-089,Light_Amber_Belly_R_Bezel,light housing,03_Armor_Panels,PIVOT_Body,Armor_Belly_Skirt_R,SP_Dark_Alloy,0.09,0.21,0.06,-0.911 3.000 0.740,28,52,SP-168
+SP4-090,Light_Amber_Belly_R,navigation / accent light,03_Armor_Panels,PIVOT_Body,Light_Amber_Belly_R_Bezel,SP_Amber_Emit,0.056,0.18,0.03,-0.920 3.000 0.740,28,52,SP-130
+SP4-091,Hatch_Door_L,access hatch,03_Armor_Panels,PIVOT_Body,Armor_Door_Upper_L,SP_Titanium,0.115,0.55,0.3,1.233 4.450 1.720,160,316,
+SP4-092,Hatch_Door_L_Screws,hatch screws,03_Armor_Panels,PIVOT_Body,Hatch_Door_L,SP_Dark_Alloy,0.092,0.498,0.251,1.243 4.450 1.720,64,112,
+SP4-093,Hatch_Door_L_Hinge_1,hatch hinge,03_Armor_Panels,PIVOT_Body,Hatch_Door_L,SP_Dark_Alloy,0.017,0.088,0.028,1.205 4.312 1.835,68,132,
+SP4-094,Hatch_Door_L_Hinge_2,hatch hinge,03_Armor_Panels,PIVOT_Body,Hatch_Door_L,SP_Dark_Alloy,0.017,0.088,0.028,1.206 4.587 1.835,68,132,
+SP4-095,Hatch_Door_L_Latch,hatch latch,03_Armor_Panels,PIVOT_Body,Hatch_Door_L,SP_Dark_Alloy,0.018,0.11,0.035,1.266 4.450 1.640,68,132,
+SP4-096,Hatch_Cheek_L,access hatch,03_Armor_Panels,PIVOT_Body,Armor_Nose_Cheek_L,SP_Titanium,0.156,0.55,0.17,1.072 2.450 1.120,160,316,
+SP4-097,Hatch_Cheek_L_Screws,hatch screws,03_Armor_Panels,PIVOT_Body,Hatch_Cheek_L,SP_Dark_Alloy,0.122,0.5,0.12,1.079 2.450 1.120,64,112,
+SP4-098,Hatch_Cheek_L_Hinge_1,hatch hinge,03_Armor_Panels,PIVOT_Body,Hatch_Cheek_L,SP_Dark_Alloy,0.032,0.088,0.028,1.079 2.313 1.170,68,132,
+SP4-099,Hatch_Cheek_L_Hinge_2,hatch hinge,03_Armor_Panels,PIVOT_Body,Hatch_Cheek_L,SP_Dark_Alloy,0.027,0.088,0.028,1.117 2.588 1.170,68,132,
+SP4-100,Hatch_Cheek_L_Latch,hatch latch,03_Armor_Panels,PIVOT_Body,Hatch_Cheek_L,SP_Dark_Alloy,0.031,0.11,0.035,1.079 2.450 1.105,68,132,
+SP4-101,Cover_Mid_L,service cover,03_Armor_Panels,PIVOT_Body,Armor_Side_Mid_L,SP_Graphite,0.123,0.62,0.22,1.202 3.680 1.100,160,316,
+SP4-102,Cover_Mid_L_Screws,hatch screws,03_Armor_Panels,PIVOT_Body,Cover_Mid_L,SP_Dark_Alloy,0.098,0.569,0.17,1.212 3.680 1.100,64,112,
+SP4-103,Cover_Mid_L_Hinge_1,hatch hinge,03_Armor_Panels,PIVOT_Body,Cover_Mid_L,SP_Dark_Alloy,0.023,0.099,0.028,1.221 3.525 1.175,68,132,
+SP4-104,Cover_Mid_L_Hinge_2,hatch hinge,03_Armor_Panels,PIVOT_Body,Cover_Mid_L,SP_Dark_Alloy,0.023,0.099,0.028,1.243 3.835 1.175,68,132,
+SP4-105,Cover_Mid_L_Latch,hatch latch,03_Armor_Panels,PIVOT_Body,Cover_Mid_L,SP_Dark_Alloy,0.025,0.11,0.035,1.199 3.680 1.060,68,132,
+SP4-106,Cover_Aft_L,service cover,03_Armor_Panels,PIVOT_Body,Armor_Aft_Shoulder_L,SP_Graphite,0.24,0.48,0.24,0.986 6.950 1.720,160,316,
+SP4-107,Cover_Aft_L_Screws,hatch screws,03_Armor_Panels,PIVOT_Body,Cover_Aft_L,SP_Dark_Alloy,0.203,0.43,0.191,0.994 6.950 1.720,64,112,
+SP4-108,Cover_Aft_L_Hinge_1,hatch hinge,03_Armor_Panels,PIVOT_Body,Cover_Aft_L,SP_Dark_Alloy,0.04,0.077,0.028,1.015 6.830 1.805,68,132,
+SP4-109,Cover_Aft_L_Hinge_2,hatch hinge,03_Armor_Panels,PIVOT_Body,Cover_Aft_L,SP_Dark_Alloy,0.042,0.077,0.028,0.930 7.070 1.805,68,132,
+SP4-110,Cover_Aft_L_Latch,hatch latch,03_Armor_Panels,PIVOT_Body,Cover_Aft_L,SP_Dark_Alloy,0.055,0.11,0.035,1.011 6.950 1.670,68,132,
+SP4-111,Hatch_Door_R,access hatch,03_Armor_Panels,PIVOT_Body,Armor_Door_Upper_R,SP_Titanium,0.115,0.55,0.3,-1.233 4.450 1.720,160,316,
+SP4-112,Hatch_Door_R_Screws,hatch screws,03_Armor_Panels,PIVOT_Body,Hatch_Door_R,SP_Dark_Alloy,0.092,0.498,0.251,-1.243 4.450 1.720,64,112,
+SP4-113,Hatch_Door_R_Hinge_1,hatch hinge,03_Armor_Panels,PIVOT_Body,Hatch_Door_R,SP_Dark_Alloy,0.017,0.088,0.028,-1.205 4.312 1.835,68,132,
+SP4-114,Hatch_Door_R_Hinge_2,hatch hinge,03_Armor_Panels,PIVOT_Body,Hatch_Door_R,SP_Dark_Alloy,0.017,0.088,0.028,-1.206 4.587 1.835,68,132,
+SP4-115,Hatch_Door_R_Latch,hatch latch,03_Armor_Panels,PIVOT_Body,Hatch_Door_R,SP_Dark_Alloy,0.018,0.11,0.035,-1.266 4.450 1.640,68,132,
+SP4-116,Hatch_Cheek_R,access hatch,03_Armor_Panels,PIVOT_Body,Armor_Nose_Cheek_R,SP_Titanium,0.156,0.55,0.17,-1.072 2.450 1.120,160,316,
+SP4-117,Hatch_Cheek_R_Screws,hatch screws,03_Armor_Panels,PIVOT_Body,Hatch_Cheek_R,SP_Dark_Alloy,0.122,0.5,0.12,-1.079 2.450 1.120,64,112,
+SP4-118,Hatch_Cheek_R_Hinge_1,hatch hinge,03_Armor_Panels,PIVOT_Body,Hatch_Cheek_R,SP_Dark_Alloy,0.032,0.088,0.028,-1.079 2.313 1.170,68,132,
+SP4-119,Hatch_Cheek_R_Hinge_2,hatch hinge,03_Armor_Panels,PIVOT_Body,Hatch_Cheek_R,SP_Dark_Alloy,0.027,0.088,0.028,-1.117 2.588 1.170,68,132,
+SP4-120,Hatch_Cheek_R_Latch,hatch latch,03_Armor_Panels,PIVOT_Body,Hatch_Cheek_R,SP_Dark_Alloy,0.031,0.11,0.035,-1.079 2.450 1.105,68,132,
+SP4-121,Cover_Mid_R,service cover,03_Armor_Panels,PIVOT_Body,Armor_Side_Mid_R,SP_Graphite,0.123,0.62,0.22,-1.202 3.680 1.100,160,316,
+SP4-122,Cover_Mid_R_Screws,hatch screws,03_Armor_Panels,PIVOT_Body,Cover_Mid_R,SP_Dark_Alloy,0.098,0.569,0.17,-1.212 3.680 1.100,64,112,
+SP4-123,Cover_Mid_R_Hinge_1,hatch hinge,03_Armor_Panels,PIVOT_Body,Cover_Mid_R,SP_Dark_Alloy,0.023,0.099,0.028,-1.221 3.525 1.175,68,132,
+SP4-124,Cover_Mid_R_Hinge_2,hatch hinge,03_Armor_Panels,PIVOT_Body,Cover_Mid_R,SP_Dark_Alloy,0.023,0.099,0.028,-1.243 3.835 1.175,68,132,
+SP4-125,Cover_Mid_R_Latch,hatch latch,03_Armor_Panels,PIVOT_Body,Cover_Mid_R,SP_Dark_Alloy,0.025,0.11,0.035,-1.199 3.680 1.060,68,132,
+SP4-126,Cover_Aft_R,service cover,03_Armor_Panels,PIVOT_Body,Armor_Aft_Shoulder_R,SP_Graphite,0.24,0.48,0.24,-0.986 6.950 1.720,160,316,
+SP4-127,Cover_Aft_R_Screws,hatch screws,03_Armor_Panels,PIVOT_Body,Cover_Aft_R,SP_Dark_Alloy,0.203,0.43,0.191,-0.994 6.950 1.720,64,112,
+SP4-128,Cover_Aft_R_Hinge_1,hatch hinge,03_Armor_Panels,PIVOT_Body,Cover_Aft_R,SP_Dark_Alloy,0.04,0.077,0.028,-1.015 6.830 1.805,68,132,
+SP4-129,Cover_Aft_R_Hinge_2,hatch hinge,03_Armor_Panels,PIVOT_Body,Cover_Aft_R,SP_Dark_Alloy,0.042,0.077,0.028,-0.930 7.070 1.805,68,132,
+SP4-130,Cover_Aft_R_Latch,hatch latch,03_Armor_Panels,PIVOT_Body,Cover_Aft_R,SP_Dark_Alloy,0.055,0.11,0.035,-1.011 6.950 1.670,68,132,
+SP4-131,Panel_Upper_Fwd_L,skin armor panel,03_Armor_Panels,PIVOT_Body,Fuselage_Main,SP_Titanium,0.313,0.66,0.32,0.992 5.403 2.086,144,284,
+SP4-132,Fasteners_Panel_Upper_Fwd_L,grouped fasteners,03_Armor_Panels,PIVOT_Body,Panel_Upper_Fwd_L,SP_Titanium,0.202,0.506,0.211,1.015 5.330 2.082,64,112,SP-147;SP-148;SP-149;SP-150;SP-151;SP-152
+SP4-133,Panel_Upper_Aft_L,skin armor panel,03_Armor_Panels,PIVOT_Body,Fuselage_Main,SP_Titanium,0.382,0.666,0.312,0.938 6.005 2.084,124,244,
+SP4-134,Fasteners_Panel_Upper_Aft_L,grouped fasteners,03_Armor_Panels,PIVOT_Body,Panel_Upper_Aft_L,SP_Titanium,0.259,0.513,0.205,0.958 6.007 2.081,64,112,SP-147;SP-148;SP-149;SP-150;SP-151;SP-152
+SP4-135,Panel_Chin_Fwd_L,skin armor panel,03_Armor_Panels,PIVOT_Body,Fuselage_Main,SP_Graphite,0.343,0.6,0.169,0.551 1.350 0.808,144,284,
+SP4-136,Fasteners_Panel_Chin_Fwd_L,grouped fasteners,03_Armor_Panels,PIVOT_Body,Panel_Chin_Fwd_L,SP_Titanium,0.254,0.448,0.123,0.562 1.300 0.816,64,112,SP-147;SP-148;SP-149;SP-150;SP-151;SP-152
+SP4-137,Panel_Chin_Aft_L,skin armor panel,03_Armor_Panels,PIVOT_Body,Fuselage_Main,SP_Graphite,0.336,0.636,0.183,0.714 1.938 0.777,124,244,
+SP4-138,Fasteners_Panel_Chin_Aft_L,grouped fasteners,03_Armor_Panels,PIVOT_Body,Panel_Chin_Aft_L,SP_Titanium,0.237,0.484,0.124,0.738 1.932 0.782,64,112,SP-147;SP-148;SP-149;SP-150;SP-151;SP-152
+SP4-139,Panel_Tailcone_L,skin armor panel,03_Armor_Panels,PIVOT_Body,Fuselage_Main,SP_Graphite,0.167,0.2,0.544,0.653 7.730 1.711,144,284,
+SP4-140,Fasteners_Panel_Tailcone_L,grouped fasteners,03_Armor_Panels,PIVOT_Body,Panel_Tailcone_L,SP_Titanium,0.047,0.049,0.443,0.647 7.740 1.715,64,112,SP-147;SP-148;SP-149;SP-150;SP-151;SP-152
+SP4-141,Panel_Lower_Mid_L,skin armor panel,03_Armor_Panels,PIVOT_Body,Fuselage_Main,SP_Graphite,0.293,0.98,0.284,0.855 5.945 0.778,184,364,
+SP4-142,Fasteners_Panel_Lower_Mid_L,grouped fasteners,03_Armor_Panels,PIVOT_Body,Panel_Lower_Mid_L,SP_Titanium,0.206,0.827,0.193,0.872 6.010 0.790,64,112,SP-147;SP-148;SP-149;SP-150;SP-151;SP-152
+SP4-143,Panel_Upper_Fwd_R,skin armor panel,03_Armor_Panels,PIVOT_Body,Fuselage_Main,SP_Titanium,0.313,0.66,0.32,-0.992 5.403 2.086,144,284,
+SP4-144,Fasteners_Panel_Upper_Fwd_R,grouped fasteners,03_Armor_Panels,PIVOT_Body,Panel_Upper_Fwd_R,SP_Titanium,0.202,0.506,0.211,-1.015 5.330 2.082,64,112,SP-153;SP-154;SP-155;SP-156;SP-157;SP-158
+SP4-145,Panel_Upper_Aft_R,skin armor panel,03_Armor_Panels,PIVOT_Body,Fuselage_Main,SP_Titanium,0.382,0.666,0.312,-0.938 6.005 2.084,124,244,
+SP4-146,Fasteners_Panel_Upper_Aft_R,grouped fasteners,03_Armor_Panels,PIVOT_Body,Panel_Upper_Aft_R,SP_Titanium,0.259,0.513,0.205,-0.958 6.007 2.081,64,112,SP-153;SP-154;SP-155;SP-156;SP-157;SP-158
+SP4-147,Panel_Chin_Fwd_R,skin armor panel,03_Armor_Panels,PIVOT_Body,Fuselage_Main,SP_Graphite,0.343,0.6,0.169,-0.551 1.350 0.808,144,284,
+SP4-148,Fasteners_Panel_Chin_Fwd_R,grouped fasteners,03_Armor_Panels,PIVOT_Body,Panel_Chin_Fwd_R,SP_Titanium,0.254,0.448,0.123,-0.562 1.300 0.816,64,112,SP-153;SP-154;SP-155;SP-156;SP-157;SP-158
+SP4-149,Panel_Chin_Aft_R,skin armor panel,03_Armor_Panels,PIVOT_Body,Fuselage_Main,SP_Graphite,0.336,0.636,0.183,-0.714 1.938 0.777,124,244,
+SP4-150,Fasteners_Panel_Chin_Aft_R,grouped fasteners,03_Armor_Panels,PIVOT_Body,Panel_Chin_Aft_R,SP_Titanium,0.237,0.484,0.123,-0.738 1.932 0.782,64,112,SP-153;SP-154;SP-155;SP-156;SP-157;SP-158
+SP4-151,Panel_Tailcone_R,skin armor panel,03_Armor_Panels,PIVOT_Body,Fuselage_Main,SP_Graphite,0.167,0.2,0.544,-0.653 7.730 1.711,144,284,
+SP4-152,Fasteners_Panel_Tailcone_R,grouped fasteners,03_Armor_Panels,PIVOT_Body,Panel_Tailcone_R,SP_Titanium,0.047,0.049,0.443,-0.647 7.740 1.715,64,112,SP-153;SP-154;SP-155;SP-156;SP-157;SP-158
+SP4-153,Panel_Lower_Mid_R,skin armor panel,03_Armor_Panels,PIVOT_Body,Fuselage_Main,SP_Graphite,0.293,0.98,0.284,-0.855 5.945 0.778,184,364,
+SP4-154,Fasteners_Panel_Lower_Mid_R,grouped fasteners,03_Armor_Panels,PIVOT_Body,Panel_Lower_Mid_R,SP_Titanium,0.205,0.828,0.194,-0.872 6.010 0.790,64,112,SP-153;SP-154;SP-155;SP-156;SP-157;SP-158
+SP4-155,Rotor_Fairing,main rotor,04_Main_Rotor,PIVOT_Body,,SP_Titanium,1.0,1.0,0.56,0.000 4.000 2.700,98,192,SP-042
+SP4-156,Rotor_Mast,main rotor,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Dark_Alloy,0.28,0.28,0.26,0.000 4.000 3.220,66,128,SP-046
+SP4-157,Rotor_Hub,main rotor,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Titanium,1.0,1.0,0.232,0.000 4.000 3.220,258,512,SP-043
+SP4-158,Blade_Grip_01,blade grip,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Dark_Alloy,0.583,0.583,0.19,0.000 4.000 3.220,48,92,SP-030
+SP4-159,Rotor_Blade_01,main rotor,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Graphite+SP_Tip_Amber,4.426,4.426,0.061,0.000 4.000 3.220,36,68,SP-034;SP-035
+SP4-160,Blade_Grip_02,blade grip,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Dark_Alloy,0.583,0.583,0.19,0.000 4.000 3.220,48,92,SP-031
+SP4-161,Rotor_Blade_02,main rotor,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Graphite+SP_Tip_Amber,4.426,4.426,0.061,0.000 4.000 3.220,36,68,SP-036;SP-037
+SP4-162,Blade_Grip_03,blade grip,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Dark_Alloy,0.583,0.583,0.19,0.000 4.000 3.220,48,92,SP-032
+SP4-163,Rotor_Blade_03,main rotor,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Graphite+SP_Tip_Amber,4.426,4.426,0.061,0.000 4.000 3.220,36,68,SP-038;SP-039
+SP4-164,Blade_Grip_04,blade grip,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Dark_Alloy,0.583,0.583,0.19,0.000 4.000 3.220,48,92,SP-033
+SP4-165,Rotor_Blade_04,main rotor,04_Main_Rotor,PIVOT_Main_Rotor,,SP_Graphite+SP_Tip_Amber,4.426,4.426,0.061,0.000 4.000 3.220,36,68,SP-040;SP-041
+SP4-166,Swashplate_Lower,swashplate,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Mast,SP_Dark_Alloy,0.6,0.6,0.045,0.000 4.000 0.000,98,192,
+SP4-167,Swashplate_Upper,swashplate,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Mast,SP_Titanium,0.56,0.56,0.035,0.000 4.000 0.000,98,192,
+SP4-168,Hub_Cyan_Ring,rotor hub,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Hub,SP_Cyan_Emit,0.904,0.904,0.04,0.000 4.000 0.000,192,384,SP-142
+SP4-169,Pitch_Link_01,pitch control,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Mast,SP_Titanium,0.213,0.265,0.167,0.219 4.346 3.123,20,36,SP-159
+SP4-170,Pitch_Horn_01,pitch control,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_01,SP_Dark_Alloy,0.126,0.126,0.092,0.346 4.431 3.200,20,36,
+SP4-171,Grip_Collar_01_1,grip collar,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_01,SP_Titanium,0.195,0.195,0.206,0.354 4.354 3.220,20,36,
+SP4-172,Grip_Collar_01_2,grip collar,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_01,SP_Dark_Alloy,0.181,0.181,0.187,0.566 4.566 3.220,20,36,
+SP4-173,Pitch_Link_02,pitch control,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Mast,SP_Titanium,0.265,0.213,0.167,-0.346 4.219 3.123,20,36,SP-160
+SP4-174,Pitch_Horn_02,pitch control,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_02,SP_Dark_Alloy,0.125,0.125,0.092,-0.431 4.346 3.200,20,36,
+SP4-175,Grip_Collar_02_1,grip collar,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_02,SP_Titanium,0.195,0.195,0.206,-0.354 4.354 3.220,20,36,
+SP4-176,Grip_Collar_02_2,grip collar,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_02,SP_Dark_Alloy,0.181,0.181,0.187,-0.566 4.566 3.220,20,36,
+SP4-177,Pitch_Link_03,pitch control,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Mast,SP_Titanium,0.214,0.265,0.168,-0.219 3.654 3.123,20,36,SP-161
+SP4-178,Pitch_Horn_03,pitch control,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_03,SP_Dark_Alloy,0.125,0.125,0.092,-0.346 3.569 3.200,20,36,
+SP4-179,Grip_Collar_03_1,grip collar,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_03,SP_Titanium,0.195,0.195,0.206,-0.354 3.646 3.220,20,36,
+SP4-180,Grip_Collar_03_2,grip collar,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_03,SP_Dark_Alloy,0.181,0.181,0.187,-0.566 3.434 3.220,20,36,
+SP4-181,Pitch_Link_04,pitch control,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Mast,SP_Titanium,0.265,0.214,0.168,0.346 3.781 3.123,20,36,SP-162
+SP4-182,Pitch_Horn_04,pitch control,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_04,SP_Dark_Alloy,0.126,0.126,0.092,0.431 3.654 3.200,20,36,
+SP4-183,Grip_Collar_04_1,grip collar,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_04,SP_Titanium,0.195,0.195,0.206,0.354 3.646 3.220,20,36,
+SP4-184,Grip_Collar_04_2,grip collar,04_Main_Rotor,PIVOT_Main_Rotor,Blade_Grip_04,SP_Dark_Alloy,0.181,0.181,0.187,0.566 3.434 3.220,20,36,
+SP4-185,Hub_Cover,rotor hub,04_Main_Rotor,PIVOT_Main_Rotor,Rotor_Hub,SP_Titanium,0.62,0.62,0.052,0.000 4.000 0.000,626,1248,SP-044
+SP4-186,Hub_Cover_Screws,hatch screws,04_Main_Rotor,PIVOT_Main_Rotor,Hub_Cover,SP_Dark_Alloy,0.428,0.428,0.012,-0.000 4.000 3.394,128,224,
+SP4-187,Tail_Boom,tail structure,05_Tail_Assembly,PIVOT_Tail,,SP_Graphite,0.924,3.05,0.85,-0.000 9.424 1.990,384,764,SP-054
+SP4-188,Fan_Duct,ducted tail fan,05_Tail_Assembly,PIVOT_Tail,,SP_Titanium,0.676,2.261,2.261,0.000 11.830 1.950,864,1728,SP-047
+SP4-189,Tail_Fin,tail structure,05_Tail_Assembly,PIVOT_Tail,,SP_Graphite,0.18,1.923,0.897,0.000 12.180 2.964,62,120,SP-056
+SP4-190,Tail_Ventral_Skeg,tail structure,05_Tail_Assembly,PIVOT_Tail,,SP_Graphite,0.14,1.341,0.249,-0.000 12.075 1.105,48,92,SP-058
+SP4-191,Tail_Boom_Fairing,tail structure,05_Tail_Assembly,PIVOT_Tail,,SP_Graphite,0.12,2.114,0.378,0.000 10.400 2.365,48,92,SP-055
+SP4-192,Stabilizer_L,stabilizer,05_Tail_Assembly,PIVOT_Tail,,SP_Graphite,0.87,1.045,0.08,0.615 10.325 2.020,56,108,SP-052
+SP4-193,Stabilizer_Endplate_L,stabilizer,05_Tail_Assembly,PIVOT_Tail,,SP_Graphite,0.06,0.545,0.44,1.070 10.613 2.080,56,108,SP-050
+SP4-194,Stabilizer_R,stabilizer,05_Tail_Assembly,PIVOT_Tail,,SP_Graphite,0.87,1.045,0.08,-0.615 10.325 2.020,56,108,SP-053
+SP4-195,Stabilizer_Endplate_R,stabilizer,05_Tail_Assembly,PIVOT_Tail,,SP_Graphite,0.06,0.545,0.44,-1.070 10.613 2.080,56,108,SP-051
+SP4-196,Fan_Stator_01,ducted tail fan,05_Tail_Assembly,PIVOT_Tail,,SP_Dark_Alloy,0.059,0.073,0.833,-0.200 11.830 2.367,20,36,SP-071
+SP4-197,Fan_Stator_02,ducted tail fan,05_Tail_Assembly,PIVOT_Tail,,SP_Dark_Alloy,0.058,0.758,0.48,-0.200 11.469 1.742,20,36,SP-072
+SP4-198,Fan_Stator_03,ducted tail fan,05_Tail_Assembly,PIVOT_Tail,,SP_Dark_Alloy,0.058,0.758,0.48,-0.200 12.191 1.742,20,36,SP-073
+SP4-199,Fasteners_Boom_L,grouped fasteners,05_Tail_Assembly,PIVOT_Tail,Tail_Boom,SP_Titanium,0.21,2.419,0.184,0.299 9.563 2.010,128,224,SP-147;SP-148;SP-149;SP-150;SP-151;SP-152
+SP4-200,Light_Amber_Endplate_L_Bezel,light housing,05_Tail_Assembly,PIVOT_Tail,Stabilizer_Endplate_L,SP_Dark_Alloy,0.012,0.19,0.07,1.100 10.650 2.080,28,52,SP-168
+SP4-201,Light_Amber_Endplate_L,navigation / accent light,05_Tail_Assembly,PIVOT_Tail,Light_Amber_Endplate_L_Bezel,SP_Amber_Emit,0.008,0.16,0.04,1.108 10.650 2.080,28,52,
+SP4-202,Fasteners_Boom_R,grouped fasteners,05_Tail_Assembly,PIVOT_Tail,Tail_Boom,SP_Titanium,0.21,2.419,0.184,-0.299 9.563 2.010,128,224,SP-153;SP-154;SP-155;SP-156;SP-157;SP-158
+SP4-203,Light_Amber_Endplate_R_Bezel,light housing,05_Tail_Assembly,PIVOT_Tail,Stabilizer_Endplate_R,SP_Dark_Alloy,0.012,0.19,0.07,-1.100 10.650 2.080,28,52,SP-168
+SP4-204,Light_Amber_Endplate_R,navigation / accent light,05_Tail_Assembly,PIVOT_Tail,Light_Amber_Endplate_R_Bezel,SP_Amber_Emit,0.008,0.16,0.04,-1.108 10.650 2.080,28,52,
+SP4-205,Duct_Cyan_Ring_L,fan duct trim,05_Tail_Assembly,PIVOT_Tail,Fan_Duct,SP_Cyan_Emit,0.028,1.813,1.813,0.000 11.830 1.950,256,512,SP-127
+SP4-206,Duct_Lip_L,fan duct trim,05_Tail_Assembly,PIVOT_Tail,Fan_Duct,SP_Dark_Alloy,0.033,2.026,2.026,0.000 11.830 1.950,256,512,SP-048
+SP4-207,Duct_Bolts_L,fan duct trim,05_Tail_Assembly,PIVOT_Tail,Fan_Duct,SP_Titanium,0.018,2.114,2.114,0.297 11.830 1.950,192,336,
+SP4-208,Duct_Cyan_Ring_R,fan duct trim,05_Tail_Assembly,PIVOT_Tail,Fan_Duct,SP_Cyan_Emit,0.028,1.813,1.813,0.000 11.830 1.950,256,512,SP-128
+SP4-209,Duct_Lip_R,fan duct trim,05_Tail_Assembly,PIVOT_Tail,Fan_Duct,SP_Dark_Alloy,0.033,2.026,2.026,0.000 11.830 1.950,256,512,SP-049
+SP4-210,Duct_Bolts_R,fan duct trim,05_Tail_Assembly,PIVOT_Tail,Fan_Duct,SP_Titanium,0.018,2.114,2.114,-0.297 11.830 1.950,192,336,
+SP4-211,Light_Amber_Skeg_L_Bezel,light housing,05_Tail_Assembly,PIVOT_Tail,Tail_Ventral_Skeg,SP_Dark_Alloy,0.012,0.23,0.06,0.070 11.950 1.150,28,52,SP-168
+SP4-212,Light_Amber_Skeg_L,navigation / accent light,05_Tail_Assembly,PIVOT_Tail,Light_Amber_Skeg_L_Bezel,SP_Amber_Emit,0.008,0.2,0.03,0.078 11.950 1.150,28,52,
+SP4-213,Light_Amber_Skeg_R_Bezel,light housing,05_Tail_Assembly,PIVOT_Tail,Tail_Ventral_Skeg,SP_Dark_Alloy,0.012,0.23,0.06,-0.070 11.950 1.150,28,52,SP-168
+SP4-214,Light_Amber_Skeg_R,navigation / accent light,05_Tail_Assembly,PIVOT_Tail,Light_Amber_Skeg_R_Bezel,SP_Amber_Emit,0.008,0.2,0.03,-0.078 11.950 1.150,28,52,
+SP4-215,Cover_Boom_L,service cover,05_Tail_Assembly,PIVOT_Tail,Tail_Boom,SP_Titanium,0.07,0.75,0.17,0.247 9.500 2.010,160,316,
+SP4-216,Cover_Boom_L_Screws,hatch screws,05_Tail_Assembly,PIVOT_Tail,Cover_Boom_L,SP_Dark_Alloy,0.06,0.699,0.118,0.258 9.500 2.010,64,112,
+SP4-217,Cover_Boom_L_Hinge_1,hatch hinge,05_Tail_Assembly,PIVOT_Tail,Cover_Boom_L,SP_Dark_Alloy,0.017,0.12,0.028,0.266 9.312 2.060,68,132,
+SP4-218,Cover_Boom_L_Hinge_2,hatch hinge,05_Tail_Assembly,PIVOT_Tail,Cover_Boom_L,SP_Dark_Alloy,0.017,0.12,0.028,0.244 9.687 2.060,68,132,
+SP4-219,Cover_Boom_L_Latch,hatch latch,05_Tail_Assembly,PIVOT_Tail,Cover_Boom_L,SP_Dark_Alloy,0.015,0.11,0.035,0.254 9.500 1.995,68,132,
+SP4-220,Cover_Boom_R,service cover,05_Tail_Assembly,PIVOT_Tail,Tail_Boom,SP_Titanium,0.07,0.75,0.17,-0.247 9.500 2.010,160,316,
+SP4-221,Cover_Boom_R_Screws,hatch screws,05_Tail_Assembly,PIVOT_Tail,Cover_Boom_R,SP_Dark_Alloy,0.06,0.699,0.118,-0.258 9.500 2.010,64,112,
+SP4-222,Cover_Boom_R_Hinge_1,hatch hinge,05_Tail_Assembly,PIVOT_Tail,Cover_Boom_R,SP_Dark_Alloy,0.017,0.12,0.028,-0.266 9.312 2.060,68,132,
+SP4-223,Cover_Boom_R_Hinge_2,hatch hinge,05_Tail_Assembly,PIVOT_Tail,Cover_Boom_R,SP_Dark_Alloy,0.017,0.12,0.028,-0.244 9.687 2.060,68,132,
+SP4-224,Cover_Boom_R_Latch,hatch latch,05_Tail_Assembly,PIVOT_Tail,Cover_Boom_R,SP_Dark_Alloy,0.015,0.11,0.035,-0.254 9.500 1.995,68,132,
+SP4-225,Hatch_Boom_Top,access hatch,05_Tail_Assembly,PIVOT_Tail,Tail_Boom,SP_Graphite,0.18,0.6,0.044,0.000 9.400 2.275,160,316,
+SP4-226,Hatch_Boom_Top_Screws,hatch screws,05_Tail_Assembly,PIVOT_Tail,Hatch_Boom_Top,SP_Dark_Alloy,0.128,0.549,0.036,0.000 9.400 2.285,64,112,
+SP4-227,Hatch_Boom_Top_Hinge_1,hatch hinge,05_Tail_Assembly,PIVOT_Tail,Hatch_Boom_Top,SP_Dark_Alloy,0.029,0.028,0.011,-0.045 9.665 2.273,68,132,
+SP4-228,Hatch_Boom_Top_Hinge_2,hatch hinge,05_Tail_Assembly,PIVOT_Tail,Hatch_Boom_Top,SP_Dark_Alloy,0.029,0.028,0.011,0.045 9.665 2.273,68,132,
+SP4-229,Hatch_Boom_Top_Latch,hatch latch,05_Tail_Assembly,PIVOT_Tail,Hatch_Boom_Top,SP_Dark_Alloy,0.11,0.035,0.01,0.000 9.170 2.293,68,132,
+SP4-230,Fan_Hub,ducted tail fan,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.44,0.533,0.533,0.000 11.830 1.950,98,192,SP-070
+SP4-231,Fan_Blade_01,ducted tail fan,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.262,0.543,0.000 11.830 1.950,12,20,SP-059
+SP4-232,Fan_Blade_02,ducted tail fan,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.463,0.565,0.000 11.830 1.950,12,20,SP-060
+SP4-233,Fan_Blade_03,ducted tail fan,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.577,0.408,0.000 11.830 1.950,12,20,SP-061
+SP4-234,Fan_Blade_04,ducted tail fan,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.566,0.276,0.000 11.830 1.950,12,20,SP-062
+SP4-235,Fan_Blade_05,ducted tail fan,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.542,0.508,0.000 11.830 1.950,12,20,SP-063
+SP4-236,Fan_Blade_06,ducted tail fan,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.346,0.578,0.000 11.830 1.950,12,20,SP-064
+SP4-237,Fan_Blade_07,ducted tail fan,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.346,0.578,0.000 11.830 1.950,12,20,SP-065
+SP4-238,Fan_Blade_08,ducted tail fan,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.542,0.508,0.000 11.830 1.950,12,20,SP-066
+SP4-239,Fan_Blade_09,ducted tail fan,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.566,0.276,0.000 11.830 1.950,12,20,SP-067
+SP4-240,Fan_Blade_10,ducted tail fan,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.577,0.408,0.000 11.830 1.950,12,20,SP-068
+SP4-241,Fan_Blade_11,ducted tail fan,06_Tail_Fan,PIVOT_Tail_Fan,,SP_Dark_Alloy,0.19,0.463,0.565,0.000 11.830 1.950,12,20,SP-069
+SP4-242,Fan_Spinner_L,ducted tail fan,06_Tail_Fan,PIVOT_Tail_Fan,Fan_Hub,SP_Titanium,0.105,0.32,0.32,0.000 11.830 1.950,74,144,
+SP4-243,Fan_Spinner_R,ducted tail fan,06_Tail_Fan,PIVOT_Tail_Fan,Fan_Hub,SP_Titanium,0.105,0.32,0.32,0.000 11.830 1.950,74,144,
+SP4-244,Wheel_Nose_R,wheel,07_Landing_Gear,PIVOT_Gear_Nose,,SP_Rubber,0.23,0.56,0.56,-0.170 1.850 0.280,386,768,SP-104
+SP4-245,Wheel_Nose_L,wheel,07_Landing_Gear,PIVOT_Gear_Nose,,SP_Rubber,0.23,0.56,0.56,0.170 1.850 0.280,386,768,SP-101
+SP4-246,Nose_Axle,nose landing gear,07_Landing_Gear,PIVOT_Gear_Nose,,SP_Dark_Alloy,0.4,0.1,0.1,-0.000 1.850 0.280,32,60,SP-084
+SP4-247,Nose_Strut_Lower,nose landing gear,07_Landing_Gear,PIVOT_Gear_Nose,,SP_Titanium,0.11,0.204,0.335,0.000 1.900 0.430,32,60,SP-085
+SP4-248,Nose_Strut_Upper,nose landing gear,07_Landing_Gear,PIVOT_Gear_Nose,,SP_Titanium,0.17,0.242,0.31,0.000 1.980 0.670,32,60,SP-086
+SP4-249,Wheel_Main_L_Inner,wheel,07_Landing_Gear,PIVOT_Gear_Main_L,,SP_Rubber,0.31,0.76,0.76,1.400 6.000 0.380,386,768,SP-089
+SP4-250,Wheel_Main_L_Outer,wheel,07_Landing_Gear,PIVOT_Gear_Main_L,,SP_Rubber,0.33,0.76,0.76,1.735 6.000 0.380,386,768,SP-092
+SP4-251,Main_Axle_L,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_L,,SP_Dark_Alloy,0.67,0.13,0.13,1.415 6.000 0.380,32,60,SP-076
+SP4-252,Main_Strut_Lower_L,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_L,,SP_Titanium,0.16,0.234,0.38,1.140 5.950 0.550,32,60,SP-080
+SP4-253,Main_Strut_Upper_L,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_L,,SP_Titanium,0.2,0.273,0.428,1.165 5.855 0.870,32,60,SP-082
+SP4-254,Main_Drag_Brace_L,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_L,,SP_Dark_Alloy,0.11,0.325,0.698,1.115 6.125 0.785,32,60,SP-078
+SP4-255,Gear_Sponson_L,gear sponson,07_Landing_Gear,PIVOT_Body,,SP_Graphite,0.75,2.3,0.48,1.119 5.450 1.172,274,544,SP-074
+SP4-256,Wheel_Main_R_Inner,wheel,07_Landing_Gear,PIVOT_Gear_Main_R,,SP_Rubber,0.31,0.76,0.76,-1.400 6.000 0.380,386,768,SP-095
+SP4-257,Wheel_Main_R_Outer,wheel,07_Landing_Gear,PIVOT_Gear_Main_R,,SP_Rubber,0.33,0.76,0.76,-1.735 6.000 0.380,386,768,SP-098
+SP4-258,Main_Axle_R,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_R,,SP_Dark_Alloy,0.67,0.13,0.13,-1.415 6.000 0.380,32,60,SP-077
+SP4-259,Main_Strut_Lower_R,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_R,,SP_Titanium,0.16,0.234,0.38,-1.140 5.950 0.550,32,60,SP-081
+SP4-260,Main_Strut_Upper_R,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_R,,SP_Titanium,0.199,0.273,0.429,-1.165 5.855 0.870,32,60,SP-083
+SP4-261,Main_Drag_Brace_R,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_R,,SP_Dark_Alloy,0.11,0.325,0.698,-1.115 6.125 0.785,32,60,SP-079
+SP4-262,Gear_Sponson_R,gear sponson,07_Landing_Gear,PIVOT_Body,,SP_Graphite,0.75,2.3,0.48,-1.119 5.450 1.172,274,544,SP-075
+SP4-263,Light_Amber_Sponson_L_Bezel,light housing,07_Landing_Gear,PIVOT_Body,Gear_Sponson_L,SP_Dark_Alloy,0.012,0.37,0.07,1.600 5.450 1.140,28,52,SP-168
+SP4-264,Light_Amber_Sponson_L,navigation / accent light,07_Landing_Gear,PIVOT_Body,Light_Amber_Sponson_L_Bezel,SP_Amber_Emit,0.008,0.34,0.04,1.608 5.450 1.140,28,52,SP-140
+SP4-265,Light_Amber_Sponson_R_Bezel,light housing,07_Landing_Gear,PIVOT_Body,Gear_Sponson_R,SP_Dark_Alloy,0.012,0.37,0.07,-1.600 5.450 1.140,28,52,SP-168
+SP4-266,Light_Amber_Sponson_R,navigation / accent light,07_Landing_Gear,PIVOT_Body,Light_Amber_Sponson_R_Bezel,SP_Amber_Emit,0.008,0.34,0.04,-1.608 5.450 1.140,28,52,SP-141
+SP4-267,Wheel_Nose_L_Rim,wheel,07_Landing_Gear,PIVOT_Gear_Nose,Wheel_Nose_L,SP_Titanium,0.022,0.314,0.314,0.170 1.850 0.280,128,256,SP-100
+SP4-268,Wheel_Nose_L_Cap,wheel,07_Landing_Gear,PIVOT_Gear_Nose,Wheel_Nose_L,SP_Dark_Alloy,0.04,0.112,0.112,0.170 1.850 0.280,42,80,SP-099
+SP4-269,Wheel_Nose_L_Lugs,wheel,07_Landing_Gear,PIVOT_Gear_Nose,Wheel_Nose_L,SP_Titanium,0.018,0.199,0.176,0.263 1.850 0.280,96,168,
+SP4-270,Wheel_Main_L_Rim,wheel,07_Landing_Gear,PIVOT_Gear_Main_L,Wheel_Main_L_Outer,SP_Titanium,0.022,0.426,0.426,1.735 6.000 0.380,128,256,SP-091
+SP4-271,Wheel_Main_L_Cap,wheel,07_Landing_Gear,PIVOT_Gear_Main_L,Wheel_Main_L_Outer,SP_Dark_Alloy,0.038,0.152,0.152,1.735 6.000 0.380,42,80,SP-090
+SP4-272,Wheel_Main_L_Lugs,wheel,07_Landing_Gear,PIVOT_Gear_Main_L,Wheel_Main_L_Outer,SP_Titanium,0.018,0.27,0.238,1.878 6.000 0.380,96,168,
+SP4-273,Main_Shock_Collar_L_1,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_L,Main_Strut_Upper_L,SP_Dark_Alloy,0.203,0.227,0.176,1.150 5.910 0.705,20,36,
+SP4-274,Main_Shock_Collar_L_2,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_L,Main_Strut_Upper_L,SP_Dark_Alloy,0.228,0.244,0.184,1.176 5.810 1.000,20,36,
+SP4-275,Main_Shock_Collar_L_3,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_L,Main_Strut_Lower_L,SP_Dark_Alloy,0.192,0.211,0.153,1.131 5.995 0.410,20,36,
+SP4-276,Main_Damper_Rod_L,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_L,Main_Strut_Lower_L,SP_Titanium,0.065,0.153,0.308,1.135 5.730 0.595,20,36,
+SP4-277,Main_Damper_Body_L,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_L,Main_Strut_Upper_L,SP_Dark_Alloy,0.115,0.173,0.381,1.150 5.640 0.880,20,36,
+SP4-278,Main_Damper_Clevis_L,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_L,Main_Strut_Lower_L,SP_Dark_Alloy,0.079,0.218,0.069,1.125 5.882 0.450,20,36,
+SP4-279,Main_Bracket_L,main landing gear,07_Landing_Gear,PIVOT_Body,Gear_Sponson_L,SP_Dark_Alloy,0.109,0.33,0.109,1.180 5.715 1.070,20,36,SP-169
+SP4-280,Wheel_Nose_R_Rim,wheel,07_Landing_Gear,PIVOT_Gear_Nose,Wheel_Nose_R,SP_Titanium,0.022,0.314,0.314,-0.170 1.850 0.280,128,256,SP-103
+SP4-281,Wheel_Nose_R_Cap,wheel,07_Landing_Gear,PIVOT_Gear_Nose,Wheel_Nose_R,SP_Dark_Alloy,0.04,0.112,0.112,-0.170 1.850 0.280,42,80,SP-102
+SP4-282,Wheel_Nose_R_Lugs,wheel,07_Landing_Gear,PIVOT_Gear_Nose,Wheel_Nose_R,SP_Titanium,0.018,0.199,0.176,-0.263 1.850 0.280,96,168,
+SP4-283,Wheel_Main_R_Rim,wheel,07_Landing_Gear,PIVOT_Gear_Main_R,Wheel_Main_R_Outer,SP_Titanium,0.022,0.426,0.426,-1.735 6.000 0.380,128,256,SP-097
+SP4-284,Wheel_Main_R_Cap,wheel,07_Landing_Gear,PIVOT_Gear_Main_R,Wheel_Main_R_Outer,SP_Dark_Alloy,0.038,0.152,0.152,-1.735 6.000 0.380,42,80,SP-096
+SP4-285,Wheel_Main_R_Lugs,wheel,07_Landing_Gear,PIVOT_Gear_Main_R,Wheel_Main_R_Outer,SP_Titanium,0.018,0.27,0.238,-1.878 6.000 0.380,96,168,
+SP4-286,Main_Shock_Collar_R_1,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_R,Main_Strut_Upper_R,SP_Dark_Alloy,0.202,0.226,0.179,-1.150 5.910 0.705,20,36,
+SP4-287,Main_Shock_Collar_R_2,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_R,Main_Strut_Upper_R,SP_Dark_Alloy,0.227,0.242,0.184,-1.176 5.810 1.000,20,36,
+SP4-288,Main_Shock_Collar_R_3,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_R,Main_Strut_Lower_R,SP_Dark_Alloy,0.192,0.21,0.155,-1.131 5.995 0.410,20,36,
+SP4-289,Main_Damper_Rod_R,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_R,Main_Strut_Lower_R,SP_Titanium,0.065,0.152,0.308,-1.135 5.730 0.595,20,36,
+SP4-290,Main_Damper_Body_R,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_R,Main_Strut_Upper_R,SP_Dark_Alloy,0.114,0.173,0.381,-1.150 5.640 0.880,20,36,
+SP4-291,Main_Damper_Clevis_R,main landing gear,07_Landing_Gear,PIVOT_Gear_Main_R,Main_Strut_Lower_R,SP_Dark_Alloy,0.079,0.218,0.069,-1.125 5.882 0.450,20,36,
+SP4-292,Main_Bracket_R,main landing gear,07_Landing_Gear,PIVOT_Body,Gear_Sponson_R,SP_Dark_Alloy,0.109,0.33,0.109,-1.180 5.715 1.070,20,36,SP-169
+SP4-293,Nose_Shock_Collar_1,nose landing gear,07_Landing_Gear,PIVOT_Gear_Nose,Nose_Strut_Upper,SP_Dark_Alloy,0.197,0.203,0.088,-0.000 1.950 0.588,20,36,
+SP4-294,Nose_Shock_Collar_2,nose landing gear,07_Landing_Gear,PIVOT_Gear_Nose,Nose_Strut_Upper,SP_Dark_Alloy,0.226,0.232,0.113,-0.000 2.015 0.778,20,36,
+SP4-295,Nose_Torque_Link_A,nose landing gear,07_Landing_Gear,PIVOT_Gear_Nose,Nose_Strut_Lower,SP_Titanium,0.051,0.245,0.165,0.000 2.010 0.460,20,36,
+SP4-296,Nose_Torque_Link_B,nose landing gear,07_Landing_Gear,PIVOT_Gear_Nose,Nose_Strut_Upper,SP_Titanium,0.05,0.159,0.174,-0.000 2.060 0.590,20,36,
+SP4-297,Air_Intake_Side_L,side intake,08_Engine_Housing,PIVOT_Body,,SP_Graphite,0.365,1.3,0.477,1.224 5.653 1.672,122,240,SP-107
+SP4-298,Air_Intake_Side_R,side intake,08_Engine_Housing,PIVOT_Body,,SP_Graphite,0.365,1.3,0.477,-1.224 5.653 1.672,122,240,SP-108
+SP4-299,Engine_Housing,engine housing,08_Engine_Housing,PIVOT_Body,,SP_Graphite,1.719,3.53,0.759,-0.000 5.845 2.434,858,1712,SP-105
+SP4-300,Engine_TopCover,engine housing,08_Engine_Housing,PIVOT_Body,,SP_Graphite,0.957,1.75,0.339,0.000 5.587 2.866,114,224,SP-106
+SP4-301,Intake_Dark_L,side intake,08_Engine_Housing,PIVOT_Body,Air_Intake_Side_L,SP_Dark_Alloy,0.181,0.95,0.292,1.238 5.650 1.672,56,108,
+SP4-302,Intake_Louver_L_1,ventilation louver,08_Engine_Housing,PIVOT_Body,Intake_Dark_L,SP_Titanium,0.117,0.9,0.038,1.301 5.650 1.555,140,276,SP-110
+SP4-303,Intake_Louver_L_2,ventilation louver,08_Engine_Housing,PIVOT_Body,Intake_Dark_L,SP_Titanium,0.132,0.9,0.038,1.279 5.650 1.614,140,276,SP-111
+SP4-304,Intake_Louver_L_3,ventilation louver,08_Engine_Housing,PIVOT_Body,Intake_Dark_L,SP_Titanium,0.132,0.9,0.038,1.261 5.650 1.672,140,276,SP-112
+SP4-305,Intake_Louver_L_4,ventilation louver,08_Engine_Housing,PIVOT_Body,Intake_Dark_L,SP_Titanium,0.132,0.9,0.038,1.244 5.650 1.731,140,276,
+SP4-306,Intake_Louver_L_5,ventilation louver,08_Engine_Housing,PIVOT_Body,Intake_Dark_L,SP_Titanium,0.135,0.9,0.038,1.228 5.650 1.790,140,276,
+SP4-307,Engine_Grille_Mid_Back_L,recessed vent backing,08_Engine_Housing,PIVOT_Body,Engine_Housing,SP_Dark_Alloy,0.099,0.92,0.13,0.691 5.000 2.470,56,108,SP-117
+SP4-308,Engine_Louver_Mid_L_1,ventilation louver,08_Engine_Housing,PIVOT_Body,Engine_Grille_Mid_Back_L,SP_Titanium,0.103,0.045,0.12,0.708 4.679 2.470,96,188,SP-119
+SP4-309,Engine_Louver_Mid_L_2,ventilation louver,08_Engine_Housing,PIVOT_Body,Engine_Grille_Mid_Back_L,SP_Titanium,0.084,0.045,0.12,0.710 4.893 2.470,96,188,SP-120
+SP4-310,Engine_Louver_Mid_L_3,ventilation louver,08_Engine_Housing,PIVOT_Body,Engine_Grille_Mid_Back_L,SP_Titanium,0.064,0.045,0.12,0.712 5.107 2.470,96,188,SP-121
+SP4-311,Engine_Louver_Mid_L_4,ventilation louver,08_Engine_Housing,PIVOT_Body,Engine_Grille_Mid_Back_L,SP_Titanium,0.046,0.045,0.12,0.714 5.321 2.470,80,156,
+SP4-312,Engine_Grille_Aft_Back_L,recessed vent backing,08_Engine_Housing,PIVOT_Body,Engine_Housing,SP_Dark_Alloy,0.339,0.55,0.13,0.456 7.100 2.470,56,108,
+SP4-313,Engine_Louver_Aft_L_1,ventilation louver,08_Engine_Housing,PIVOT_Body,Engine_Grille_Aft_Back_L,SP_Titanium,0.117,0.045,0.12,0.563 6.933 2.470,80,156,
+SP4-314,Engine_Louver_Aft_L_2,ventilation louver,08_Engine_Housing,PIVOT_Body,Engine_Grille_Aft_Back_L,SP_Titanium,0.152,0.045,0.12,0.485 7.100 2.470,80,156,
+SP4-315,Engine_Louver_Aft_L_3,ventilation louver,08_Engine_Housing,PIVOT_Body,Engine_Grille_Aft_Back_L,SP_Titanium,0.165,0.045,0.12,0.402 7.267 2.470,80,156,
+SP4-316,Intake_Dark_R,side intake,08_Engine_Housing,PIVOT_Body,Air_Intake_Side_R,SP_Dark_Alloy,0.181,0.95,0.292,-1.238 5.650 1.672,56,108,
+SP4-317,Intake_Louver_R_1,ventilation louver,08_Engine_Housing,PIVOT_Body,Intake_Dark_R,SP_Titanium,0.117,0.9,0.038,-1.301 5.650 1.555,140,276,SP-114
+SP4-318,Intake_Louver_R_2,ventilation louver,08_Engine_Housing,PIVOT_Body,Intake_Dark_R,SP_Titanium,0.132,0.9,0.038,-1.279 5.650 1.614,140,276,SP-115
+SP4-319,Intake_Louver_R_3,ventilation louver,08_Engine_Housing,PIVOT_Body,Intake_Dark_R,SP_Titanium,0.132,0.9,0.038,-1.261 5.650 1.672,140,276,SP-116
+SP4-320,Intake_Louver_R_4,ventilation louver,08_Engine_Housing,PIVOT_Body,Intake_Dark_R,SP_Titanium,0.132,0.9,0.038,-1.244 5.650 1.731,140,276,
+SP4-321,Intake_Louver_R_5,ventilation louver,08_Engine_Housing,PIVOT_Body,Intake_Dark_R,SP_Titanium,0.135,0.9,0.038,-1.228 5.650 1.790,140,276,
+SP4-322,Engine_Grille_Mid_Back_R,recessed vent backing,08_Engine_Housing,PIVOT_Body,Engine_Housing,SP_Dark_Alloy,0.099,0.92,0.13,-0.691 5.000 2.470,56,108,SP-126
+SP4-323,Engine_Louver_Mid_R_1,ventilation louver,08_Engine_Housing,PIVOT_Body,Engine_Grille_Mid_Back_R,SP_Titanium,0.103,0.045,0.12,-0.708 4.679 2.470,96,188,SP-123
+SP4-324,Engine_Louver_Mid_R_2,ventilation louver,08_Engine_Housing,PIVOT_Body,Engine_Grille_Mid_Back_R,SP_Titanium,0.084,0.045,0.12,-0.710 4.893 2.470,96,188,SP-124
+SP4-325,Engine_Louver_Mid_R_3,ventilation louver,08_Engine_Housing,PIVOT_Body,Engine_Grille_Mid_Back_R,SP_Titanium,0.063,0.045,0.12,-0.712 5.107 2.470,96,188,SP-125
+SP4-326,Engine_Louver_Mid_R_4,ventilation louver,08_Engine_Housing,PIVOT_Body,Engine_Grille_Mid_Back_R,SP_Titanium,0.046,0.045,0.12,-0.714 5.321 2.470,80,156,
+SP4-327,Engine_Grille_Aft_Back_R,recessed vent backing,08_Engine_Housing,PIVOT_Body,Engine_Housing,SP_Dark_Alloy,0.339,0.55,0.13,-0.460 7.100 2.470,56,108,
+SP4-328,Engine_Louver_Aft_R_1,ventilation louver,08_Engine_Housing,PIVOT_Body,Engine_Grille_Aft_Back_R,SP_Titanium,0.111,0.045,0.12,-0.565 6.933 2.470,80,156,
+SP4-329,Engine_Louver_Aft_R_2,ventilation louver,08_Engine_Housing,PIVOT_Body,Engine_Grille_Aft_Back_R,SP_Titanium,0.142,0.045,0.12,-0.490 7.100 2.470,80,156,
+SP4-330,Engine_Louver_Aft_R_3,ventilation louver,08_Engine_Housing,PIVOT_Body,Engine_Grille_Aft_Back_R,SP_Titanium,0.162,0.045,0.12,-0.408 7.267 2.470,80,156,
+SP4-331,Engine_Top_Vent_1,engine housing,08_Engine_Housing,PIVOT_Body,Engine_TopCover,SP_Dark_Alloy,0.46,0.06,0.018,-0.000 5.350 3.024,116,228,
+SP4-332,Engine_Top_Vent_2,engine housing,08_Engine_Housing,PIVOT_Body,Engine_TopCover,SP_Dark_Alloy,0.46,0.06,0.018,-0.000 5.550 3.011,116,228,
+SP4-333,Engine_Top_Vent_3,engine housing,08_Engine_Housing,PIVOT_Body,Engine_TopCover,SP_Dark_Alloy,0.46,0.06,0.022,-0.000 5.750 2.997,116,228,
+SP4-334,Engine_Top_Vent_4,engine housing,08_Engine_Housing,PIVOT_Body,Engine_TopCover,SP_Dark_Alloy,0.46,0.06,0.036,-0.000 5.950 2.980,116,228,
+SP4-335,Hatch_Engine_L,access hatch,08_Engine_Housing,PIVOT_Body,Engine_Housing,SP_Graphite,0.141,0.58,0.17,0.739 6.100 2.430,160,316,
+SP4-336,Hatch_Engine_L_Screws,hatch screws,08_Engine_Housing,PIVOT_Body,Hatch_Engine_L,SP_Dark_Alloy,0.119,0.53,0.119,0.749 6.100 2.430,64,112,
+SP4-337,Hatch_Engine_L_Latch,hatch latch,08_Engine_Housing,PIVOT_Body,Hatch_Engine_L,SP_Dark_Alloy,0.031,0.11,0.035,0.748 6.100 2.415,68,132,
+SP4-338,Hatch_Engine_R,access hatch,08_Engine_Housing,PIVOT_Body,Engine_Housing,SP_Graphite,0.141,0.58,0.17,-0.740 6.100 2.430,160,316,
+SP4-339,Hatch_Engine_R_Screws,hatch screws,08_Engine_Housing,PIVOT_Body,Hatch_Engine_R,SP_Dark_Alloy,0.119,0.53,0.119,-0.750 6.100 2.430,64,112,
+SP4-340,Hatch_Engine_R_Latch,hatch latch,08_Engine_Housing,PIVOT_Body,Hatch_Engine_R,SP_Dark_Alloy,0.031,0.11,0.035,-0.749 6.100 2.415,68,132,

@@ -2,10 +2,10 @@
 import bpy, os, sys, math
 from mathutils import Vector, Matrix
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CL={"Cockpit":((5.2,-1.6,4.3),(0,2.45,1.75),70),"RotorHub":((2.7,1.0,4.5),(0,4,3.1),70),"TailFan":((5.2,9.3,2.5),(0,11.9,1.95),75),
+CL={"Cockpit":((5.2,-1.6,4.3),(0,2.45,1.75),70),"RotorHub":((2.7,1.0,4.5),(0,4,3.1),70),"TailFan":((5.8,9.0,2.6),(0,11.83,1.95),70),
     "LandingGear":((5.6,3.4,1.1),(1.35,5.9,.7),70),"ArmorVent":((7.4,3.0,3.3),(.9,5.0,1.9),72)}
 def one(v):
-    bpy.ops.wm.open_mainfile(filepath=os.path.join(ROOT,"SHADOW_PROTOCOL_Stage04_Detailed.blend"))
+    bpy.ops.wm.open_mainfile(filepath=os.path.join(ROOT,"SHADOW_PROTOCOL_Stage04R_Export.blend"))
     sc=bpy.context.scene; D=bpy.data
     parts=[o for o in D.collections["SHADOW_PROTOCOL"].all_objects if o.type=='MESH' and not o.name.startswith("REF")]
     for o in list(D.objects):
@@ -37,7 +37,7 @@ def one(v):
         res=(1800,1200); base={o:o.matrix_world.copy() for o in parts}
         for o in parts:
             h=o
-            while h.get("host"): h=D.objects[h["host"]]
+            while h.get("host") and not h.name.startswith("Panel_"): h=D.objects[h["host"]]
             k=h.users_collection[0].name[:2]; n=h.name; s=1 if ("_L_" in n or n.endswith("_L")) else -1 if ("_R_" in n or n.endswith("_R")) else 0
             d=Vector({"02":(.9*s,-.5,2.0),"03":(2.4*s,0,0),"04":(0,0,3.6),"05":(0,2.4,0),"06":(0,4.8,0),"07":(0,0,-2.0),"08":(0,1.0,1.8)}.get(k,(0,0,0)))
             if n=="Nose_Assembly": d=Vector((0,-2,0))
@@ -56,7 +56,7 @@ def one(v):
         a=N.new("ShaderNodeEmission"); a.inputs["Color"].default_value=(.09,.11,.14,1); b=N.new("ShaderNodeEmission"); b.inputs["Color"].default_value=(.1,.75,1,1)
         L=m.node_tree.links; L.new(w.outputs[0],mix.inputs[0]); L.new(a.outputs[0],mix.inputs[1]); L.new(b.outputs[0],mix.inputs[2]); L.new(mix.outputs[0],N["Material Output"].inputs[0])
         bpy.context.view_layer.material_override=m; sc.cycles.samples=8; sc.view_settings.view_transform='Standard'
-    p=os.path.join(ROOT,"renders",f"SP_04_{v}.png"); sc.render.filepath=p; bpy.ops.render.render(write_still=True)
+    p=os.path.join(ROOT,"renders",f"SP_04R_{v}.png"); sc.render.filepath=p; bpy.ops.render.render(write_still=True)
     from PIL import Image
     im=Image.open(p).convert("RGBA")
     if ortho: im.getchannel("A").point(lambda a:255 if a>127 else 0).save(f"/tmp/mask4_{v}.png")

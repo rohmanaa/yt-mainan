@@ -1,9 +1,11 @@
-# SHADOW PROTOCOL — Stage 04: Detailed Modeling
-![Hero](renders/SP_04_Hero.png)
+# SHADOW PROTOCOL — Stage 04: Detailed Modeling (Revisi)
+![Hero](renders/SP_04R_Hero.png)
 
-- `SHADOW_PROTOCOL_Stage04_Detailed.blend` (Blender 5.0)
-- `renders/` hero, 6 ortografis, 5 close-up, exploded, 2 wireframe
-- `docs/` QC, statistik geometri, component manifest
-- `scripts/` build_stage4.py → render_stage4.py → qc_stage4.py (membuka .blend Stage 3; stage lama tidak diubah)
+- `SHADOW_PROTOCOL_Stage04R_Editable.blend` — master (bevel masih modifier)
+- `SHADOW_PROTOCOL_Stage04R_Export.blend` — bevel di-apply
+- `textures/`, `uv/` — simpan `textures/` di samping .blend
+- `renders/SP_04R_*` — preview terbaru (`SP_04_*` = sebelum revisi)
+- `docs/` — QC, dimensi, statistik, manifest, rekonsiliasi
+- `scripts/` — revise_stage4.py → finalize_stage4.py → render_stage4.py → qc_revision.py
 
-Stage 5 menunggu persetujuan.
+Menunggu review. Stage 5 belum dimulai.

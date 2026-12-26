@@ -1,0 +1,1684 @@
+{
+ "uv": {
+  "SP_Amber_Emit": {
+   "texture_px": null,
+   "world_area_m2": 0.21,
+   "uv_fill_pct": 72.9,
+   "texel_px_per_m": 958,
+   "overlap_pct": 0.0,
+   "out_of_bounds": 0,
+   "zero_area_tris": 0,
+   "tris": 520
+  },
+  "SP_Cyan_Emit": {
+   "texture_px": null,
+   "world_area_m2": 2.19,
+   "uv_fill_pct": 11.3,
+   "texel_px_per_m": 233,
+   "overlap_pct": 0.0,
+   "out_of_bounds": 0,
+   "zero_area_tris": 0,
+   "tris": 1536
+  },
+  "SP_Dark_Alloy": {
+   "texture_px": 2048,
+   "world_area_m2": 63.25,
+   "uv_fill_pct": 41.6,
+   "texel_px_per_m": 166,
+   "overlap_pct": 0.0,
+   "out_of_bounds": 0,
+   "zero_area_tris": 4,
+   "tris": 17708
+  },
+  "SP_Glass_Blue": {
+   "texture_px": null,
+   "world_area_m2": 13.59,
+   "uv_fill_pct": 64.5,
+   "texel_px_per_m": 223,
+   "overlap_pct": 0.0,
+   "out_of_bounds": 0,
+   "zero_area_tris": 0,
+   "tris": 1536
+  },
+  "SP_Graphite": {
+   "texture_px": 2048,
+   "world_area_m2": 103.68,
+   "uv_fill_pct": 64.5,
+   "texel_px_per_m": 162,
+   "overlap_pct": 0.031,
+   "out_of_bounds": 0,
+   "zero_area_tris": 8,
+   "tris": 10785
+  },
+  "SP_Interior": {
+   "texture_px": 1024,
+   "world_area_m2": 15.5,
+   "uv_fill_pct": 78.8,
+   "texel_px_per_m": 231,
+   "overlap_pct": 0.0,
+   "out_of_bounds": 0,
+   "zero_area_tris": 18,
+   "tris": 977
+  },
+  "SP_Rubber": {
+   "texture_px": 512,
+   "world_area_m2": 7.12,
+   "uv_fill_pct": 67.9,
+   "texel_px_per_m": 158,
+   "overlap_pct": 0.0,
+   "out_of_bounds": 0,
+   "zero_area_tris": 0,
+   "tris": 4824
+  },
+  "SP_Tip_Amber": {
+   "texture_px": 512,
+   "world_area_m2": 0.89,
+   "uv_fill_pct": 66.6,
+   "texel_px_per_m": 442,
+   "overlap_pct": 0.0,
+   "out_of_bounds": 0,
+   "zero_area_tris": 0,
+   "tris": 64
+  },
+  "SP_Titanium": {
+   "texture_px": 2048,
+   "world_area_m2": 48.69,
+   "uv_fill_pct": 40.1,
+   "texel_px_per_m": 186,
+   "overlap_pct": 0.019,
+   "out_of_bounds": 0,
+   "zero_area_tris": 11,
+   "tris": 31942
+  }
+ },
+ "topology": {
+  "ngons_before": 887,
+  "triangulated_nonplanar": 64,
+  "triangulated_fuselage": 52,
+  "ngons_planar_kept": 771,
+  "per_object": {
+   "Fuselage_Main": {
+    "ngons": 40,
+    "triangulated": 40
+   },
+   "Lower_Fuselage": {
+    "ngons": 12,
+    "triangulated": 12
+   },
+   "Nose_Assembly": {
+    "ngons": 30,
+    "triangulated": 12
+   },
+   "Hatch_Belly_A_Screws": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Hatch_Belly_B_Screws": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Armor_Nose_Cheek_L": {
+    "ngons": 49,
+    "triangulated": 8
+   },
+   "Armor_Door_Upper_L": {
+    "ngons": 26,
+    "triangulated": 1
+   },
+   "Armor_Side_Mid_L": {
+    "ngons": 29,
+    "triangulated": 2
+   },
+   "Armor_Aft_Shoulder_L": {
+    "ngons": 25,
+    "triangulated": 9
+   },
+   "Armor_Belly_Skirt_L": {
+    "ngons": 36,
+    "triangulated": 0
+   },
+   "Armor_Nose_Cheek_R": {
+    "ngons": 49,
+    "triangulated": 8
+   },
+   "Armor_Door_Upper_R": {
+    "ngons": 26,
+    "triangulated": 1
+   },
+   "Armor_Side_Mid_R": {
+    "ngons": 29,
+    "triangulated": 2
+   },
+   "Armor_Aft_Shoulder_R": {
+    "ngons": 25,
+    "triangulated": 9
+   },
+   "Armor_Belly_Skirt_R": {
+    "ngons": 36,
+    "triangulated": 0
+   },
+   "Fasteners_Nose_Cheek_L": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Fasteners_Side_Mid_L": {
+    "ngons": 4,
+    "triangulated": 0
+   },
+   "Fasteners_Belly_Skirt_L": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Fasteners_Aft_Shoulder_L": {
+    "ngons": 4,
+    "triangulated": 0
+   },
+   "Fasteners_Nose_Cheek_R": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Fasteners_Side_Mid_R": {
+    "ngons": 4,
+    "triangulated": 0
+   },
+   "Fasteners_Belly_Skirt_R": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Fasteners_Aft_Shoulder_R": {
+    "ngons": 4,
+    "triangulated": 0
+   },
+   "Hatch_Door_L_Screws": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Hatch_Cheek_L_Screws": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Cover_Mid_L_Screws": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Cover_Aft_L_Screws": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Hatch_Door_R_Screws": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Hatch_Cheek_R_Screws": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Cover_Mid_R_Screws": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Cover_Aft_R_Screws": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Fasteners_Panel_Upper_Fwd_L": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Fasteners_Panel_Upper_Aft_L": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Fasteners_Panel_Chin_Fwd_L": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Fasteners_Panel_Chin_Aft_L": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Fasteners_Panel_Tailcone_L": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Fasteners_Panel_Lower_Mid_L": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Fasteners_Panel_Upper_Fwd_R": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Fasteners_Panel_Upper_Aft_R": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Fasteners_Panel_Chin_Fwd_R": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Fasteners_Panel_Chin_Aft_R": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Fasteners_Panel_Tailcone_R": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Fasteners_Panel_Lower_Mid_R": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Hub_Cover_Screws": {
+    "ngons": 16,
+    "triangulated": 0
+   },
+   "Tail_Boom": {
+    "ngons": 50,
+    "triangulated": 8
+   },
+   "Fasteners_Boom_L": {
+    "ngons": 16,
+    "triangulated": 0
+   },
+   "Fasteners_Boom_R": {
+    "ngons": 16,
+    "triangulated": 0
+   },
+   "Duct_Bolts_L": {
+    "ngons": 24,
+    "triangulated": 0
+   },
+   "Duct_Bolts_R": {
+    "ngons": 24,
+    "triangulated": 0
+   },
+   "Cover_Boom_L_Screws": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Cover_Boom_R_Screws": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Hatch_Boom_Top_Screws": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Gear_Sponson_L": {
+    "ngons": 4,
+    "triangulated": 0
+   },
+   "Gear_Sponson_R": {
+    "ngons": 4,
+    "triangulated": 0
+   },
+   "Wheel_Nose_L_Lugs": {
+    "ngons": 12,
+    "triangulated": 0
+   },
+   "Wheel_Main_L_Lugs": {
+    "ngons": 12,
+    "triangulated": 0
+   },
+   "Wheel_Nose_R_Lugs": {
+    "ngons": 12,
+    "triangulated": 0
+   },
+   "Wheel_Main_R_Lugs": {
+    "ngons": 12,
+    "triangulated": 0
+   },
+   "Engine_Housing": {
+    "ngons": 6,
+    "triangulated": 2
+   },
+   "Engine_TopCover": {
+    "ngons": 3,
+    "triangulated": 2
+   },
+   "Hatch_Engine_L_Screws": {
+    "ngons": 8,
+    "triangulated": 0
+   },
+   "Hatch_Engine_R_Screws": {
+    "ngons": 8,
+    "triangulated": 0
+   }
+  }
+ },
+ "bevels": [
+  [
+   "Sensor_Housing",
+   "Bevel",
+   0.006,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Belly_A",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Belly_A_Hinge_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Belly_A_Hinge_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Belly_A_Latch",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Belly_B",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Belly_B_Hinge_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Belly_B_Hinge_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Belly_B_Latch",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Seat_Base_L",
+   "Bevel",
+   0.025,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Seat_Pan_L",
+   "Bevel",
+   0.025,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Seat_Back_L",
+   "Bevel",
+   0.025,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Seat_Headrest_L",
+   "Bevel",
+   0.025,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Seat_Bolster_L_1",
+   "Bevel",
+   0.025,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Seat_Bolster_L_2",
+   "Bevel",
+   0.025,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cyclic_Grip_L",
+   "Bevel",
+   0.025,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Dash_Bezel_L",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Seat_Base_R",
+   "Bevel",
+   0.025,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Seat_Pan_R",
+   "Bevel",
+   0.025,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Seat_Back_R",
+   "Bevel",
+   0.025,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Seat_Headrest_R",
+   "Bevel",
+   0.025,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Seat_Bolster_R_1",
+   "Bevel",
+   0.025,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Seat_Bolster_R_2",
+   "Bevel",
+   0.025,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cyclic_Grip_R",
+   "Bevel",
+   0.025,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Dash_Bezel_R",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Dashboard",
+   "Bevel",
+   0.06,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Dash_Glareshield",
+   "Bevel",
+   0.025,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Center_Console",
+   "Bevel",
+   0.025,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Console_Switch_1",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Console_Switch_2",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Console_Switch_3",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Console_Switch_4",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cockpit_Bulkhead",
+   "Bevel",
+   0.025,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Armor_Nose_Cheek_L",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Armor_Door_Upper_L",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Armor_Side_Mid_L",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Armor_Aft_Shoulder_L",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Armor_Belly_Skirt_L",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Armor_Keel_L",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Armor_Lower_Aft_L",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Armor_Nose_Cheek_R",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Armor_Door_Upper_R",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Armor_Side_Mid_R",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Armor_Aft_Shoulder_R",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Armor_Belly_Skirt_R",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Armor_Keel_R",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Armor_Lower_Aft_R",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Door_L",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Door_L_Hinge_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Door_L_Hinge_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Door_L_Latch",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Cheek_L",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Cheek_L_Hinge_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Cheek_L_Hinge_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Cheek_L_Latch",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Mid_L",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Mid_L_Hinge_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Mid_L_Hinge_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Mid_L_Latch",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Aft_L",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Aft_L_Hinge_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Aft_L_Hinge_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Aft_L_Latch",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Door_R",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Door_R_Hinge_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Door_R_Hinge_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Door_R_Latch",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Cheek_R",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Cheek_R_Hinge_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Cheek_R_Hinge_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Cheek_R_Latch",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Mid_R",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Mid_R_Hinge_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Mid_R_Hinge_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Mid_R_Latch",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Aft_R",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Aft_R_Hinge_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Aft_R_Hinge_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Aft_R_Latch",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Panel_Upper_Fwd_L",
+   "Bevel",
+   0.004,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Panel_Upper_Aft_L",
+   "Bevel",
+   0.004,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Panel_Chin_Fwd_L",
+   "Bevel",
+   0.004,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Panel_Chin_Aft_L",
+   "Bevel",
+   0.004,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Panel_Tailcone_L",
+   "Bevel",
+   0.004,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Panel_Lower_Mid_L",
+   "Bevel",
+   0.004,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Panel_Upper_Fwd_R",
+   "Bevel",
+   0.004,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Panel_Upper_Aft_R",
+   "Bevel",
+   0.004,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Panel_Chin_Fwd_R",
+   "Bevel",
+   0.004,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Panel_Chin_Aft_R",
+   "Bevel",
+   0.004,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Panel_Tailcone_R",
+   "Bevel",
+   0.004,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Panel_Lower_Mid_R",
+   "Bevel",
+   0.004,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hub_Cover",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Fan_Duct",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Tail_Fin",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Tail_Ventral_Skeg",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Tail_Boom_Fairing",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Stabilizer_L",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Stabilizer_Endplate_L",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Stabilizer_R",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Stabilizer_Endplate_R",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Boom_L",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Boom_L_Hinge_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Boom_L_Hinge_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Boom_L_Latch",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Boom_R",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Boom_R_Hinge_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Boom_R_Hinge_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Cover_Boom_R_Latch",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Boom_Top",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Boom_Top_Hinge_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Boom_Top_Hinge_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Boom_Top_Latch",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Gear_Sponson_L",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Gear_Sponson_R",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Housing",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_TopCover",
+   "Bevel",
+   0.008,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Intake_Louver_L_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Intake_Louver_L_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Intake_Louver_L_3",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Intake_Louver_L_4",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Intake_Louver_L_5",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Louver_Mid_L_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Louver_Mid_L_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Louver_Mid_L_3",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Louver_Mid_L_4",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Louver_Aft_L_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Louver_Aft_L_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Louver_Aft_L_3",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Intake_Louver_R_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Intake_Louver_R_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Intake_Louver_R_3",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Intake_Louver_R_4",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Intake_Louver_R_5",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Louver_Mid_R_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Louver_Mid_R_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Louver_Mid_R_3",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Louver_Mid_R_4",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Louver_Aft_R_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Louver_Aft_R_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Louver_Aft_R_3",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Top_Vent_1",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Top_Vent_2",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Top_Vent_3",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Engine_Top_Vent_4",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Engine_L",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Engine_L_Latch",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Engine_R",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ],
+  [
+   "Hatch_Engine_R_Latch",
+   "Bevel",
+   0.003,
+   2,
+   [
+    "BEVEL"
+   ]
+  ]
+ ]
+}

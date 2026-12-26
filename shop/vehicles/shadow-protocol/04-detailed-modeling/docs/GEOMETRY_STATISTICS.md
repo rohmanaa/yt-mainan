@@ -1,11 +1,11 @@
-# Geometry Statistics — Stage 04
+# Geometry Statistics — Stage 04 Revisi (export)
 | Collection | Objek | Vertex | Triangle |
 |---|---|---|---|
-| 01_Fuselage | 26 | 1812 | 3496 |
+| 01_Fuselage | 19 | 1816 | 3532 |
 | 02_Cockpit | 41 | 2688 | 5212 |
-| 03_Armor_Panels | 78 | 9456 | 18440 |
-| 04_Main_Rotor | 34 | 1594 | 3040 |
-| 05_Tail_Assembly | 50 | 4854 | 9348 |
+| 03_Armor_Panels | 94 | 13990 | 27308 |
+| 04_Main_Rotor | 32 | 2220 | 4288 |
+| 05_Tail_Assembly | 43 | 4862 | 9392 |
 | 06_Tail_Fan | 14 | 378 | 700 |
-| 07_Landing_Gear | 55 | 4468 | 8652 |
-| 08_Engine_Housing | 47 | 4908 | 9604 |
+| 07_Landing_Gear | 53 | 4752 | 9228 |
+| 08_Engine_Housing | 44 | 5216 | 10232 |
