@@ -279,5 +279,49 @@
     "B05": "Cable Distribution Cabinet",
     "deliverables_needing_correction": 0,
     "note": "The wrong B05 label exists only on the supplied mockup image, which is not part of the repository."
+  },
+  "reopen": {
+    "master": {
+      "blender": "5.1.2",
+      "scenes": [
+        "ST001_Assets",
+        "ST001_Catalog"
+      ],
+      "group_collections": 6,
+      "asset_collections": 30,
+      "assets_present": 30,
+      "assets_expected": 30,
+      "sockets": 33,
+      "sockets_expected": 33,
+      "materials": 11,
+      "meshes_without_material": [],
+      "cameras": [
+        "CAM_Catalog",
+        "CAM_Detail_A",
+        "CAM_Detail_B",
+        "CAM_Detail_C",
+        "CAM_Detail_D",
+        "CAM_Detail_E",
+        "CAM_Detail_F",
+        "CAM_Hero",
+        "CAM_Ortho_Back",
+        "CAM_Ortho_Front",
+        "CAM_Ortho_Side",
+        "CAM_Ortho_Top"
+      ],
+      "lights": 6,
+      "worlds": 2,
+      "linked_libraries": 0,
+      "images": 0,
+      "missing_files": []
+    },
+    "material_library": {
+      "materials": 11,
+      "marked_as_asset": 11,
+      "same_names_as_master": true,
+      "linked_libraries": 0,
+      "missing_files": []
+    },
+    "script_dependencies": "bpy 5.1, Pillow, numpy, manifold3d; render_st001.py needs DejaVu fonts, and its 'fit' mode needs validate_st001.py to be run first"
   }
 }
