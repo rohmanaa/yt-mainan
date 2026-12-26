@@ -1,0 +1,30 @@
+{
+ "Door_L": {
+  "hinge_world_m": [
+   12.365,
+   -2.965,
+   0.95
+  ],
+  "opens_outward": true,
+  "first_collision_deg_per_part": {
+   "ConduitClamps": 0,
+   "Hinges": 0,
+   "CableConduits": 1
+  },
+  "clear_swing_deg": -1
+ },
+ "Door_R": {
+  "hinge_world_m": [
+   13.235,
+   -2.965,
+   0.95
+  ],
+  "opens_outward": true,
+  "first_collision_deg_per_part": {
+   "ConduitClamps": 0,
+   "Hinges": 0,
+   "CableConduits": 1
+  },
+  "clear_swing_deg": -1
+ }
+}

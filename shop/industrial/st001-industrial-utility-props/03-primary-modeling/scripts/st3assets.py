@@ -308,13 +308,17 @@ def B04(a):
 
 
 def B05(a):
+    # Conduits and clamp rail moved to the REAR of the cabinet (approved decision):
+    # both cabinet doors swing outward from the front and must not meet any cable-routing part.
+    # Body dimensions unchanged; conduits keep their bottom entry (z = 0 .. .62 m).
     cabinet(a, .9, .4, 1.8, .10, 2)
     hinges(a, .9, .4, 1.8, .10, 2)
     xs = [-.33 + i * .13 for i in range(6)]
-    a.add("CableConduits", union([tube(.022, .03, (x, -.245, 0), (x, -.245, .62), .002, 32) for x in xs]))
-    cl = [box((.905, .006, .04), (0, -.212, .55), .001)]
-    cl += [box((.010, .012, .04), (x, -.206, .55), .001) for x in (-.4455, .4455)]
-    cl += [tube(.030, .037, (x, -.245, .53), (x, -.245, .57)) for x in xs]
+    yr = .245                  # rear face of body is y = +.200
+    a.add("CableConduits", union([tube(.022, .03, (x, yr, 0), (x, yr, .62), .002, 32) for x in xs]))
+    cl = [box((.905, .006, .04), (0, .212, .55), .001)]
+    cl += [box((.010, .012, .04), (x, .206, .55), .001) for x in (-.4455, .4455)]
+    cl += [tube(.030, .037, (x, yr, .53), (x, yr, .57)) for x in xs]
     a.add("ConduitClamps", union(cl))
 
 

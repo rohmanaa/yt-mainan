@@ -1,0 +1,22 @@
+{
+ "Door_L": {
+  "hinge_world_m": [
+   12.365,
+   -3.029,
+   0.95
+  ],
+  "opens_outward": true,
+  "first_collision_deg_per_part": {},
+  "clear_swing_deg": 120
+ },
+ "Door_R": {
+  "hinge_world_m": [
+   13.235,
+   -3.029,
+   0.95
+  ],
+  "opens_outward": true,
+  "first_collision_deg_per_part": {},
+  "clear_swing_deg": 120
+ }
+}
