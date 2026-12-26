@@ -1,0 +1,333 @@
+{
+ "D04": {
+  "asset": "D04",
+  "source": {
+   "verts": 1468,
+   "faces": 1073,
+   "tris_faces": 4,
+   "quads": 1018,
+   "ngons": 51,
+   "triangles": 2912,
+   "non_manifold_edges": 0,
+   "zero_area": 0
+  },
+  "dims_source_mm": [
+   104.0,
+   43.0,
+   166.0
+  ],
+  "optimized": {
+   "verts": 1468,
+   "faces": 1814,
+   "tris_faces": 716,
+   "quads": 1098,
+   "ngons": 0,
+   "triangles": 2912,
+   "non_manifold_edges": 0,
+   "zero_area": 0
+  },
+  "dims_optimized_mm": [
+   104.0,
+   43.0,
+   166.0
+  ],
+  "sockets": 1,
+  "resolution": 512,
+  "uv": {
+   "texel_density_px_per_m": 1482,
+   "density_cv_pct": 5.4,
+   "stretch_mean": 1.098,
+   "area_pct_stretch_over_1_5": 2.77,
+   "uv_fill_pct": 61.6,
+   "degenerate_uv_tris": 0,
+   "overlap_texels": 0,
+   "covered_texels": 161647
+  },
+  "glb": {
+   "bytes": 484824,
+   "objects_match": true,
+   "triangles_match": true,
+   "max_dim_error_mm": 0.0,
+   "materials": [
+    "MI_ST001_D04_Atlas",
+    "M_ST001_GaugeGlass"
+   ],
+   "images": 3
+  }
+ },
+ "B04": {
+  "asset": "B04",
+  "source": {
+   "verts": 1368,
+   "faces": 1004,
+   "tris_faces": 24,
+   "quads": 950,
+   "ngons": 30,
+   "triangles": 2708,
+   "non_manifold_edges": 0,
+   "zero_area": 0
+  },
+  "dims_source_mm": [
+   400.0,
+   192.0,
+   460.0
+  ],
+  "optimized": {
+   "verts": 1368,
+   "faces": 1579,
+   "tris_faces": 450,
+   "quads": 1129,
+   "ngons": 0,
+   "triangles": 2708,
+   "non_manifold_edges": 0,
+   "zero_area": 0
+  },
+  "dims_optimized_mm": [
+   400.0,
+   192.0,
+   460.0
+  ],
+  "sockets": 0,
+  "resolution": 2048,
+  "uv": {
+   "texel_density_px_per_m": 1637,
+   "density_cv_pct": 3.6,
+   "stretch_mean": 1.187,
+   "area_pct_stretch_over_1_5": 0.05,
+   "uv_fill_pct": 73.4,
+   "degenerate_uv_tris": 0,
+   "overlap_texels": 0,
+   "covered_texels": 3079881
+  },
+  "glb": {
+   "bytes": 4941152,
+   "objects_match": true,
+   "triangles_match": true,
+   "max_dim_error_mm": 0.0,
+   "materials": [
+    "MI_ST001_B04_Atlas"
+   ],
+   "images": 3
+  }
+ },
+ "C01": {
+  "asset": "C01",
+  "source": {
+   "verts": 4352,
+   "faces": 2783,
+   "tris_faces": 3,
+   "quads": 2636,
+   "ngons": 144,
+   "triangles": 8704,
+   "non_manifold_edges": 0,
+   "zero_area": 0
+  },
+  "dims_source_mm": [
+   1000.0,
+   220.0,
+   220.0
+  ],
+  "optimized": {
+   "verts": 4352,
+   "faces": 4991,
+   "tris_faces": 1278,
+   "quads": 3713,
+   "ngons": 0,
+   "triangles": 8704,
+   "non_manifold_edges": 0,
+   "zero_area": 0
+  },
+  "dims_optimized_mm": [
+   1000.0,
+   220.0,
+   220.0
+  ],
+  "sockets": 3,
+  "resolution": 2048,
+  "uv": {
+   "texel_density_px_per_m": 1671,
+   "density_cv_pct": 5.3,
+   "stretch_mean": 1.114,
+   "area_pct_stretch_over_1_5": 0.42,
+   "uv_fill_pct": 58.9,
+   "degenerate_uv_tris": 0,
+   "overlap_texels": 0,
+   "covered_texels": 2468204
+  },
+  "glb": {
+   "bytes": 5281928,
+   "objects_match": true,
+   "triangles_match": true,
+   "max_dim_error_mm": 0.0,
+   "materials": [
+    "MI_ST001_C01_Atlas"
+   ],
+   "images": 3
+  }
+ },
+ "A05": {
+  "asset": "A05",
+  "source": {
+   "verts": 5728,
+   "faces": 4736,
+   "tris_faces": 16,
+   "quads": 4052,
+   "ngons": 668,
+   "triangles": 11336,
+   "non_manifold_edges": 0,
+   "zero_area": 0
+  },
+  "dims_source_mm": [
+   1000.0,
+   250.0,
+   1000.0
+  ],
+  "optimized": {
+   "verts": 5728,
+   "faces": 6347,
+   "tris_faces": 1358,
+   "quads": 4989,
+   "ngons": 0,
+   "triangles": 11336,
+   "non_manifold_edges": 0,
+   "zero_area": 0
+  },
+  "dims_optimized_mm": [
+   1000.0,
+   250.0,
+   1000.0
+  ],
+  "sockets": 0,
+  "resolution": 2048,
+  "uv": {
+   "texel_density_px_per_m": 685,
+   "density_cv_pct": 3.5,
+   "stretch_mean": 1.053,
+   "area_pct_stretch_over_1_5": 0.23,
+   "uv_fill_pct": 42.9,
+   "degenerate_uv_tris": 0,
+   "overlap_texels": 0,
+   "covered_texels": 1798799
+  },
+  "glb": {
+   "bytes": 5988328,
+   "objects_match": true,
+   "triangles_match": true,
+   "max_dim_error_mm": 0.0,
+   "materials": [
+    "MI_ST001_A05_Atlas"
+   ],
+   "images": 3
+  }
+ },
+ "E04": {
+  "asset": "E04",
+  "source": {
+   "verts": 6914,
+   "faces": 4963,
+   "tris_faces": 148,
+   "quads": 4530,
+   "ngons": 285,
+   "triangles": 13832,
+   "non_manifold_edges": 0,
+   "zero_area": 0
+  },
+  "dims_source_mm": [
+   660.0,
+   450.0,
+   1395.0
+  ],
+  "optimized": {
+   "verts": 6914,
+   "faces": 7768,
+   "tris_faces": 1704,
+   "quads": 6064,
+   "ngons": 0,
+   "triangles": 13832,
+   "non_manifold_edges": 0,
+   "zero_area": 0
+  },
+  "dims_optimized_mm": [
+   660.0,
+   450.0,
+   1395.0
+  ],
+  "sockets": 2,
+  "resolution": 2048,
+  "uv": {
+   "texel_density_px_per_m": 803,
+   "density_cv_pct": 4.9,
+   "stretch_mean": 1.111,
+   "area_pct_stretch_over_1_5": 0.41,
+   "uv_fill_pct": 57.2,
+   "degenerate_uv_tris": 0,
+   "overlap_texels": 0,
+   "covered_texels": 2398003
+  },
+  "glb": {
+   "bytes": 6504224,
+   "objects_match": true,
+   "triangles_match": true,
+   "max_dim_error_mm": 0.0,
+   "materials": [
+    "MI_ST001_E04_Atlas"
+   ],
+   "images": 3
+  }
+ },
+ "F03": {
+  "asset": "F03",
+  "source": {
+   "verts": 302,
+   "faces": 237,
+   "tris_faces": 34,
+   "quads": 177,
+   "ngons": 26,
+   "triangles": 580,
+   "non_manifold_edges": 0,
+   "zero_area": 0
+  },
+  "dims_source_mm": [
+   500.0,
+   286.0,
+   650.0
+  ],
+  "optimized": {
+   "verts": 302,
+   "faces": 368,
+   "tris_faces": 156,
+   "quads": 212,
+   "ngons": 0,
+   "triangles": 580,
+   "non_manifold_edges": 0,
+   "zero_area": 0
+  },
+  "dims_optimized_mm": [
+   500.0,
+   286.0,
+   650.0
+  ],
+  "sockets": 0,
+  "resolution": 2048,
+  "uv": {
+   "texel_density_px_per_m": 1085,
+   "density_cv_pct": 2.6,
+   "stretch_mean": 1.147,
+   "area_pct_stretch_over_1_5": 0.02,
+   "uv_fill_pct": 65.6,
+   "degenerate_uv_tris": 0,
+   "overlap_texels": 0,
+   "covered_texels": 2748875
+  },
+  "glb": {
+   "bytes": 4557548,
+   "objects_match": true,
+   "triangles_match": true,
+   "max_dim_error_mm": 0.0,
+   "materials": [
+    "MI_ST001_F03_Atlas"
+   ],
+   "images": 3
+  }
+ }
+}
