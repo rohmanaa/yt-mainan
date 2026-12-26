@@ -1,0 +1,206 @@
+{
+ "objects": 162,
+ "manifest_rows": 169,
+ "planned_rows": 7,
+ "triangles": 22776,
+ "floating": [],
+ "cross_assembly_intersections": [
+  [
+   "Fuselage_Body",
+   "Windshield_L",
+   "BODY-COCKPIT"
+  ],
+  [
+   "Fuselage_Body",
+   "Canopy_Frame_Lower_L",
+   "BODY-COCKPIT"
+  ],
+  [
+   "Fuselage_Body",
+   "Canopy_Frame_Rear_L",
+   "BODY-COCKPIT"
+  ],
+  [
+   "Fuselage_Body",
+   "Windshield_R",
+   "BODY-COCKPIT"
+  ],
+  [
+   "Fuselage_Body",
+   "Canopy_Frame_Lower_R",
+   "BODY-COCKPIT"
+  ],
+  [
+   "Fuselage_Body",
+   "Canopy_Frame_Rear_R",
+   "BODY-COCKPIT"
+  ],
+  [
+   "Fuselage_Body",
+   "Side_Glass_L",
+   "BODY-COCKPIT"
+  ],
+  [
+   "Fuselage_Body",
+   "Side_Glass_R",
+   "BODY-COCKPIT"
+  ],
+  [
+   "Fuselage_Body",
+   "Tail_Boom",
+   "BODY-TAIL"
+  ],
+  [
+   "Fuselage_Body",
+   "Nose_Strut_Upper",
+   "BODY-GN"
+  ],
+  [
+   "Fuselage_Body",
+   "Main_Strut_Upper_L",
+   "BODY-GL"
+  ],
+  [
+   "Fuselage_Body",
+   "Main_Drag_Brace_L",
+   "BODY-GL"
+  ],
+  [
+   "Fuselage_Body",
+   "Main_Strut_Upper_R",
+   "BODY-GR"
+  ],
+  [
+   "Fuselage_Body",
+   "Main_Drag_Brace_R",
+   "BODY-GR"
+  ],
+  [
+   "Canopy_Frame_Rear_L",
+   "Engine_Housing",
+   "COCKPIT-BODY"
+  ],
+  [
+   "Canopy_Frame_Rear_R",
+   "Engine_Housing",
+   "COCKPIT-BODY"
+  ],
+  [
+   "Canopy_Frame_Center",
+   "Engine_Housing",
+   "COCKPIT-BODY"
+  ],
+  [
+   "Side_Glass_L",
+   "Engine_Housing",
+   "COCKPIT-BODY"
+  ],
+  [
+   "Side_Glass_R",
+   "Engine_Housing",
+   "COCKPIT-BODY"
+  ],
+  [
+   "Armor_Side_Mid_L",
+   "Main_Strut_Upper_L",
+   "BODY-GL"
+  ],
+  [
+   "Armor_Keel_Carbon_L",
+   "Nose_Strut_Upper",
+   "BODY-GN"
+  ],
+  [
+   "Armor_Lower_Aft_L",
+   "Main_Strut_Upper_L",
+   "BODY-GL"
+  ],
+  [
+   "Armor_Lower_Aft_L",
+   "Main_Drag_Brace_L",
+   "BODY-GL"
+  ],
+  [
+   "Armor_Side_Mid_R",
+   "Main_Strut_Upper_R",
+   "BODY-GR"
+  ],
+  [
+   "Armor_Keel_Carbon_R",
+   "Nose_Strut_Upper",
+   "BODY-GN"
+  ],
+  [
+   "Armor_Lower_Aft_R",
+   "Main_Strut_Upper_R",
+   "BODY-GR"
+  ],
+  [
+   "Armor_Lower_Aft_R",
+   "Main_Drag_Brace_R",
+   "BODY-GR"
+  ],
+  [
+   "Rotor_Fairing",
+   "Rotor_Mast",
+   "BODY-ROTOR"
+  ],
+  [
+   "Fan_Duct",
+   "Fan_Stator_1",
+   "TAIL-FAN"
+  ],
+  [
+   "Fan_Duct",
+   "Fan_Stator_2",
+   "TAIL-FAN"
+  ],
+  [
+   "Fan_Duct",
+   "Fan_Stator_3",
+   "TAIL-FAN"
+  ],
+  [
+   "Main_Strut_Upper_L",
+   "Gear_Sponson_L",
+   "GL-BODY"
+  ],
+  [
+   "Main_Strut_Upper_L",
+   "Armor_Seam_B_L",
+   "GL-BODY"
+  ],
+  [
+   "Main_Strut_Upper_R",
+   "Gear_Sponson_R",
+   "GR-BODY"
+  ],
+  [
+   "Main_Strut_Upper_R",
+   "Armor_Seam_B_R",
+   "GR-BODY"
+  ]
+ ],
+ "rotor_sweep_hits": [],
+ "fan_sweep_hits": [],
+ "dimensions_m": {
+  "overall_length_blade_forward": 15.968,
+  "fuselage_length": 12.967,
+  "overall_width_rotor_45deg": 10.041,
+  "body_width": 3.2,
+  "height_ground_to_top": 3.4,
+  "body_height_keel_to_engine_top": 2.43,
+  "rotor_diameter": 14.001,
+  "rotor_blade_length": 6.05,
+  "tail_boom_length": 3.1,
+  "cockpit_length": 2.856,
+  "cockpit_width": 2.347,
+  "cockpit_height": 1.107,
+  "gear_track_outer": 3.86,
+  "wheelbase": 4.15,
+  "nose_wheel_diameter": 0.56,
+  "main_wheel_diameter": 0.76,
+  "tail_duct_outer_diameter": 1.844,
+  "tail_fan_blade_diameter": 1.29
+ }
+}
