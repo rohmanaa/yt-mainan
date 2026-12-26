@@ -1,0 +1,6 @@
+Fresh extraction of NEXUS01_DELIVERY.zip
+blend {'objects_total': 92, 'mesh_objects': 59, 'polygons': 227612, 'triangles': 227612, 'vertices': 118681, 'materials': 11, 'textures': 11, 'textures_loaded': True, 'dimensions_m_XYZ': [2.42, 4.74, 1.211], 'emissive_materials': ['M_Cyan_Light']}
+glb {'objects_total': 92, 'mesh_objects': 59, 'polygons': 227612, 'triangles': 227612, 'vertices': 129790, 'materials': 11, 'textures': 11, 'textures_loaded': True, 'dimensions_m_XYZ': [2.42, 4.74, 1.211], 'emissive_materials': ['M_Cyan_Light']}
+gltf {'objects_total': 92, 'mesh_objects': 59, 'polygons': 227612, 'triangles': 227612, 'vertices': 129790, 'materials': 11, 'textures': 11, 'textures_loaded': True, 'dimensions_m_XYZ': [2.42, 4.74, 1.211], 'emissive_materials': ['M_Cyan_Light']}
+fbx {'objects_total': 92, 'mesh_objects': 59, 'polygons': 227612, 'triangles': 227612, 'vertices': 118681, 'materials': 11, 'textures': 11, 'textures_loaded': True, 'dimensions_m_XYZ': [2.42, 4.74, 1.211], 'emissive_materials': ['M_Cyan_Light']}
+FBX alone, textures loaded: 11

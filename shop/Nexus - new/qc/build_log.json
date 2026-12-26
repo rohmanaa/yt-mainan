@@ -1,0 +1,40 @@
+{
+ "source_sha256": "bb81c2168966c8b8e7158ed3c029d922e567ef74a8bfdac9818da0148d1753f7",
+ "duplicate_faces_removed": {
+  "Front_Splitter__carbon": 228,
+  "Front_Splitter__cyan": 880,
+  "Rear_Diffuser__carbon": 4,
+  "Rear_Wing__carbon": 44,
+  "Rear_Wing__silver": 112
+ },
+ "vertices_welded": {
+  "Canard_L__carbon": 40,
+  "Canard_R__carbon": 40,
+  "Front_Splitter__carbon": 752,
+  "Front_Splitter__cyan": 567,
+  "Mirror_L__carbon": 20,
+  "Mirror_R__carbon": 20,
+  "Rear_Diffuser__carbon": 124,
+  "Rear_Diffuser__cyan": 2,
+  "Rear_Wing__carbon": 678,
+  "Rear_Wing__silver": 162,
+  "Wheel_Well_FL__black": 236,
+  "Wheel_Well_FR__black": 236,
+  "Wheel_Well_RL__black": 236,
+  "Wheel_Well_RR__black": 236
+ },
+ "before": {
+  "triangles": 228944,
+  "vertices": 122030,
+  "polygons": 228944
+ },
+ "after": {
+  "triangles": 227612,
+  "vertices": 118681,
+  "polygons": 227612
+ },
+ "faces_winding_vs_normal_mismatch": [
+  0,
+  227612
+ ]
+}

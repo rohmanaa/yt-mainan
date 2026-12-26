@@ -1,0 +1,52 @@
+{
+ "boundary_edges": 9684,
+ "edges_with_over_2_faces": 198,
+ "degenerate_faces": 0,
+ "total_edges": 346094,
+ "textures": {
+  "T_Black": [
+   8,
+   8
+  ],
+  "T_Carbon": [
+   8,
+   8
+  ],
+  "T_Cyan_Light": [
+   8,
+   8
+  ],
+  "T_Front_Face": [
+   1672,
+   941
+  ],
+  "T_Mirror_Blue": [
+   8,
+   8
+  ],
+  "T_Paint_Left": [
+   2600,
+   1400
+  ],
+  "T_Paint_Right": [
+   2600,
+   1400
+  ],
+  "T_Rear_Face": [
+   1672,
+   941
+  ],
+  "T_Silver": [
+   8,
+   8
+  ],
+  "T_Tyre": [
+   8,
+   8
+  ],
+  "T_Wheel_Face": [
+   2172,
+   724
+  ]
+ }
+}

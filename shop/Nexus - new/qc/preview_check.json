@@ -1,0 +1,130 @@
+{
+ "count": 15,
+ "closest_pair_mean_pixel_difference": [
+  24.83101851851852,
+  4,
+  5
+ ],
+ "files": {
+  "01_hero_front_3q.png": {
+   "size": [
+    3840,
+    2160
+   ],
+   "mode": "RGB",
+   "MB": 6.23
+  },
+  "02_rear_3q.png": {
+   "size": [
+    3840,
+    2160
+   ],
+   "mode": "RGB",
+   "MB": 5.98
+  },
+  "03_side_profile.png": {
+   "size": [
+    3840,
+    2160
+   ],
+   "mode": "RGB",
+   "MB": 5.54
+  },
+  "04_front.png": {
+   "size": [
+    3840,
+    2160
+   ],
+   "mode": "RGB",
+   "MB": 5.93
+  },
+  "05_rear.png": {
+   "size": [
+    3840,
+    2160
+   ],
+   "mode": "RGB",
+   "MB": 5.75
+  },
+  "06_top.png": {
+   "size": [
+    3840,
+    2160
+   ],
+   "mode": "RGB",
+   "MB": 6.05
+  },
+  "07_headlight_detail.png": {
+   "size": [
+    3840,
+    2160
+   ],
+   "mode": "RGB",
+   "MB": 6.21
+  },
+  "08_rear_light_diffuser.png": {
+   "size": [
+    3840,
+    2160
+   ],
+   "mode": "RGB",
+   "MB": 5.54
+  },
+  "09_wheel_tire.png": {
+   "size": [
+    3840,
+    2160
+   ],
+   "mode": "RGB",
+   "MB": 6.07
+  },
+  "10_side_air_intake.png": {
+   "size": [
+    3840,
+    2160
+   ],
+   "mode": "RGB",
+   "MB": 5.58
+  },
+  "11_cockpit_windows.png": {
+   "size": [
+    3840,
+    2160
+   ],
+   "mode": "RGB",
+   "MB": 6.01
+  },
+  "12_front_hood_surface.png": {
+   "size": [
+    3840,
+    2160
+   ],
+   "mode": "RGB",
+   "MB": 6.52
+  },
+  "13_premium_studio_hero.png": {
+   "size": [
+    3840,
+    2160
+   ],
+   "mode": "RGB",
+   "MB": 5.51
+  },
+  "14_clean_technical.png": {
+   "size": [
+    3840,
+    2160
+   ],
+   "mode": "RGB",
+   "MB": 3.75
+  },
+  "15_neutral_product.png": {
+   "size": [
+    3840,
+    2160
+   ],
+   "mode": "RGB",
+   "MB": 6.16
+  }
+ }
+}

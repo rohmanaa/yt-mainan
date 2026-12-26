@@ -1,0 +1,3 @@
+const v=require('gltf-validator'),fs=require('fs'),p=require('path');
+(async()=>{const out={};for(const f of process.argv.slice(3)){const r=await v.validateBytes(new Uint8Array(fs.readFileSync(f)),{uri:p.basename(f),externalResourceFunction:u=>Promise.resolve(new Uint8Array(fs.readFileSync(p.join(p.dirname(f),decodeURIComponent(u)))))});const i=r.issues;out[p.basename(f)]={errors:i.numErrors,warnings:i.numWarnings,infos:i.numInfos,messages:[...new Set(i.messages.filter(m=>m.severity<2).map(m=>m.code))]}}
+console.log(JSON.stringify(out));fs.writeFileSync(process.argv[2],JSON.stringify(out,null,1))})();
