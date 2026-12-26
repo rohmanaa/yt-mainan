@@ -16,13 +16,16 @@
    43.0,
    166.0
   ],
+  "guided_retopo": [],
+  "volume_vs_highpoly_pct": {},
+  "part_overlaps_mm3": {},
   "optimized": {
-   "verts": 1468,
-   "faces": 1814,
-   "tris_faces": 716,
-   "quads": 1098,
+   "verts": 1611,
+   "faces": 1942,
+   "tris_faces": 686,
+   "quads": 1256,
    "ngons": 0,
-   "triangles": 2912,
+   "triangles": 3198,
    "non_manifold_edges": 0,
    "zero_area": 0
   },
@@ -32,19 +35,47 @@
    166.0
   ],
   "sockets": 1,
-  "resolution": 512,
+  "resolution": 2048,
   "uv": {
-   "texel_density_px_per_m": 1482,
-   "density_cv_pct": 5.4,
-   "stretch_mean": 1.098,
-   "area_pct_stretch_over_1_5": 2.77,
-   "uv_fill_pct": 61.6,
+   "texel_density_px_per_m": 6880,
+   "density_cv_pct": 5.8,
+   "stretch_mean": 1.118,
+   "area_pct_stretch_over_1_5": 3.39,
+   "uv_fill_pct": 65.6,
    "degenerate_uv_tris": 0,
    "overlap_texels": 0,
-   "covered_texels": 161647
+   "covered_texels": 2752800
+  },
+  "glb_check": {
+   "embedded_images": 4,
+   "external_uris": 0,
+   "textured_slots": {
+    "MI_ST001_D04_Atlas": {
+     "baseColor": true,
+     "metallicRoughness": true,
+     "normal": true,
+     "occlusion": true
+    },
+    "M_ST001_GaugeGlass": {
+     "baseColor": false,
+     "metallicRoughness": false,
+     "normal": false,
+     "occlusion": false
+    }
+   },
+   "all_primitives_have_uv": true,
+   "reimported_images_loaded": true,
+   "source_blend_image_paths": {
+    "T_ST001_D04_AO.png": "//../textures/D04/T_ST001_D04_AO.png",
+    "T_ST001_D04_BaseColor.png": "//../textures/D04/T_ST001_D04_BaseColor.png",
+    "T_ST001_D04_Metallic.png": "//../textures/D04/T_ST001_D04_Metallic.png",
+    "T_ST001_D04_Normal.png": "//../textures/D04/T_ST001_D04_Normal.png",
+    "T_ST001_D04_Roughness.png": "//../textures/D04/T_ST001_D04_Roughness.png"
+   },
+   "source_blend_paths_relative_and_exist": true
   },
   "glb": {
-   "bytes": 484824,
+   "bytes": 1599940,
    "objects_match": true,
    "triangles_match": true,
    "max_dim_error_mm": 0.0,
@@ -52,7 +83,7 @@
     "MI_ST001_D04_Atlas",
     "M_ST001_GaugeGlass"
    ],
-   "images": 3
+   "images": 4
   }
  },
  "B04": {
@@ -72,6 +103,9 @@
    192.0,
    460.0
   ],
+  "guided_retopo": [],
+  "volume_vs_highpoly_pct": {},
+  "part_overlaps_mm3": {},
   "optimized": {
    "verts": 1368,
    "faces": 1579,
@@ -90,24 +124,46 @@
   "sockets": 0,
   "resolution": 2048,
   "uv": {
-   "texel_density_px_per_m": 1637,
+   "texel_density_px_per_m": 1657,
    "density_cv_pct": 3.6,
    "stretch_mean": 1.187,
    "area_pct_stretch_over_1_5": 0.05,
-   "uv_fill_pct": 73.4,
+   "uv_fill_pct": 75.2,
    "degenerate_uv_tris": 0,
    "overlap_texels": 0,
-   "covered_texels": 3079881
+   "covered_texels": 3153063
+  },
+  "glb_check": {
+   "embedded_images": 4,
+   "external_uris": 0,
+   "textured_slots": {
+    "MI_ST001_B04_Atlas": {
+     "baseColor": true,
+     "metallicRoughness": true,
+     "normal": true,
+     "occlusion": true
+    }
+   },
+   "all_primitives_have_uv": true,
+   "reimported_images_loaded": true,
+   "source_blend_image_paths": {
+    "T_ST001_B04_AO.png": "//../textures/B04/T_ST001_B04_AO.png",
+    "T_ST001_B04_BaseColor.png": "//../textures/B04/T_ST001_B04_BaseColor.png",
+    "T_ST001_B04_Metallic.png": "//../textures/B04/T_ST001_B04_Metallic.png",
+    "T_ST001_B04_Normal.png": "//../textures/B04/T_ST001_B04_Normal.png",
+    "T_ST001_B04_Roughness.png": "//../textures/B04/T_ST001_B04_Roughness.png"
+   },
+   "source_blend_paths_relative_and_exist": true
   },
   "glb": {
-   "bytes": 4941152,
+   "bytes": 2448224,
    "objects_match": true,
    "triangles_match": true,
    "max_dim_error_mm": 0.0,
    "materials": [
     "MI_ST001_B04_Atlas"
    ],
-   "images": 3
+   "images": 4
   }
  },
  "C01": {
@@ -127,13 +183,28 @@
    220.0,
    220.0
   ],
+  "guided_retopo": [
+   "Flange_P1",
+   "Flange_P2",
+   "GaugeBoss",
+   "PipeBody"
+  ],
+  "volume_vs_highpoly_pct": {
+   "Flange_P1": -0.1,
+   "Flange_P2": -0.1,
+   "GaugeBoss": -0.33,
+   "PipeBody": 0.13
+  },
+  "part_overlaps_mm3": {
+   "GaugeBoss|PipeBody": 56
+  },
   "optimized": {
-   "verts": 4352,
-   "faces": 4991,
-   "tris_faces": 1278,
-   "quads": 3713,
+   "verts": 7222,
+   "faces": 7591,
+   "tris_faces": 802,
+   "quads": 6789,
    "ngons": 0,
-   "triangles": 8704,
+   "triangles": 14380,
    "non_manifold_edges": 0,
    "zero_area": 0
   },
@@ -145,24 +216,46 @@
   "sockets": 3,
   "resolution": 2048,
   "uv": {
-   "texel_density_px_per_m": 1671,
+   "texel_density_px_per_m": 1764,
    "density_cv_pct": 5.3,
-   "stretch_mean": 1.114,
-   "area_pct_stretch_over_1_5": 0.42,
-   "uv_fill_pct": 58.9,
+   "stretch_mean": 1.115,
+   "area_pct_stretch_over_1_5": 1.01,
+   "uv_fill_pct": 66.2,
    "degenerate_uv_tris": 0,
    "overlap_texels": 0,
-   "covered_texels": 2468204
+   "covered_texels": 2779256
+  },
+  "glb_check": {
+   "embedded_images": 4,
+   "external_uris": 0,
+   "textured_slots": {
+    "MI_ST001_C01_Atlas": {
+     "baseColor": true,
+     "metallicRoughness": true,
+     "normal": true,
+     "occlusion": true
+    }
+   },
+   "all_primitives_have_uv": true,
+   "reimported_images_loaded": true,
+   "source_blend_image_paths": {
+    "T_ST001_C01_AO.png": "//../textures/C01/T_ST001_C01_AO.png",
+    "T_ST001_C01_BaseColor.png": "//../textures/C01/T_ST001_C01_BaseColor.png",
+    "T_ST001_C01_Metallic.png": "//../textures/C01/T_ST001_C01_Metallic.png",
+    "T_ST001_C01_Normal.png": "//../textures/C01/T_ST001_C01_Normal.png",
+    "T_ST001_C01_Roughness.png": "//../textures/C01/T_ST001_C01_Roughness.png"
+   },
+   "source_blend_paths_relative_and_exist": true
   },
   "glb": {
-   "bytes": 5281928,
+   "bytes": 3487616,
    "objects_match": true,
    "triangles_match": true,
    "max_dim_error_mm": 0.0,
    "materials": [
     "MI_ST001_C01_Atlas"
    ],
-   "images": 3
+   "images": 4
   }
  },
  "A05": {
@@ -182,13 +275,23 @@
    250.0,
    1000.0
   ],
+  "guided_retopo": [
+   "Blades",
+   "Frame"
+  ],
+  "volume_vs_highpoly_pct": {
+   "Blades": -0.86,
+   "Frame": -0.01
+  },
+  "part_overlaps_mm3": {},
+  "fan_sweep_hits_deg": [],
   "optimized": {
-   "verts": 5728,
-   "faces": 6347,
-   "tris_faces": 1358,
-   "quads": 4989,
+   "verts": 8462,
+   "faces": 8899,
+   "tris_faces": 1022,
+   "quads": 7877,
    "ngons": 0,
-   "triangles": 11336,
+   "triangles": 16776,
    "non_manifold_edges": 0,
    "zero_area": 0
   },
@@ -198,26 +301,48 @@
    1000.0
   ],
   "sockets": 0,
-  "resolution": 2048,
+  "resolution": 4096,
   "uv": {
-   "texel_density_px_per_m": 685,
+   "texel_density_px_per_m": 1552,
    "density_cv_pct": 3.5,
-   "stretch_mean": 1.053,
-   "area_pct_stretch_over_1_5": 0.23,
-   "uv_fill_pct": 42.9,
+   "stretch_mean": 1.056,
+   "area_pct_stretch_over_1_5": 0.35,
+   "uv_fill_pct": 55.2,
    "degenerate_uv_tris": 0,
    "overlap_texels": 0,
-   "covered_texels": 1798799
+   "covered_texels": 9252586
+  },
+  "glb_check": {
+   "embedded_images": 4,
+   "external_uris": 0,
+   "textured_slots": {
+    "MI_ST001_A05_Atlas": {
+     "baseColor": true,
+     "metallicRoughness": true,
+     "normal": true,
+     "occlusion": true
+    }
+   },
+   "all_primitives_have_uv": true,
+   "reimported_images_loaded": true,
+   "source_blend_image_paths": {
+    "T_ST001_A05_AO.png": "//../textures/A05/T_ST001_A05_AO.png",
+    "T_ST001_A05_BaseColor.png": "//../textures/A05/T_ST001_A05_BaseColor.png",
+    "T_ST001_A05_Metallic.png": "//../textures/A05/T_ST001_A05_Metallic.png",
+    "T_ST001_A05_Normal.png": "//../textures/A05/T_ST001_A05_Normal.png",
+    "T_ST001_A05_Roughness.png": "//../textures/A05/T_ST001_A05_Roughness.png"
+   },
+   "source_blend_paths_relative_and_exist": true
   },
   "glb": {
-   "bytes": 5988328,
+   "bytes": 10906372,
    "objects_match": true,
    "triangles_match": true,
    "max_dim_error_mm": 0.0,
    "materials": [
     "MI_ST001_A05_Atlas"
    ],
-   "images": 3
+   "images": 4
   }
  },
  "E04": {
@@ -237,13 +362,28 @@
    450.0,
    1395.0
   ],
+  "guided_retopo": [
+   "Flange_In",
+   "Flange_Out",
+   "Nozzle_In",
+   "Nozzle_Out",
+   "Shell"
+  ],
+  "volume_vs_highpoly_pct": {
+   "Flange_In": -0.1,
+   "Flange_Out": -0.1,
+   "Nozzle_In": -0.11,
+   "Nozzle_Out": -0.11,
+   "Shell": 0.08
+  },
+  "part_overlaps_mm3": {},
   "optimized": {
-   "verts": 6914,
-   "faces": 7768,
-   "tris_faces": 1704,
-   "quads": 6064,
+   "verts": 12928,
+   "faces": 13492,
+   "tris_faces": 1188,
+   "quads": 12304,
    "ngons": 0,
-   "triangles": 13832,
+   "triangles": 25796,
    "non_manifold_edges": 0,
    "zero_area": 0
   },
@@ -253,26 +393,48 @@
    1395.0
   ],
   "sockets": 2,
-  "resolution": 2048,
+  "resolution": 4096,
   "uv": {
-   "texel_density_px_per_m": 803,
+   "texel_density_px_per_m": 1766,
    "density_cv_pct": 4.9,
-   "stretch_mean": 1.111,
-   "area_pct_stretch_over_1_5": 0.41,
-   "uv_fill_pct": 57.2,
+   "stretch_mean": 1.11,
+   "area_pct_stretch_over_1_5": 0.44,
+   "uv_fill_pct": 69.3,
    "degenerate_uv_tris": 0,
    "overlap_texels": 0,
-   "covered_texels": 2398003
+   "covered_texels": 11626043
+  },
+  "glb_check": {
+   "embedded_images": 4,
+   "external_uris": 0,
+   "textured_slots": {
+    "MI_ST001_E04_Atlas": {
+     "baseColor": true,
+     "metallicRoughness": true,
+     "normal": true,
+     "occlusion": true
+    }
+   },
+   "all_primitives_have_uv": true,
+   "reimported_images_loaded": true,
+   "source_blend_image_paths": {
+    "T_ST001_E04_AO.png": "//../textures/E04/T_ST001_E04_AO.png",
+    "T_ST001_E04_BaseColor.png": "//../textures/E04/T_ST001_E04_BaseColor.png",
+    "T_ST001_E04_Metallic.png": "//../textures/E04/T_ST001_E04_Metallic.png",
+    "T_ST001_E04_Normal.png": "//../textures/E04/T_ST001_E04_Normal.png",
+    "T_ST001_E04_Roughness.png": "//../textures/E04/T_ST001_E04_Roughness.png"
+   },
+   "source_blend_paths_relative_and_exist": true
   },
   "glb": {
-   "bytes": 6504224,
+   "bytes": 11354552,
    "objects_match": true,
    "triangles_match": true,
    "max_dim_error_mm": 0.0,
    "materials": [
     "MI_ST001_E04_Atlas"
    ],
-   "images": 3
+   "images": 4
   }
  },
  "F03": {
@@ -292,13 +454,16 @@
    286.0,
    650.0
   ],
+  "guided_retopo": [],
+  "volume_vs_highpoly_pct": {},
+  "part_overlaps_mm3": {},
   "optimized": {
-   "verts": 302,
-   "faces": 368,
-   "tris_faces": 156,
-   "quads": 212,
+   "verts": 328,
+   "faces": 393,
+   "tris_faces": 158,
+   "quads": 235,
    "ngons": 0,
-   "triangles": 580,
+   "triangles": 628,
    "non_manifold_edges": 0,
    "zero_area": 0
   },
@@ -310,24 +475,46 @@
   "sockets": 0,
   "resolution": 2048,
   "uv": {
-   "texel_density_px_per_m": 1085,
+   "texel_density_px_per_m": 1094,
    "density_cv_pct": 2.6,
-   "stretch_mean": 1.147,
-   "area_pct_stretch_over_1_5": 0.02,
-   "uv_fill_pct": 65.6,
+   "stretch_mean": 1.146,
+   "area_pct_stretch_over_1_5": 0.03,
+   "uv_fill_pct": 66.8,
    "degenerate_uv_tris": 0,
    "overlap_texels": 0,
-   "covered_texels": 2748875
+   "covered_texels": 2803864
+  },
+  "glb_check": {
+   "embedded_images": 4,
+   "external_uris": 0,
+   "textured_slots": {
+    "MI_ST001_F03_Atlas": {
+     "baseColor": true,
+     "metallicRoughness": true,
+     "normal": true,
+     "occlusion": true
+    }
+   },
+   "all_primitives_have_uv": true,
+   "reimported_images_loaded": true,
+   "source_blend_image_paths": {
+    "T_ST001_F03_AO.png": "//../textures/F03/T_ST001_F03_AO.png",
+    "T_ST001_F03_BaseColor.png": "//../textures/F03/T_ST001_F03_BaseColor.png",
+    "T_ST001_F03_Metallic.png": "//../textures/F03/T_ST001_F03_Metallic.png",
+    "T_ST001_F03_Normal.png": "//../textures/F03/T_ST001_F03_Normal.png",
+    "T_ST001_F03_Roughness.png": "//../textures/F03/T_ST001_F03_Roughness.png"
+   },
+   "source_blend_paths_relative_and_exist": true
   },
   "glb": {
-   "bytes": 4557548,
+   "bytes": 2380716,
    "objects_match": true,
    "triangles_match": true,
    "max_dim_error_mm": 0.0,
    "materials": [
     "MI_ST001_F03_Atlas"
    ],
-   "images": 3
+   "images": 4
   }
  }
 }

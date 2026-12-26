@@ -1,22 +1,35 @@
-# Stage 04 pilot QC
+# Stage 04 pilot revision 2 QC
 
-Status: **awaiting review**. 6 of 30 assets. Stage 05 not started.
+Status: **submitted, awaiting approval**. 6 of 30 assets. The other 24 are not started. Stage 04 is not complete.
 
-| Asset | Dimensions unchanged | Sockets | GLB objects | GLB triangles | GLB max dim error mm |
-|---|---|---|---|---|---|
-| A05 | True | 0 | True | True | 0.0 |
-| B04 | True | 0 | True | True | 0.0 |
-| C01 | True | 3 | True | True | 0.0 |
-| D04 | True | 1 | True | True | 0.0 |
-| E04 | True | 2 | True | True | 0.0 |
-| F03 | True | 0 | True | True | 0.0 |
+| Asset | UV overlap | GLB objects | GLB triangles | Max dim error mm | Images embedded | All 4 texture slots | Blend paths relative | Validator errors / warnings |
+|---|---|---|---|---|---|---|---|---|
+| A05 | pass | pass | pass | 0.0 | pass | pass | pass | 0 / 5 |
+| B04 | pass | pass | pass | 0.0 | pass | pass | pass | 0 / 5 |
+| C01 | pass | pass | pass | 0.0 | pass | pass | pass | 0 / 5 |
+| D04 | pass | pass | pass | 0.0 | pass | pass | pass | 0 / 6 |
+| E04 | pass | pass | pass | 0.0 | pass | pass | pass | 0 / 9 |
+| F03 | pass | pass | pass | 0.0 | pass | pass | pass | 0 / 6 |
 
-## Visual findings
-- D04 dial has ticks and needle but no numerals or unit text. F03 triangle has no symbol.
-- Edge wear looks speckled on powder-coated and painted edges at close range.
-- D04 hex nut shows strong horizontal brushing bands.
+Validator warnings: tangents are not stored in the GLB, so the engine generates them; D04 also has unused UVs on the untextured glass.
 
-## Not done
-- Hand retopology; 4K hero tests; the other 24 assets.
-- GLB is checked by Blender re-import only. **Unity and Unreal are not tested.** Sockets are not exported in the GLB.
-- Stage 03 moving-part clearance is covered in `03-primary-modeling/reports/ST001_Stage03_Gate_Closure.md`; it was not rerun on the pilot meshes (vertex positions are unchanged).
+## Moving parts
+- A05 fan, retopologized mesh, 0-355 deg in 5 deg steps: clear (hub excluded as the coaxial mate).
+- F01 crank and reel (Stage 03 geometry), 0-360 in 1 deg steps (covers the required 90 deg): 0 collisions.
+
+## F01 cable reel
+| Item | Value |
+|---|---|
+| Crank position | shaft end, outside the frame (approved, unchanged) |
+| Minimum crank-to-frame gap | 2.5 mm (tight; check manufacturing tolerance) |
+| Lowest crank point over the turn | 186.4 mm above ground |
+| Cable corridor / crank, across the axle | [-150.0, 150.0] / [-310.0, -250.0] mm; margin 100.0 mm |
+| Overall envelope (X, Y, Z) | [600.0, 560.0, 660.0] mm |
+| Main body, drum and side discs | [600.0, 364.0, 600.0] mm |
+
+The model has only the wound cable. Routing is checked as a straight payout between the side discs; a specific cable path or guide is not modelled.
+
+## Not verified
+- **Unity and Unreal are not tested.** Re-import is Blender only.
+- Sockets are not exported in the GLB.
+- No LODs, collision meshes or FBX.

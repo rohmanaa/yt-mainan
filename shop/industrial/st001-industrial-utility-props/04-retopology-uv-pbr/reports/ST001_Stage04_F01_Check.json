@@ -1,0 +1,26 @@
+{
+ "sweep_deg": "0-360 in 1 deg steps (covers the required 90 deg)",
+ "collisions": [],
+ "collision_count": 0,
+ "min_gap_crank_to_frame_mm": 2.5,
+ "crank_lowest_point_mm": 186.4,
+ "crank_y_mm": [
+  -310.0,
+  -250.0
+ ],
+ "cable_corridor_y_mm": [
+  -150.0,
+  150.0
+ ],
+ "lateral_margin_cable_to_crank_mm": 100.0,
+ "envelope_mm": [
+  600.0,
+  560.0,
+  660.0
+ ],
+ "main_body_drum_and_discs_mm": [
+  600.0,
+  364.0,
+  600.0
+ ]
+}

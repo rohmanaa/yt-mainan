@@ -1,0 +1,51 @@
+{
+ "ST001_A05.glb": {
+  "errors": 0,
+  "warnings": 5,
+  "infos": 0,
+  "codes": [
+   "1:MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+  ]
+ },
+ "ST001_B04.glb": {
+  "errors": 0,
+  "warnings": 5,
+  "infos": 0,
+  "codes": [
+   "1:MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+  ]
+ },
+ "ST001_C01.glb": {
+  "errors": 0,
+  "warnings": 5,
+  "infos": 0,
+  "codes": [
+   "1:MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+  ]
+ },
+ "ST001_D04.glb": {
+  "errors": 0,
+  "warnings": 6,
+  "infos": 1,
+  "codes": [
+   "1:MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+   "2:UNUSED_OBJECT"
+  ]
+ },
+ "ST001_E04.glb": {
+  "errors": 0,
+  "warnings": 9,
+  "infos": 0,
+  "codes": [
+   "1:MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+  ]
+ },
+ "ST001_F03.glb": {
+  "errors": 0,
+  "warnings": 6,
+  "infos": 0,
+  "codes": [
+   "1:MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+  ]
+ }
+}
