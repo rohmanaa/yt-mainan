@@ -1,0 +1,76 @@
+{
+ "dimension_mismatch": [],
+ "pivot_fail": [],
+ "mapping_fail": [],
+ "disconnected": {
+  "A01": {
+   "Flange_Discharge": 7.0,
+   "Flange_Suction": 7.0
+  },
+  "A05": {
+   "Blades": 54.1,
+   "HubMotor": 42.0
+  },
+  "B05": {
+   "CableConduits": 3.0
+  },
+  "D05": {
+   "Flange_P1": 5.0,
+   "Flange_P2": 5.0
+  },
+  "E01": {
+   "Flange_Side": 7.0,
+   "Flange_Top": 7.0
+  },
+  "E02": {
+   "Flange_End": 7.0,
+   "Flange_Top": 7.0,
+   "Ladder": 54.0
+  },
+  "E04": {
+   "Flange_In": 7.0,
+   "Flange_Out": 7.0
+  },
+  "E05": {
+   "ControlBox": 10.6,
+   "Flange_In": 7.0,
+   "Flange_Out": 7.0,
+   "Header_Out": 2.9,
+   "PanelPost": 110.0,
+   "Skid": 25.0
+  },
+  "F02": {
+   "LampHousing_L": 12.0,
+   "LampHousing_R": 12.0,
+   "Lens_L": 52.5,
+   "Lens_R": 52.5
+  },
+  "F03": {
+   "WarningSymbol": 3.0
+  }
+ },
+ "skipped_open_shells": [],
+ "asset_count": 30,
+ "duplicate_ids": 0,
+ "duplicate_component_names": 0,
+ "csv_json_rows_match": true,
+ "components": 226,
+ "planned": 47,
+ "sockets": 33,
+ "bad_socket_axes": [],
+ "E05": "Water Treatment Vessel",
+ "B05": "Cable Distribution Cabinet",
+ "gauge_plug_separate": true,
+ "stage01_audit_rerun": {
+  "command": "audit_st001.py --dry (unchanged Stage 01 blockout)",
+  "modular_joints": "10/10",
+  "reducer_dn80": "pass",
+  "non_adjacent_interferences": 0
+ },
+ "not_executed": [
+  "Collision test after detailed modeling",
+  "Unity/Unreal import",
+  "GLB export round-trip (not rerun in Stage 02)",
+  "Bolt installation and handwheel/lever clearance"
+ ]
+}
