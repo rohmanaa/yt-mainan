@@ -21,7 +21,15 @@ Semua angka di bawah berstatus **usulan**.
 Normal map: OpenGL (+Y). BaseColor sRGB, sisanya Non-Color.
 
 ## 3. Standar flange dan pipa
-Disederhanakan dari nilai nominal EN 1092-1 PN16. Cocokkan dengan dokumen standar resmi sebelum mengklaim kepatuhan di listing.
+**Status: antarmuka sementara (provisional). Tidak ada klaim kepatuhan EN 1092-1 atau standar lain.** Nilai tabel meniru ukuran nominal DN/PN16 dari pengetahuan umum dan belum diverifikasi terhadap dokumen standar resmi.
+
+| Jenis dimensi | Isi | Status |
+|---|---|---|
+| Label antarmuka | DN100 PN16 (utama), DN80 PN16 (sisi kecil C04), G1/2 (gauge) | Sementara, belum diverifikasi |
+| Ukuran flange dan pipa | Tabel di bawah | Sementara, belum diverifikasi |
+| Face-to-face valve dan flow meter 250 | D01, D02, D05 | **Custom**, bukan standar industri |
+| Centre-to-face 250 dan panjang pipa | C01-C05, D03 | **Custom** modular |
+| Boss gauge G1/2 di tengah C01 | C01 + D04 | **Custom** |
 
 | mm | DN100 | DN80 |
 |---|---|---|

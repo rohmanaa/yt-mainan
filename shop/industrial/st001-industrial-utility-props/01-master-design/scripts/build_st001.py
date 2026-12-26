@@ -7,7 +7,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 V = Vector
 bpy.ops.wm.read_factory_settings(use_empty=True)
 
-# ---------------- flange standard (proposed, simplified from EN 1092-1 PN16) ----------------
+# ---------------- provisional flange interface (values resemble DN/PN16 nominals; NOT verified, no compliance claimed) ----------------
 FL = {
  "DN100": dict(od=.220, pcd=.180, holes=8, hole=.018, thk=.020, rf=.158, rfh=.003, pipe_od=.1143, wall=.0036, bolt="M16"),
  "DN80":  dict(od=.200, pcd=.160, holes=8, hole=.018, thk=.020, rf=.138, rfh=.003, pipe_od=.0889, wall=.0032, bolt="M16"),
@@ -369,11 +369,13 @@ for aid, (name, piv, tex, prio, conn) in INFO.items():
     mats = [M[MKEYS[i]].name for i in used]
     rows.append(dict(asset_id=aid, asset_name=name, category=GROUPS[aid[0]], object_name=ob.name,
         width_x_mm=size[0], depth_y_mm=size[1], height_z_mm=size[2], dimension_status="PROPOSED",
+        dimension_basis=("Custom modular dimension (proposed), not an industry face-to-face standard" if aid[0] in "CD" and aid != "D04" else "Proposed blockout size"),
         main_materials=mats, pivot_origin=PIV[piv], connection=conn, ports=ports,
         texture_resolution_px=tex, modeling_priority=prio))
 
 json.dump(dict(product="ST001 Industrial Utility Props Pack - Factory Systems Edition", stage="01 Master Design Foundation (draft)",
-    units="millimetres", dimension_note="All values are proposed; bounding box of the proxy blockout.",
+    units="millimetres",
+    standards_status="DN100/DN80 PN16 flange values are provisional and have not been verified against a standard document. No EN 1092-1 compliance is claimed.", dimension_note="All values are proposed; bounding box of the proxy blockout.",
     flange_standard={k: {**{a: (round(v*1000, 1) if isinstance(v, float) else v) for a, v in f.items()}, "first_hole_deg": FIRST_HOLE_DEG} for k, f in FL.items()},
     assets=rows), open(f"{ROOT}/ST001_Asset_Manifest_Draft.json", "w"), indent=2)
 with open(f"{ROOT}/ST001_Asset_Manifest_Draft.csv", "w", newline="") as fh:

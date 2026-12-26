@@ -2,6 +2,7 @@
   "product": "ST001 Industrial Utility Props Pack - Factory Systems Edition",
   "stage": "01 Master Design Foundation (draft)",
   "units": "millimetres",
+  "standards_status": "DN100/DN80 PN16 flange values are provisional and have not been verified against a standard document. No EN 1092-1 compliance is claimed.",
   "dimension_note": "All values are proposed; bounding box of the proxy blockout.",
   "flange_standard": {
     "DN100": {
@@ -41,6 +42,7 @@
       "depth_y_mm": 420,
       "height_z_mm": 610,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_Blue",
         "M_ST001_StainlessSteel",
@@ -92,6 +94,7 @@
       "depth_y_mm": 520,
       "height_z_mm": 1069,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_Grey",
         "M_ST001_Rubber_Black",
@@ -112,6 +115,7 @@
       "depth_y_mm": 1000,
       "height_z_mm": 1500,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_SafetyYellow",
         "M_ST001_PaintedSteel_Dark"
@@ -131,6 +135,7 @@
       "depth_y_mm": 1000,
       "height_z_mm": 1455,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_Grey",
         "M_ST001_Rubber_Black",
@@ -151,6 +156,7 @@
       "depth_y_mm": 253,
       "height_z_mm": 1000,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_SafetyYellow",
         "M_ST001_GalvanizedMetal",
@@ -171,6 +177,7 @@
       "depth_y_mm": 536,
       "height_z_mm": 2000,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_Grey",
         "M_ST001_PaintedSteel_SafetyYellow",
@@ -194,6 +201,7 @@
       "depth_y_mm": 257,
       "height_z_mm": 900,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_Grey",
         "M_ST001_PaintedSteel_SafetyYellow",
@@ -216,6 +224,7 @@
       "depth_y_mm": 900,
       "height_z_mm": 1350,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_Grey",
         "M_ST001_Brass",
@@ -237,6 +246,7 @@
       "depth_y_mm": 197,
       "height_z_mm": 460,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_Grey",
         "M_ST001_Rubber_Black"
@@ -256,6 +266,7 @@
       "depth_y_mm": 475,
       "height_z_mm": 1800,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_Grey",
         "M_ST001_GalvanizedMetal",
@@ -277,6 +288,7 @@
       "depth_y_mm": 220,
       "height_z_mm": 220,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Custom modular dimension (proposed), not an industry face-to-face standard",
       "main_materials": [
         "M_ST001_StainlessSteel",
         "M_ST001_GalvanizedMetal",
@@ -341,6 +353,7 @@
       "depth_y_mm": 220,
       "height_z_mm": 360,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Custom modular dimension (proposed), not an industry face-to-face standard",
       "main_materials": [
         "M_ST001_StainlessSteel",
         "M_ST001_GalvanizedMetal",
@@ -390,6 +403,7 @@
       "depth_y_mm": 220,
       "height_z_mm": 360,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Custom modular dimension (proposed), not an industry face-to-face standard",
       "main_materials": [
         "M_ST001_StainlessSteel",
         "M_ST001_GalvanizedMetal",
@@ -453,6 +467,7 @@
       "depth_y_mm": 220,
       "height_z_mm": 220,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Custom modular dimension (proposed), not an industry face-to-face standard",
       "main_materials": [
         "M_ST001_StainlessSteel",
         "M_ST001_GalvanizedMetal",
@@ -502,6 +517,7 @@
       "depth_y_mm": 220,
       "height_z_mm": 500,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Custom modular dimension (proposed), not an industry face-to-face standard",
       "main_materials": [
         "M_ST001_StainlessSteel",
         "M_ST001_GalvanizedMetal",
@@ -579,6 +595,7 @@
       "depth_y_mm": 271,
       "height_z_mm": 630,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Custom modular dimension (proposed), not an industry face-to-face standard",
       "main_materials": [
         "M_ST001_PaintedSteel_Grey",
         "M_ST001_PaintedSteel_Blue",
@@ -630,6 +647,7 @@
       "depth_y_mm": 410,
       "height_z_mm": 398,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Custom modular dimension (proposed), not an industry face-to-face standard",
       "main_materials": [
         "M_ST001_PaintedSteel_Grey",
         "M_ST001_PaintedSteel_Blue",
@@ -682,6 +700,7 @@
       "depth_y_mm": 220,
       "height_z_mm": 660,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Custom modular dimension (proposed), not an industry face-to-face standard",
       "main_materials": [
         "M_ST001_PaintedSteel_Grey",
         "M_ST001_PaintedSteel_SafetyRed",
@@ -733,6 +752,7 @@
       "depth_y_mm": 43,
       "height_z_mm": 166,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_SafetyRed",
         "M_ST001_StainlessSteel",
@@ -769,6 +789,7 @@
       "depth_y_mm": 220,
       "height_z_mm": 405,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Custom modular dimension (proposed), not an industry face-to-face standard",
       "main_materials": [
         "M_ST001_PaintedSteel_Grey",
         "M_ST001_PaintedSteel_Blue",
@@ -820,6 +841,7 @@
       "depth_y_mm": 900,
       "height_z_mm": 2230,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_StainlessSteel",
         "M_ST001_GalvanizedMetal",
@@ -869,6 +891,7 @@
       "depth_y_mm": 1186,
       "height_z_mm": 1580,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_SafetyYellow",
         "M_ST001_StainlessSteel",
@@ -920,6 +943,7 @@
       "depth_y_mm": 1051,
       "height_z_mm": 1150,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_SafetyRed",
         "M_ST001_GalvanizedMetal",
@@ -941,6 +965,7 @@
       "depth_y_mm": 450,
       "height_z_mm": 1395,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_Blue",
         "M_ST001_StainlessSteel",
@@ -992,6 +1017,7 @@
       "depth_y_mm": 710,
       "height_z_mm": 1770,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_Blue",
         "M_ST001_StainlessSteel",
@@ -1044,6 +1070,7 @@
       "depth_y_mm": 500,
       "height_z_mm": 670,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_SafetyYellow",
         "M_ST001_GalvanizedMetal",
@@ -1065,6 +1092,7 @@
       "depth_y_mm": 661,
       "height_z_mm": 1811,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_SafetyYellow",
         "M_ST001_PaintedSteel_Dark",
@@ -1085,6 +1113,7 @@
       "depth_y_mm": 295,
       "height_z_mm": 680,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_SafetyYellow",
         "M_ST001_PaintedSteel_SafetyRed",
@@ -1105,6 +1134,7 @@
       "depth_y_mm": 240,
       "height_z_mm": 770,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_SafetyRed",
         "M_ST001_GalvanizedMetal",
@@ -1127,6 +1157,7 @@
       "depth_y_mm": 486,
       "height_z_mm": 1800,
       "dimension_status": "PROPOSED",
+      "dimension_basis": "Proposed blockout size",
       "main_materials": [
         "M_ST001_PaintedSteel_SafetyYellow",
         "M_ST001_Rubber_Black",
