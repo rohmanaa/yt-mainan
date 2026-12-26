@@ -1,9 +1,0 @@
-{
- "files": 59,
- "failed": [],
- "format": "48 kHz 24-bit PCM WAV",
- "clips": {
-  "NEXUS_Robot_To_Car": 56,
-  "NEXUS_Car_To_Robot": 62
- }
-}
