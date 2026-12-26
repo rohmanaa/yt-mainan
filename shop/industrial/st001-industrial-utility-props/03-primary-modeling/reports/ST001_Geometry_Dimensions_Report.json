@@ -1,0 +1,1403 @@
+{
+ "dimensions": [
+  {
+   "asset": "A01",
+   "name": "Centrifugal Water Pump",
+   "x_mm": 1100.0,
+   "y_mm": 420.0,
+   "z_mm": 610.0,
+   "stage02_x": 1100.0,
+   "stage02_y": 420.0,
+   "stage02_z": 610.0,
+   "delta_mm": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "min_z_mm": 0.0,
+   "pivot_rule": "footprint centre / floor",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "A02",
+   "name": "Industrial Air Compressor",
+   "x_mm": 1424.0,
+   "y_mm": 520.0,
+   "z_mm": 1069.0,
+   "stage02_x": 1423.0,
+   "stage02_y": 520.0,
+   "stage02_z": 1069.0,
+   "delta_mm": [
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "min_z_mm": 0.0,
+   "pivot_rule": "footprint centre / floor",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "A03",
+   "name": "Diesel Generator",
+   "x_mm": 2400.0,
+   "y_mm": 1015.0,
+   "z_mm": 1500.0,
+   "stage02_x": 2400.0,
+   "stage02_y": 1000.0,
+   "stage02_z": 1500.0,
+   "delta_mm": [
+    0.0,
+    15.0,
+    0.0
+   ],
+   "min_z_mm": 0.0,
+   "pivot_rule": "footprint centre / floor",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "A04",
+   "name": "Industrial Cooling Unit",
+   "x_mm": 2000.0,
+   "y_mm": 1000.0,
+   "z_mm": 1466.0,
+   "stage02_x": 2000.0,
+   "stage02_y": 1000.0,
+   "stage02_z": 1455.0,
+   "delta_mm": [
+    0.0,
+    0.0,
+    11.0
+   ],
+   "min_z_mm": 0.0,
+   "pivot_rule": "footprint centre / floor",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "A05",
+   "name": "Ventilation Fan",
+   "x_mm": 1000.0,
+   "y_mm": 250.0,
+   "z_mm": 1000.0,
+   "stage02_x": 1000.0,
+   "stage02_y": 253.0,
+   "stage02_z": 1000.0,
+   "delta_mm": [
+    0.0,
+    -3.0,
+    0.0
+   ],
+   "min_z_mm": -500.0,
+   "pivot_rule": "rear face centre",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "B01",
+   "name": "Main Electrical Control Cabinet",
+   "x_mm": 1200.0,
+   "y_mm": 536.0,
+   "z_mm": 2000.0,
+   "stage02_x": 1200.0,
+   "stage02_y": 536.0,
+   "stage02_z": 2000.0,
+   "delta_mm": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "min_z_mm": 0.0,
+   "pivot_rule": "footprint centre / floor",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "B02",
+   "name": "Distribution Panel",
+   "x_mm": 600.0,
+   "y_mm": 256.0,
+   "z_mm": 962.0,
+   "stage02_x": 600.0,
+   "stage02_y": 257.0,
+   "stage02_z": 900.0,
+   "delta_mm": [
+    0.0,
+    -1.0,
+    62.0
+   ],
+   "min_z_mm": -481.0,
+   "pivot_rule": "rear face centre",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "B03",
+   "name": "Transformer Unit",
+   "x_mm": 1200.0,
+   "y_mm": 904.0,
+   "z_mm": 1395.0,
+   "stage02_x": 1200.0,
+   "stage02_y": 900.0,
+   "stage02_z": 1350.0,
+   "delta_mm": [
+    0.0,
+    4.0,
+    45.0
+   ],
+   "min_z_mm": 0.0,
+   "pivot_rule": "footprint centre / floor",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "B04",
+   "name": "Industrial Junction Box",
+   "x_mm": 400.0,
+   "y_mm": 192.0,
+   "z_mm": 460.0,
+   "stage02_x": 400.0,
+   "stage02_y": 197.0,
+   "stage02_z": 460.0,
+   "delta_mm": [
+    0.0,
+    -5.0,
+    0.0
+   ],
+   "min_z_mm": -230.0,
+   "pivot_rule": "rear face centre",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "B05",
+   "name": "Cable Distribution Cabinet",
+   "x_mm": 905.0,
+   "y_mm": 482.0,
+   "z_mm": 1800.0,
+   "stage02_x": 900.0,
+   "stage02_y": 475.0,
+   "stage02_z": 1800.0,
+   "delta_mm": [
+    5.0,
+    7.0,
+    -0.0
+   ],
+   "min_z_mm": 0.0,
+   "pivot_rule": "footprint centre / floor",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "C01",
+   "name": "Straight Flanged Pipe",
+   "x_mm": 1000.0,
+   "y_mm": 220.0,
+   "z_mm": 220.0,
+   "stage02_x": 1000.0,
+   "stage02_y": 220.0,
+   "stage02_z": 220.0,
+   "delta_mm": [
+    0.0,
+    -0.0,
+    -0.0
+   ],
+   "min_z_mm": -110.0,
+   "pivot_rule": "inlet socket",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "C02",
+   "name": "90 Degree Pipe Elbow",
+   "x_mm": 360.0,
+   "y_mm": 220.0,
+   "z_mm": 360.0,
+   "stage02_x": 360.0,
+   "stage02_y": 220.0,
+   "stage02_z": 360.0,
+   "delta_mm": [
+    0.0,
+    -0.0,
+    -0.0
+   ],
+   "min_z_mm": -110.0,
+   "pivot_rule": "inlet socket",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "C03",
+   "name": "T-Junction Pipe",
+   "x_mm": 500.0,
+   "y_mm": 220.0,
+   "z_mm": 360.0,
+   "stage02_x": 500.0,
+   "stage02_y": 220.0,
+   "stage02_z": 360.0,
+   "delta_mm": [
+    0.0,
+    -0.0,
+    -0.0
+   ],
+   "min_z_mm": -110.0,
+   "pivot_rule": "inlet socket",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "C04",
+   "name": "Pipe Reducer",
+   "x_mm": 250.0,
+   "y_mm": 220.0,
+   "z_mm": 220.0,
+   "stage02_x": 250.0,
+   "stage02_y": 220.0,
+   "stage02_z": 220.0,
+   "delta_mm": [
+    0.0,
+    -0.0,
+    -0.0
+   ],
+   "min_z_mm": -110.0,
+   "pivot_rule": "inlet socket",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "C05",
+   "name": "Cross Connector",
+   "x_mm": 500.0,
+   "y_mm": 220.0,
+   "z_mm": 500.0,
+   "stage02_x": 500.0,
+   "stage02_y": 220.0,
+   "stage02_z": 500.0,
+   "delta_mm": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "min_z_mm": -250.0,
+   "pivot_rule": "inlet socket",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "D01",
+   "name": "Gate Valve",
+   "x_mm": 272.0,
+   "y_mm": 272.0,
+   "z_mm": 630.0,
+   "stage02_x": 271.0,
+   "stage02_y": 271.0,
+   "stage02_z": 630.0,
+   "delta_mm": [
+    1.0,
+    1.0,
+    -0.0
+   ],
+   "min_z_mm": -110.0,
+   "pivot_rule": "inlet socket",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "D02",
+   "name": "Butterfly Valve",
+   "x_mm": 250.0,
+   "y_mm": 410.0,
+   "z_mm": 398.0,
+   "stage02_x": 250.0,
+   "stage02_y": 410.0,
+   "stage02_z": 398.0,
+   "delta_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "min_z_mm": -110.0,
+   "pivot_rule": "inlet socket",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "D03",
+   "name": "Pressure Relief Valve",
+   "x_mm": 360.0,
+   "y_mm": 220.0,
+   "z_mm": 660.0,
+   "stage02_x": 360.0,
+   "stage02_y": 220.0,
+   "stage02_z": 660.0,
+   "delta_mm": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "min_z_mm": 0.0,
+   "pivot_rule": "inlet socket",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "D04",
+   "name": "Pressure Gauge",
+   "x_mm": 104.0,
+   "y_mm": 43.0,
+   "z_mm": 166.0,
+   "stage02_x": 104.0,
+   "stage02_y": 43.0,
+   "stage02_z": 166.0,
+   "delta_mm": [
+    0.0,
+    -0.0,
+    -0.0
+   ],
+   "min_z_mm": -14.0,
+   "pivot_rule": "inlet socket",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "D05",
+   "name": "Flow Meter",
+   "x_mm": 250.0,
+   "y_mm": 220.0,
+   "z_mm": 405.0,
+   "stage02_x": 250.0,
+   "stage02_y": 220.0,
+   "stage02_z": 405.0,
+   "delta_mm": [
+    0.0,
+    -0.0,
+    -0.0
+   ],
+   "min_z_mm": -110.0,
+   "pivot_rule": "inlet socket",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "E01",
+   "name": "Vertical Pressure Tank",
+   "x_mm": 1030.0,
+   "y_mm": 900.0,
+   "z_mm": 2230.0,
+   "stage02_x": 1030.0,
+   "stage02_y": 900.0,
+   "stage02_z": 2230.0,
+   "delta_mm": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "min_z_mm": 0.0,
+   "pivot_rule": "footprint centre / floor",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "E02",
+   "name": "Horizontal Storage Tank",
+   "x_mm": 2392.5,
+   "y_mm": 1186.0,
+   "z_mm": 1580.0,
+   "stage02_x": 2392.0,
+   "stage02_y": 1186.0,
+   "stage02_z": 1580.0,
+   "delta_mm": [
+    0.5,
+    -0.0,
+    0.0
+   ],
+   "min_z_mm": 0.0,
+   "pivot_rule": "footprint centre / floor",
+   "pivot_error_mm": [
+    -0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "E03",
+   "name": "Chemical Storage Container",
+   "x_mm": 1202.0,
+   "y_mm": 1061.0,
+   "z_mm": 1150.0,
+   "stage02_x": 1202.0,
+   "stage02_y": 1051.0,
+   "stage02_z": 1150.0,
+   "delta_mm": [
+    0.0,
+    10.0,
+    -0.0
+   ],
+   "min_z_mm": 0.0,
+   "pivot_rule": "footprint centre / floor",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "E04",
+   "name": "Industrial Filter Housing",
+   "x_mm": 660.0,
+   "y_mm": 450.0,
+   "z_mm": 1395.0,
+   "stage02_x": 660.0,
+   "stage02_y": 450.0,
+   "stage02_z": 1395.0,
+   "delta_mm": [
+    0.0,
+    -0.0,
+    -0.0
+   ],
+   "min_z_mm": 0.0,
+   "pivot_rule": "footprint centre / floor",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "E05",
+   "name": "Water Treatment Vessel",
+   "x_mm": 1700.0,
+   "y_mm": 710.0,
+   "z_mm": 1770.0,
+   "stage02_x": 1700.0,
+   "stage02_y": 710.0,
+   "stage02_z": 1770.0,
+   "delta_mm": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "min_z_mm": 0.0,
+   "pivot_rule": "footprint centre / floor",
+   "pivot_error_mm": [
+    0.0,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "F01",
+   "name": "Cable Reel",
+   "x_mm": 600.0,
+   "y_mm": 550.0,
+   "z_mm": 660.0,
+   "stage02_x": 600.0,
+   "stage02_y": 500.0,
+   "stage02_z": 670.0,
+   "delta_mm": [
+    0.0,
+    50.0,
+    -10.0
+   ],
+   "min_z_mm": 0.0,
+   "pivot_rule": "footprint centre / floor",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "F02",
+   "name": "Industrial Work Light",
+   "x_mm": 800.0,
+   "y_mm": 686.0,
+   "z_mm": 1820.0,
+   "stage02_x": 800.0,
+   "stage02_y": 661.0,
+   "stage02_z": 1811.0,
+   "delta_mm": [
+    0.0,
+    25.0,
+    9.0
+   ],
+   "min_z_mm": 0.0,
+   "pivot_rule": "footprint centre / floor",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "F03",
+   "name": "Emergency Power Box",
+   "x_mm": 500.0,
+   "y_mm": 286.0,
+   "z_mm": 650.0,
+   "stage02_x": 500.0,
+   "stage02_y": 295.0,
+   "stage02_z": 680.0,
+   "delta_mm": [
+    0.0,
+    -9.0,
+    -30.0
+   ],
+   "min_z_mm": -325.0,
+   "pivot_rule": "rear face centre",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "F04",
+   "name": "Wall-mounted Hose Reel",
+   "x_mm": 558.0,
+   "y_mm": 295.0,
+   "z_mm": 770.0,
+   "stage02_x": 555.0,
+   "stage02_y": 240.0,
+   "stage02_z": 770.0,
+   "delta_mm": [
+    3.0,
+    55.0,
+    0.0
+   ],
+   "min_z_mm": -385.0,
+   "pivot_rule": "rear face centre",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "asset": "F05",
+   "name": "Industrial Safety Cabinet",
+   "x_mm": 900.0,
+   "y_mm": 486.0,
+   "z_mm": 1800.0,
+   "stage02_x": 900.0,
+   "stage02_y": 486.0,
+   "stage02_z": 1800.0,
+   "delta_mm": [
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "min_z_mm": 0.0,
+   "pivot_rule": "footprint centre / floor",
+   "pivot_error_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "sockets": [
+  {
+   "socket": "SOCKET_A01_DISCHARGE",
+   "standard": "DN80 PN16",
+   "position_mm": [
+    -220.0,
+    0.0,
+    610.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_A01_SUCTION",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    -550.0,
+    0.0,
+    300.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_C01_GAUGE",
+   "standard": "G1/2",
+   "position_mm": [
+    500.0,
+    0.0,
+    92.15
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_C01_P1",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_C01_P2",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    1000.0,
+    0.0,
+    0.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 0.0
+  },
+  {
+   "socket": "SOCKET_C02_P1",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_C02_P2",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    250.0,
+    0.0,
+    250.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_C03_P1",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_C03_P2",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    500.0,
+    0.0,
+    0.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 0.0
+  },
+  {
+   "socket": "SOCKET_C03_P3",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    250.0,
+    0.0,
+    250.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_C04_P1",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_C04_P2",
+   "standard": "DN80 PN16",
+   "position_mm": [
+    250.0,
+    0.0,
+    0.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 0.0
+  },
+  {
+   "socket": "SOCKET_C05_P1",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_C05_P2",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    500.0,
+    0.0,
+    0.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 0.0
+  },
+  {
+   "socket": "SOCKET_C05_P3",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    250.0,
+    0.0,
+    250.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_C05_P4",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    250.0,
+    0.0,
+    -250.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 0.0
+  },
+  {
+   "socket": "SOCKET_D01_P1",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_D01_P2",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    250.0,
+    0.0,
+    0.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 0.0
+  },
+  {
+   "socket": "SOCKET_D02_P1",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_D02_P2",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    250.0,
+    0.0,
+    0.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 0.0
+  },
+  {
+   "socket": "SOCKET_D03_INLET",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 0.0
+  },
+  {
+   "socket": "SOCKET_D03_OUTLET",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    250.0,
+    0.0,
+    250.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 0.0
+  },
+  {
+   "socket": "SOCKET_D04_STEM",
+   "standard": "G1/2",
+   "position_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 0.0
+  },
+  {
+   "socket": "SOCKET_D05_P1",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_D05_P2",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    250.0,
+    0.0,
+    0.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 0.0
+  },
+  {
+   "socket": "SOCKET_E01_SIDE",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    -515.0,
+    0.0,
+    750.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_E01_TOP",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    65.0,
+    0.0,
+    2230.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_E02_END",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    1196.25,
+    43.0,
+    650.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 0.0
+  },
+  {
+   "socket": "SOCKET_E02_TOP",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    -53.75,
+    43.0,
+    1580.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_E04_IN",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    -330.0,
+    0.0,
+    550.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_E04_OUT",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    330.0,
+    0.0,
+    1050.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 0.0
+  },
+  {
+   "socket": "SOCKET_E05_IN",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    -800.0,
+    -5.0,
+    1660.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  },
+  {
+   "socket": "SOCKET_E05_OUT",
+   "standard": "DN100 PN16",
+   "position_mm": [
+    -800.0,
+    245.0,
+    300.0
+   ],
+   "max_position_dev_from_stage01_mm": 0.0,
+   "max_axis_dev_from_stage01": 6e-08
+  }
+ ],
+ "flanges": [
+  {
+   "socket": "SOCKET_A01_DISCHARGE",
+   "flange": "A01.Flange_Discharge",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 160.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_A01_SUCTION",
+   "flange": "A01.Flange_Suction",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_C01_P1",
+   "flange": "C01.Flange_P1",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_C01_P2",
+   "flange": "C01.Flange_P2",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_C02_P1",
+   "flange": "C02.Flange_P1",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_C02_P2",
+   "flange": "C02.Flange_P2",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_C03_P1",
+   "flange": "C03.Flange_P1",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_C03_P2",
+   "flange": "C03.Flange_P2",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_C03_P3",
+   "flange": "C03.Flange_P3",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_C04_P1",
+   "flange": "C04.Flange_P1_DN100",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_C04_P2",
+   "flange": "C04.Flange_P2_DN80",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 160.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_C05_P1",
+   "flange": "C05.Flange_P1",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_C05_P2",
+   "flange": "C05.Flange_P2",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_C05_P3",
+   "flange": "C05.Flange_P3",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_C05_P4",
+   "flange": "C05.Flange_P4",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_D01_P1",
+   "flange": "D01.Flange_P1",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_D01_P2",
+   "flange": "D01.Flange_P2",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_D02_P1",
+   "flange": "D02.Flange_P1",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_D02_P2",
+   "flange": "D02.Flange_P2",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_D03_INLET",
+   "flange": "D03.Flange_Inlet",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_D03_OUTLET",
+   "flange": "D03.Flange_Outlet",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_D05_P1",
+   "flange": "D05.Flange_P1",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_D05_P2",
+   "flange": "D05.Flange_P2",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_E01_SIDE",
+   "flange": "E01.Flange_Side",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_E01_TOP",
+   "flange": "E01.Flange_Top",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_E02_END",
+   "flange": "E02.Flange_End",
+   "face_plane_offset_mm": 0.0002,
+   "face_centre_offset_mm": 0.0002,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_E02_TOP",
+   "flange": "E02.Flange_Top",
+   "face_plane_offset_mm": 0.0,
+   "face_centre_offset_mm": 0.0002,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_E04_IN",
+   "flange": "E04.Flange_In",
+   "face_plane_offset_mm": 0.0001,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_E04_OUT",
+   "flange": "E04.Flange_Out",
+   "face_plane_offset_mm": 0.0001,
+   "face_centre_offset_mm": 0.0,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_E05_IN",
+   "flange": "E05.Flange_In",
+   "face_plane_offset_mm": -0.0002,
+   "face_centre_offset_mm": 0.0001,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  },
+  {
+   "socket": "SOCKET_E05_OUT",
+   "flange": "E05.Flange_Out",
+   "face_plane_offset_mm": -0.0001,
+   "face_centre_offset_mm": 0.0001,
+   "holes": 8,
+   "pcd_mm": 180.0,
+   "hole_dia_mm": 18.0,
+   "hole_angles_mod45": [
+    22.5
+   ]
+  }
+ ]
+}

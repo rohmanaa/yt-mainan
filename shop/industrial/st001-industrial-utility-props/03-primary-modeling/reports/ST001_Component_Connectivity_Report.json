@@ -1,0 +1,1665 @@
+{
+ "corrections": [
+  {
+   "asset": "A01",
+   "part": "Flange_Discharge",
+   "mates_with": "DischargeNeck",
+   "stage02_gap_mm": 7.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 601,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "A01",
+   "part": "Flange_Suction",
+   "mates_with": "SuctionNozzle",
+   "stage02_gap_mm": 7.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 870,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "A05",
+   "part": "Blades",
+   "mates_with": "HubMotor",
+   "stage02_gap_mm": 54.1,
+   "gap_mm": 0.0,
+   "contact_mm2": 18000,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "A05",
+   "part": "HubMotor",
+   "mates_with": "GuardSpokes",
+   "stage02_gap_mm": 42.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 2819,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "B05",
+   "part": "CableConduits",
+   "mates_with": "ConduitClamps",
+   "stage02_gap_mm": 3.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 5511,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "D05",
+   "part": "Flange_P1",
+   "mates_with": "MeterBody",
+   "stage02_gap_mm": 5.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 6838,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "D05",
+   "part": "Flange_P2",
+   "mates_with": "MeterBody",
+   "stage02_gap_mm": 5.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 6838,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "E01",
+   "part": "Flange_Side",
+   "mates_with": "Nozzle_Side",
+   "stage02_gap_mm": 7.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 870,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "E01",
+   "part": "Flange_Top",
+   "mates_with": "Nozzle_Top",
+   "stage02_gap_mm": 7.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 870,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "E02",
+   "part": "Flange_End",
+   "mates_with": "Nozzle_End",
+   "stage02_gap_mm": 7.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 870,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "E02",
+   "part": "Flange_Top",
+   "mates_with": "Nozzle_Top",
+   "stage02_gap_mm": 7.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 870,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "E02",
+   "part": "Ladder",
+   "mates_with": "LadderBrackets",
+   "stage02_gap_mm": 54.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 1408,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "E02",
+   "part": "LadderBrackets",
+   "mates_with": "Shell",
+   "stage02_gap_mm": null,
+   "gap_mm": 0.0,
+   "contact_mm2": 3180,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "E04",
+   "part": "Flange_In",
+   "mates_with": "Nozzle_In",
+   "stage02_gap_mm": 7.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 870,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "E04",
+   "part": "Flange_Out",
+   "mates_with": "Nozzle_Out",
+   "stage02_gap_mm": 7.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 870,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "E05",
+   "part": "ControlBox",
+   "mates_with": "PanelPost",
+   "stage02_gap_mm": 10.6,
+   "gap_mm": 0.0,
+   "contact_mm2": 11645,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "E05",
+   "part": "Flange_In",
+   "mates_with": "Header_In",
+   "stage02_gap_mm": 7.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 1235,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "E05",
+   "part": "Flange_Out",
+   "mates_with": "Header_Out",
+   "stage02_gap_mm": 7.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 1235,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "E05",
+   "part": "Header_Out",
+   "mates_with": "OutletBranches",
+   "stage02_gap_mm": 2.9,
+   "gap_mm": 0.0,
+   "contact_mm2": 4173,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "E05",
+   "part": "PanelPost",
+   "mates_with": "Skid",
+   "stage02_gap_mm": 110.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 12545,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "E05",
+   "part": "Skid",
+   "mates_with": "VesselSupports",
+   "stage02_gap_mm": 25.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 14815,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "F02",
+   "part": "LampHousing_L",
+   "mates_with": "Crossbar",
+   "stage02_gap_mm": 12.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 1161,
+   "overlap_mm3": 0.07,
+   "passed": true
+  },
+  {
+   "asset": "F02",
+   "part": "LampHousing_R",
+   "mates_with": "Crossbar",
+   "stage02_gap_mm": 12.0,
+   "gap_mm": 0.0,
+   "contact_mm2": 1161,
+   "overlap_mm3": 0.07,
+   "passed": true
+  },
+  {
+   "asset": "F02",
+   "part": "Lens_L",
+   "mates_with": "LampHousing_L",
+   "stage02_gap_mm": 52.5,
+   "gap_mm": 0.0,
+   "contact_mm2": 2240,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "F02",
+   "part": "Lens_R",
+   "mates_with": "LampHousing_R",
+   "stage02_gap_mm": 52.5,
+   "gap_mm": 0.0,
+   "contact_mm2": 2240,
+   "overlap_mm3": 0.0,
+   "passed": true
+  },
+  {
+   "asset": "F03",
+   "part": "WarningSymbol",
+   "mates_with": "Door",
+   "stage02_gap_mm": 3.0,
+   "gap_mm": 0.0004,
+   "contact_mm2": 8713,
+   "overlap_mm3": 0.0,
+   "passed": true
+  }
+ ],
+ "assets": {
+  "A01": {
+   "components": 12,
+   "solid_pieces": 12,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "BaseFrame",
+     "b": "MotorFoot",
+     "area_mm2": 71928
+    },
+    {
+     "a": "BaseFrame",
+     "b": "VoluteFoot",
+     "area_mm2": 34344
+    },
+    {
+     "a": "CouplingGuard",
+     "b": "Motor",
+     "area_mm2": 792
+    },
+    {
+     "a": "CouplingGuard",
+     "b": "VoluteCasing",
+     "area_mm2": 792
+    },
+    {
+     "a": "DischargeNeck",
+     "b": "Flange_Discharge",
+     "area_mm2": 601
+    },
+    {
+     "a": "DischargeNeck",
+     "b": "VoluteCasing",
+     "area_mm2": 859
+    },
+    {
+     "a": "DriveShaft",
+     "b": "Motor",
+     "area_mm2": 2809
+    },
+    {
+     "a": "Flange_Suction",
+     "b": "SuctionNozzle",
+     "area_mm2": 870
+    },
+    {
+     "a": "Motor",
+     "b": "MotorFoot",
+     "area_mm2": 61541
+    },
+    {
+     "a": "Motor",
+     "b": "TerminalBox",
+     "area_mm2": 13154
+    },
+    {
+     "a": "SuctionNozzle",
+     "b": "VoluteCasing",
+     "area_mm2": 1248
+    },
+    {
+     "a": "VoluteCasing",
+     "b": "VoluteFoot",
+     "area_mm2": 39123
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "A02": {
+   "components": 9,
+   "solid_pieces": 10,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "BeltGuard",
+     "b": "CompressorHeads",
+     "area_mm2": 3
+    },
+    {
+     "a": "BeltGuard",
+     "b": "DeckPlate",
+     "area_mm2": 2311
+    },
+    {
+     "a": "BeltGuard",
+     "b": "DriveBelt",
+     "area_mm2": 155
+    },
+    {
+     "a": "CompressorHeads",
+     "b": "DeckPlate",
+     "area_mm2": 33782
+    },
+    {
+     "a": "CompressorHeads",
+     "b": "DischargeLine",
+     "area_mm2": 446
+    },
+    {
+     "a": "CompressorHeads",
+     "b": "DriveBelt",
+     "area_mm2": 2105
+    },
+    {
+     "a": "DeckPlate",
+     "b": "Motor",
+     "area_mm2": 30959
+    },
+    {
+     "a": "DeckPlate",
+     "b": "ReceiverTank",
+     "area_mm2": 84696
+    },
+    {
+     "a": "DischargeLine",
+     "b": "ReceiverTank",
+     "area_mm2": 663
+    },
+    {
+     "a": "DriveBelt",
+     "b": "Motor",
+     "area_mm2": 1244
+    },
+    {
+     "a": "FootRollers",
+     "b": "ReceiverTank",
+     "area_mm2": 5528
+    },
+    {
+     "a": "PressureSwitch",
+     "b": "ReceiverTank",
+     "area_mm2": 609
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "A03": {
+   "components": 9,
+   "solid_pieces": 26,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "AccessDoors",
+     "b": "DoorHandles",
+     "area_mm2": 4606
+    },
+    {
+     "a": "AccessDoors",
+     "b": "DoorHinges",
+     "area_mm2": 3939
+    },
+    {
+     "a": "AccessDoors",
+     "b": "Enclosure",
+     "area_mm2": 1256031
+    },
+    {
+     "a": "AccessDoors",
+     "b": "Louvres",
+     "area_mm2": 81381
+    },
+    {
+     "a": "ControlPanel",
+     "b": "Enclosure",
+     "area_mm2": 40594
+    },
+    {
+     "a": "DoorHandles",
+     "b": "Louvres",
+     "area_mm2": 598
+    },
+    {
+     "a": "DoorHinges",
+     "b": "Enclosure",
+     "area_mm2": 351
+    },
+    {
+     "a": "Enclosure",
+     "b": "ExhaustStack",
+     "area_mm2": 26872
+    },
+    {
+     "a": "Enclosure",
+     "b": "PowerOutlet",
+     "area_mm2": 15202
+    },
+    {
+     "a": "Enclosure",
+     "b": "SkidBase",
+     "area_mm2": 2107896
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "A04": {
+   "components": 7,
+   "solid_pieces": 54,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "BaseFrame",
+     "b": "Casing",
+     "area_mm2": 363022
+    },
+    {
+     "a": "Casing",
+     "b": "CoilLouvres",
+     "area_mm2": 445945
+    },
+    {
+     "a": "Casing",
+     "b": "FanDiscs",
+     "area_mm2": 8458
+    },
+    {
+     "a": "Casing",
+     "b": "FanShrouds",
+     "area_mm2": 77936
+    },
+    {
+     "a": "Casing",
+     "b": "ServicePanel",
+     "area_mm2": 652759
+    },
+    {
+     "a": "FanGuards",
+     "b": "FanShrouds",
+     "area_mm2": 77928
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "A05": {
+   "components": 5,
+   "solid_pieces": 36,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "Blades",
+     "b": "HubMotor",
+     "area_mm2": 18000
+    },
+    {
+     "a": "Frame",
+     "b": "GuardSpokes",
+     "area_mm2": 1586
+    },
+    {
+     "a": "GuardRings",
+     "b": "GuardSpokes",
+     "area_mm2": 3456
+    },
+    {
+     "a": "GuardSpokes",
+     "b": "HubMotor",
+     "area_mm2": 2819
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "B01": {
+   "components": 10,
+   "solid_pieces": 18,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "CabinetBody",
+     "b": "CableGlandPlate",
+     "area_mm2": 456303
+    },
+    {
+     "a": "CabinetBody",
+     "b": "Door_L",
+     "area_mm2": 22666
+    },
+    {
+     "a": "CabinetBody",
+     "b": "Door_R",
+     "area_mm2": 22666
+    },
+    {
+     "a": "CabinetBody",
+     "b": "Hinges",
+     "area_mm2": 2214
+    },
+    {
+     "a": "CabinetBody",
+     "b": "Plinth",
+     "area_mm2": 109428
+    },
+    {
+     "a": "CableGlandPlate",
+     "b": "Plinth",
+     "area_mm2": 8960
+    },
+    {
+     "a": "Door_L",
+     "b": "HMIScreen",
+     "area_mm2": 56838
+    },
+    {
+     "a": "Door_L",
+     "b": "Handle_L",
+     "area_mm2": 1745
+    },
+    {
+     "a": "Door_L",
+     "b": "Hinges",
+     "area_mm2": 1255
+    },
+    {
+     "a": "Door_L",
+     "b": "IndicatorLamps",
+     "area_mm2": 4185
+    },
+    {
+     "a": "Door_R",
+     "b": "Handle_R",
+     "area_mm2": 1745
+    },
+    {
+     "a": "Door_R",
+     "b": "Hinges",
+     "area_mm2": 1255
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "B02": {
+   "components": 7,
+   "solid_pieces": 18,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "CabinetBody",
+     "b": "CableGlands",
+     "area_mm2": 4338
+    },
+    {
+     "a": "CabinetBody",
+     "b": "Door",
+     "area_mm2": 21332
+    },
+    {
+     "a": "CabinetBody",
+     "b": "Hinges",
+     "area_mm2": 1107
+    },
+    {
+     "a": "CabinetBody",
+     "b": "MountingLugs",
+     "area_mm2": 480
+    },
+    {
+     "a": "Door",
+     "b": "Handle",
+     "area_mm2": 1745
+    },
+    {
+     "a": "Door",
+     "b": "Hinges",
+     "area_mm2": 1256
+    },
+    {
+     "a": "Door",
+     "b": "IndicatorLamps",
+     "area_mm2": 4189
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "B03": {
+   "components": 7,
+   "solid_pieces": 29,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "BaseFrame",
+     "b": "MainTank",
+     "area_mm2": 261728
+    },
+    {
+     "a": "Bushings",
+     "b": "MainTank",
+     "area_mm2": 9654
+    },
+    {
+     "a": "Bushings",
+     "b": "TerminalCaps",
+     "area_mm2": 5703
+    },
+    {
+     "a": "EarthTerminal",
+     "b": "MainTank",
+     "area_mm2": 2584
+    },
+    {
+     "a": "LiftingLugs",
+     "b": "MainTank",
+     "area_mm2": 3462
+    },
+    {
+     "a": "MainTank",
+     "b": "RadiatorFins",
+     "area_mm2": 248507
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "B04": {
+   "components": 5,
+   "solid_pieces": 10,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "BoxBody",
+     "b": "CableGlands",
+     "area_mm2": 6565
+    },
+    {
+     "a": "BoxBody",
+     "b": "Cover",
+     "area_mm2": 4551
+    },
+    {
+     "a": "Cover",
+     "b": "CoverLatch",
+     "area_mm2": 1747
+    },
+    {
+     "a": "Cover",
+     "b": "CoverScrews",
+     "area_mm2": 1069
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "B05": {
+   "components": 9,
+   "solid_pieces": 17,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "CabinetBody",
+     "b": "ConduitClamps",
+     "area_mm2": 198
+    },
+    {
+     "a": "CabinetBody",
+     "b": "Door_L",
+     "area_mm2": 18830
+    },
+    {
+     "a": "CabinetBody",
+     "b": "Door_R",
+     "area_mm2": 18830
+    },
+    {
+     "a": "CabinetBody",
+     "b": "Hinges",
+     "area_mm2": 2214
+    },
+    {
+     "a": "CabinetBody",
+     "b": "Plinth",
+     "area_mm2": 344608
+    },
+    {
+     "a": "CableConduits",
+     "b": "ConduitClamps",
+     "area_mm2": 5511
+    },
+    {
+     "a": "ConduitClamps",
+     "b": "Door_L",
+     "area_mm2": 16792
+    },
+    {
+     "a": "ConduitClamps",
+     "b": "Door_R",
+     "area_mm2": 16792
+    },
+    {
+     "a": "Door_L",
+     "b": "Handle_L",
+     "area_mm2": 1745
+    },
+    {
+     "a": "Door_L",
+     "b": "Hinges",
+     "area_mm2": 1256
+    },
+    {
+     "a": "Door_R",
+     "b": "Handle_R",
+     "area_mm2": 1745
+    },
+    {
+     "a": "Door_R",
+     "b": "Hinges",
+     "area_mm2": 1256
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "C01": {
+   "components": 5,
+   "solid_pieces": 5,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "Flange_P1",
+     "b": "PipeBody",
+     "area_mm2": 870
+    },
+    {
+     "a": "Flange_P2",
+     "b": "PipeBody",
+     "area_mm2": 870
+    },
+    {
+     "a": "GaugeBoss",
+     "b": "GaugePlug",
+     "area_mm2": 252
+    },
+    {
+     "a": "GaugeBoss",
+     "b": "PipeBody",
+     "area_mm2": 1171
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "C02": {
+   "components": 3,
+   "solid_pieces": 3,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "ElbowBody",
+     "b": "Flange_P1",
+     "area_mm2": 1235
+    },
+    {
+     "a": "ElbowBody",
+     "b": "Flange_P2",
+     "area_mm2": 1235
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "C03": {
+   "components": 5,
+   "solid_pieces": 5,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "Flange_P1",
+     "b": "TeeRun",
+     "area_mm2": 1235
+    },
+    {
+     "a": "Flange_P2",
+     "b": "TeeRun",
+     "area_mm2": 1235
+    },
+    {
+     "a": "Flange_P3",
+     "b": "TeeBranch",
+     "area_mm2": 1235
+    },
+    {
+     "a": "TeeBranch",
+     "b": "TeeRun",
+     "area_mm2": 1248
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "C04": {
+   "components": 3,
+   "solid_pieces": 3,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "Flange_P1_DN100",
+     "b": "ReducerBody",
+     "area_mm2": 1250
+    },
+    {
+     "a": "Flange_P2_DN80",
+     "b": "ReducerBody",
+     "area_mm2": 860
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "C05": {
+   "components": 6,
+   "solid_pieces": 7,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "CrossBranch",
+     "b": "CrossRun",
+     "area_mm2": 2497
+    },
+    {
+     "a": "CrossBranch",
+     "b": "Flange_P3",
+     "area_mm2": 1235
+    },
+    {
+     "a": "CrossBranch",
+     "b": "Flange_P4",
+     "area_mm2": 1235
+    },
+    {
+     "a": "CrossRun",
+     "b": "Flange_P1",
+     "area_mm2": 1235
+    },
+    {
+     "a": "CrossRun",
+     "b": "Flange_P2",
+     "area_mm2": 1235
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "D01": {
+   "components": 8,
+   "solid_pieces": 8,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "Bonnet",
+     "b": "Stem",
+     "area_mm2": 1456
+    },
+    {
+     "a": "Bonnet",
+     "b": "ValveBody",
+     "area_mm2": 11933
+    },
+    {
+     "a": "Bonnet",
+     "b": "Yoke",
+     "area_mm2": 633
+    },
+    {
+     "a": "Flange_P1",
+     "b": "ValveBody",
+     "area_mm2": 2300
+    },
+    {
+     "a": "Flange_P2",
+     "b": "ValveBody",
+     "area_mm2": 2300
+    },
+    {
+     "a": "Gate",
+     "b": "Stem",
+     "area_mm2": 445
+    },
+    {
+     "a": "Handwheel",
+     "b": "Stem",
+     "area_mm2": 924
+    },
+    {
+     "a": "Stem",
+     "b": "ValveBody",
+     "area_mm2": 700
+    },
+    {
+     "a": "Stem",
+     "b": "Yoke",
+     "area_mm2": 700
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "D02": {
+   "components": 8,
+   "solid_pieces": 9,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "Disc",
+     "b": "Stem",
+     "area_mm2": 1917
+    },
+    {
+     "a": "Flange_P1",
+     "b": "ValveBody",
+     "area_mm2": 10243
+    },
+    {
+     "a": "Flange_P2",
+     "b": "ValveBody",
+     "area_mm2": 10243
+    },
+    {
+     "a": "Lever",
+     "b": "LeverGrip",
+     "area_mm2": 2256
+    },
+    {
+     "a": "Lever",
+     "b": "Stem",
+     "area_mm2": 502
+    },
+    {
+     "a": "Neck",
+     "b": "Stem",
+     "area_mm2": 3254
+    },
+    {
+     "a": "Neck",
+     "b": "ValveBody",
+     "area_mm2": 3390
+    },
+    {
+     "a": "Stem",
+     "b": "ValveBody",
+     "area_mm2": 1098
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "D03": {
+   "components": 7,
+   "solid_pieces": 7,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "Cap",
+     "b": "SpringBonnet",
+     "area_mm2": 1664
+    },
+    {
+     "a": "Cap",
+     "b": "TestLever",
+     "area_mm2": 129
+    },
+    {
+     "a": "Flange_Inlet",
+     "b": "InletBody",
+     "area_mm2": 1235
+    },
+    {
+     "a": "Flange_Outlet",
+     "b": "OutletBranch",
+     "area_mm2": 870
+    },
+    {
+     "a": "InletBody",
+     "b": "OutletBranch",
+     "area_mm2": 1248
+    },
+    {
+     "a": "InletBody",
+     "b": "SpringBonnet",
+     "area_mm2": 15350
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "D04": {
+   "components": 7,
+   "solid_pieces": 7,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "Case",
+     "b": "DialPlate",
+     "area_mm2": 6627
+    },
+    {
+     "a": "Case",
+     "b": "Lens",
+     "area_mm2": 14
+    },
+    {
+     "a": "Case",
+     "b": "Neck",
+     "area_mm2": 118
+    },
+    {
+     "a": "DialPlate",
+     "b": "Neck",
+     "area_mm2": 75
+    },
+    {
+     "a": "DialPlate",
+     "b": "Needle",
+     "area_mm2": 64
+    },
+    {
+     "a": "HexNut",
+     "b": "Neck",
+     "area_mm2": 203
+    },
+    {
+     "a": "HexNut",
+     "b": "ThreadStem",
+     "area_mm2": 257
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "D05": {
+   "components": 7,
+   "solid_pieces": 7,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "CableGland",
+     "b": "MeterHousing",
+     "area_mm2": 755
+    },
+    {
+     "a": "Display",
+     "b": "MeterHousing",
+     "area_mm2": 5776
+    },
+    {
+     "a": "Flange_P1",
+     "b": "MeterBody",
+     "area_mm2": 6838
+    },
+    {
+     "a": "Flange_P2",
+     "b": "MeterBody",
+     "area_mm2": 6838
+    },
+    {
+     "a": "MeterBody",
+     "b": "TransmitterNeck",
+     "area_mm2": 2819
+    },
+    {
+     "a": "MeterHousing",
+     "b": "TransmitterNeck",
+     "area_mm2": 2819
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "E01": {
+   "components": 8,
+   "solid_pieces": 11,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "DrainPlug",
+     "b": "Shell",
+     "area_mm2": 2819
+    },
+    {
+     "a": "Flange_Side",
+     "b": "Nozzle_Side",
+     "area_mm2": 870
+    },
+    {
+     "a": "Flange_Top",
+     "b": "Nozzle_Top",
+     "area_mm2": 870
+    },
+    {
+     "a": "Legs",
+     "b": "Shell",
+     "area_mm2": 20049
+    },
+    {
+     "a": "Manway",
+     "b": "Shell",
+     "area_mm2": 37902
+    },
+    {
+     "a": "Nozzle_Side",
+     "b": "Shell",
+     "area_mm2": 1248
+    },
+    {
+     "a": "Nozzle_Top",
+     "b": "Shell",
+     "area_mm2": 1248
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "E02": {
+   "components": 9,
+   "solid_pieces": 13,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "Flange_End",
+     "b": "Nozzle_End",
+     "area_mm2": 870
+    },
+    {
+     "a": "Flange_Top",
+     "b": "Nozzle_Top",
+     "area_mm2": 870
+    },
+    {
+     "a": "Ladder",
+     "b": "LadderBrackets",
+     "area_mm2": 1408
+    },
+    {
+     "a": "LadderBrackets",
+     "b": "Shell",
+     "area_mm2": 3180
+    },
+    {
+     "a": "Manway",
+     "b": "Shell",
+     "area_mm2": 70482
+    },
+    {
+     "a": "Nozzle_End",
+     "b": "Shell",
+     "area_mm2": 1248
+    },
+    {
+     "a": "Nozzle_Top",
+     "b": "Shell",
+     "area_mm2": 1248
+    },
+    {
+     "a": "Saddles",
+     "b": "Shell",
+     "area_mm2": 192098
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "E03": {
+   "components": 5,
+   "solid_pieces": 6,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "Bottle",
+     "b": "Cage",
+     "area_mm2": 83852
+    },
+    {
+     "a": "Bottle",
+     "b": "DrainValve",
+     "area_mm2": 5012
+    },
+    {
+     "a": "Bottle",
+     "b": "FillCap",
+     "area_mm2": 9213
+    },
+    {
+     "a": "Bottle",
+     "b": "Pallet",
+     "area_mm2": 836584
+    },
+    {
+     "a": "Cage",
+     "b": "DrainValve",
+     "area_mm2": 1352
+    },
+    {
+     "a": "Cage",
+     "b": "Pallet",
+     "area_mm2": 7261
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "E04": {
+   "components": 9,
+   "solid_pieces": 10,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "BasePlate",
+     "b": "Legs",
+     "area_mm2": 2061
+    },
+    {
+     "a": "ClampRing",
+     "b": "Lid",
+     "area_mm2": 7030
+    },
+    {
+     "a": "ClampRing",
+     "b": "Shell",
+     "area_mm2": 4726
+    },
+    {
+     "a": "Flange_In",
+     "b": "Nozzle_In",
+     "area_mm2": 870
+    },
+    {
+     "a": "Flange_Out",
+     "b": "Nozzle_Out",
+     "area_mm2": 870
+    },
+    {
+     "a": "Legs",
+     "b": "Shell",
+     "area_mm2": 3136
+    },
+    {
+     "a": "Nozzle_In",
+     "b": "Shell",
+     "area_mm2": 1248
+    },
+    {
+     "a": "Nozzle_Out",
+     "b": "Shell",
+     "area_mm2": 1248
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "E05": {
+   "components": 12,
+   "solid_pieces": 16,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "ControlBox",
+     "b": "PanelPost",
+     "area_mm2": 11645
+    },
+    {
+     "a": "Flange_In",
+     "b": "Header_In",
+     "area_mm2": 1235
+    },
+    {
+     "a": "Flange_Out",
+     "b": "Header_Out",
+     "area_mm2": 1235
+    },
+    {
+     "a": "Header_In",
+     "b": "Vessel_1",
+     "area_mm2": 1391
+    },
+    {
+     "a": "Header_In",
+     "b": "Vessel_2",
+     "area_mm2": 1391
+    },
+    {
+     "a": "Header_In",
+     "b": "Vessel_3",
+     "area_mm2": 1391
+    },
+    {
+     "a": "Header_Out",
+     "b": "OutletBranches",
+     "area_mm2": 4173
+    },
+    {
+     "a": "OutletBranches",
+     "b": "Vessel_1",
+     "area_mm2": 1391
+    },
+    {
+     "a": "OutletBranches",
+     "b": "Vessel_2",
+     "area_mm2": 1391
+    },
+    {
+     "a": "OutletBranches",
+     "b": "Vessel_3",
+     "area_mm2": 1391
+    },
+    {
+     "a": "PanelPost",
+     "b": "Skid",
+     "area_mm2": 12545
+    },
+    {
+     "a": "Skid",
+     "b": "VesselSupports",
+     "area_mm2": 14815
+    },
+    {
+     "a": "VesselSupports",
+     "b": "Vessel_1",
+     "area_mm2": 16916
+    },
+    {
+     "a": "VesselSupports",
+     "b": "Vessel_2",
+     "area_mm2": 16916
+    },
+    {
+     "a": "VesselSupports",
+     "b": "Vessel_3",
+     "area_mm2": 16916
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "F01": {
+   "components": 7,
+   "solid_pieces": 10,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "Axle",
+     "b": "Drum",
+     "area_mm2": 15801
+    },
+    {
+     "a": "Axle",
+     "b": "Legs",
+     "area_mm2": 3333
+    },
+    {
+     "a": "Axle",
+     "b": "SideDiscs",
+     "area_mm2": 2400
+    },
+    {
+     "a": "Cable",
+     "b": "Drum",
+     "area_mm2": 20288
+    },
+    {
+     "a": "CrankHandle",
+     "b": "SideDiscs",
+     "area_mm2": 447
+    },
+    {
+     "a": "Drum",
+     "b": "SideDiscs",
+     "area_mm2": 272315
+    },
+    {
+     "a": "FootBars",
+     "b": "Legs",
+     "area_mm2": 3379
+    }
+   ],
+   "overlaps": [],
+   "below_precision": [
+    {
+     "a": "Drum",
+     "b": "SideDiscs",
+     "volume_mm3": 52.0,
+     "mean_depth_mm": 0.00019
+    }
+   ]
+  },
+  "F02": {
+   "components": 8,
+   "solid_pieces": 8,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "Crossbar",
+     "b": "LampHousing_L",
+     "area_mm2": 1161
+    },
+    {
+     "a": "Crossbar",
+     "b": "LampHousing_R",
+     "area_mm2": 1161
+    },
+    {
+     "a": "Crossbar",
+     "b": "Mast",
+     "area_mm2": 1511
+    },
+    {
+     "a": "Crossbar",
+     "b": "PowerCable",
+     "area_mm2": 302
+    },
+    {
+     "a": "LampHousing_L",
+     "b": "Lens_L",
+     "area_mm2": 2240
+    },
+    {
+     "a": "LampHousing_R",
+     "b": "Lens_R",
+     "area_mm2": 2240
+    },
+    {
+     "a": "Mast",
+     "b": "TripodLegs",
+     "area_mm2": 1511
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "F03": {
+   "components": 5,
+   "solid_pieces": 6,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "BoxBody",
+     "b": "Door",
+     "area_mm2": 15994
+    },
+    {
+     "a": "BoxBody",
+     "b": "Hinges",
+     "area_mm2": 1107
+    },
+    {
+     "a": "Door",
+     "b": "Handle",
+     "area_mm2": 1737
+    },
+    {
+     "a": "Door",
+     "b": "Hinges",
+     "area_mm2": 1255
+    },
+    {
+     "a": "Door",
+     "b": "WarningSymbol",
+     "area_mm2": 8713
+    }
+   ],
+   "overlaps": [],
+   "below_precision": [
+    {
+     "a": "BoxBody",
+     "b": "Door",
+     "volume_mm3": 6.8,
+     "mean_depth_mm": 0.00042
+    }
+   ]
+  },
+  "F04": {
+   "components": 7,
+   "solid_pieces": 8,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "CrankHandle",
+     "b": "ReelDiscs",
+     "area_mm2": 282
+    },
+    {
+     "a": "Drum",
+     "b": "Hose",
+     "area_mm2": 539
+    },
+    {
+     "a": "Drum",
+     "b": "Hub",
+     "area_mm2": 12000
+    },
+    {
+     "a": "Drum",
+     "b": "ReelDiscs",
+     "area_mm2": 209590
+    },
+    {
+     "a": "Hose",
+     "b": "Nozzle",
+     "area_mm2": 550
+    },
+    {
+     "a": "Hub",
+     "b": "ReelDiscs",
+     "area_mm2": 4000
+    },
+    {
+     "a": "Hub",
+     "b": "WallBracket",
+     "area_mm2": 6079
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  },
+  "F05": {
+   "components": 8,
+   "solid_pieces": 11,
+   "connected_groups": 1,
+   "loose": [],
+   "contacts": [
+    {
+     "a": "CabinetBody",
+     "b": "Door_L",
+     "area_mm2": 18919
+    },
+    {
+     "a": "CabinetBody",
+     "b": "Door_R",
+     "area_mm2": 18919
+    },
+    {
+     "a": "CabinetBody",
+     "b": "Hinges",
+     "area_mm2": 2214
+    },
+    {
+     "a": "CabinetBody",
+     "b": "Plinth",
+     "area_mm2": 389010
+    },
+    {
+     "a": "Door_L",
+     "b": "Handle_L",
+     "area_mm2": 1746
+    },
+    {
+     "a": "Door_L",
+     "b": "Hinges",
+     "area_mm2": 1256
+    },
+    {
+     "a": "Door_L",
+     "b": "WarningSymbol",
+     "area_mm2": 11200
+    },
+    {
+     "a": "Door_R",
+     "b": "Handle_R",
+     "area_mm2": 1746
+    },
+    {
+     "a": "Door_R",
+     "b": "Hinges",
+     "area_mm2": 1256
+    }
+   ],
+   "overlaps": [],
+   "below_precision": []
+  }
+ }
+}
