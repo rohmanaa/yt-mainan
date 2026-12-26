@@ -43,8 +43,10 @@ Normal map: OpenGL (+Y). BaseColor sRGB, sisanya Non-Color.
 
 - Modul panjang 250 mm: elbow/tee/cross centre-to-face 250; reducer dan valve inline face-to-face 250; pipa lurus 1000.
 - Face-to-face valve dan flow meter diseragamkan demi modularitas, **bukan** mengikuti seri EN 558.
-- Gauge: port G1/2 pada boss di tengah C01. Mesh boss + plug masih menyatu; dipisah saat detailing.
-- Di blockout, lubang baut diwakili kepala baut di sisi belakang flange.
+- Gauge: port G1/2 pada boss di tengah C01. Plug adalah objek anak terpisah (`SM_ST001_C01_GaugePlug`): sembunyikan atau hapus saat D04 dipasang. Ulir masuk 14 mm ke boss (disengaja).
+- Di blockout, lubang baut diwakili kepala baut di sisi belakang flange. Boss gauge dan flange masih solid tanpa lubang tembus atau ulir.
+- Raised face berbentuk cincin; penanda lubang berada 3 mm di dalam muka sambung.
+- Tidak ada gasket: dua raised face bersentuhan langsung.
 
 ## 4. Socket dan sambungan
 - Origin socket di pusat bidang sambung, **+X lokal = arah keluar**, +Z lokal = referensi atas.
@@ -70,5 +72,23 @@ Material saat ini hanya nilai PBR datar. Foto referensi tidak dipakai sebagai te
 - Label yang benar: **E05** = Water Treatment Vessel, **B05** = Cable Distribution Cabinet. Gambar mockup salah melabeli Water Treatment Vessel sebagai B05. Manifest, script, katalog, ortho, dan dokumen sudah diperiksa: semuanya memakai E05.
 - Contoh ortho Elbow (tampak Top) perlu digambar ulang dari model, bukan dari mockup.
 
-## 8. Belum dikerjakan
+## 8. Hasil audit Stage 01 (detail di `validation.json`)
+Uji irisan boolean pada mesh blockout (manifold3d), ambang derau 1 mm3.
+
+| Uji | Hasil |
+|---|---|
+| 10 sambungan modular | 10/10 tanpa penetrasi tak disengaja |
+| Kontak disengaja, sambungan flange | raised face bersentuhan, sekitar 10.570 mm2 (DN100) |
+| Kontak disengaja, D04 pada C01 | ulir masuk boss sekitar 4.818 mm3, dudukan menempel |
+| D04 bila plug tidak dilepas | bertabrakan sekitar 12.799 mm3 (memang harus dilepas) |
+| C04 ujung DN80 ke A01 discharge | lolos |
+| Aset tak bersebelahan di jalur uji | 0 tabrakan |
+
+Temuan yang diperbaiki: penanda lubang menonjol 0,2 mm per flange (penetrasi 0,4 mm di semua sambungan), dan plug C01 menyatu sehingga menembus D04.
+
+Batasan: hasil hanya berlaku untuk blockout dan konfigurasi jalur uji; harus diulang setelah detailed modeling. Ruang untuk memasang baut dan memutar handwheel belum diuji.
+
+Masalah blockout yang diketahui: tangga E02 tidak menempel ke tangki.
+
+## 9. Belum dikerjakan
 Detailed modeling, part bergerak terpisah (handwheel, tuas, kipas), UV, tekstur, LOD, collision, ekspor FBX/OBJ, minimal 20 preview 8K, wireframe, turntable.

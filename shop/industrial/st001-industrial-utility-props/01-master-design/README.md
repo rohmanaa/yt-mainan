@@ -1,5 +1,5 @@
 # ST001 Industrial Utility Props Pack - Stage 01: Master Design Foundation
-Status: **menunggu review**. Semua model masih proxy blockout.
+Status: **conditional approval; koreksi audit selesai, menunggu konfirmasi**. Stage 02 belum dimulai. Semua model masih proxy blockout.
 
 ![Katalog](renders/ST001_Catalog_8K.jpg)
 
@@ -11,7 +11,10 @@ Status: **menunggu review**. Semua model masih proxy blockout.
 
 ## Verifikasi
 - Ekspor GLB lalu impor ulang per aset: 30/30 (jumlah mesh, socket, origin, dimensi).
-- Sambungan C/D berbasis socket: 10/10 (celah, arah, standar). Ini bukan uji interpenetrasi.
+- Sambungan C/D berbasis socket: 10/10 (celah, arah, standar).
+- Irisan mesh pada 10 sambungan: 10/10 tanpa penetrasi tak disengaja; C04 DN80 lolos.
+- Buka ulang master dan material library: 30 aset, 33 socket, 11 material, 12 kamera; tidak ada file eksternal yang hilang.
+- DN/PN16 bersifat sementara; **tidak ada klaim kepatuhan EN 1092-1**. Panjang modular 250 mm adalah custom.
 
 ## Build ulang
-`python scripts/build_st001.py`, `python scripts/validate_st001.py`, lalu `python scripts/render_st001.py catalog|ortho|fit` (modul `bpy` 5.1 + Pillow).
+`python scripts/build_st001.py`, `python scripts/validate_st001.py`, `python scripts/audit_st001.py`, lalu `python scripts/render_st001.py catalog|ortho|fit` (modul `bpy` 5.1, Pillow, numpy, manifold3d).
