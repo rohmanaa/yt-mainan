@@ -59,7 +59,7 @@ Di master scene objek digeser untuk tata letak; set lokasi ke 0 saat ekspor per 
 Material saat ini hanya nilai PBR datar. Foto referensi tidak dipakai sebagai tekstur karena lisensinya belum diketahui.
 
 ## 7. Temuan pada mockup
-- "Water Treatment Vessel" berlabel B05; seharusnya **E05**.
+- Label yang benar: **E05** = Water Treatment Vessel, **B05** = Cable Distribution Cabinet. Gambar mockup salah melabeli Water Treatment Vessel sebagai B05. Manifest, script, katalog, ortho, dan dokumen sudah diperiksa: semuanya memakai E05.
 - Contoh ortho Elbow (tampak Top) perlu digambar ulang dari model, bukan dari mockup.
 
 ## 8. Belum dikerjakan
