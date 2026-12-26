@@ -1,0 +1,227 @@
+asset_id,asset_name,component_id,object_name,type,detachable,stage02_status,stage03_status,bbox_x_mm,bbox_y_mm,bbox_z_mm,asset_width_x_mm,asset_depth_y_mm,asset_height_z_mm,intended_materials,connection
+A01,Centrifugal Water Pump,A01-01,SM_ST001_A01_BaseFrame,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,1100.0,420.0,80.0,1100,420,610,M_ST001_PaintedSteel_Dark,floor anchor
+A01,Centrifugal Water Pump,A01-02,SM_ST001_A01_Motor,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,472.0,352.0,352.0,1100,420,610,,bolted to BaseFrame via MotorFoot
+A01,Centrifugal Water Pump,A01-03,SM_ST001_A01_MotorFoot,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,300.0,240.0,90.0,1100,420,610,,welded to BaseFrame
+A01,Centrifugal Water Pump,A01-04,SM_ST001_A01_DriveShaft,moving,False,IN_BLOCKOUT,MODELED_STAGE3,230.0,60.0,60.0,1100,420,610,,"rotates on X, motor to volute"
+A01,Centrifugal Water Pump,A01-05,SM_ST001_A01_VoluteCasing,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,160.0,400.0,400.0,1100,420,610,,bolted to VoluteFoot
+A01,Centrifugal Water Pump,A01-06,SM_ST001_A01_VoluteFoot,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,140.0,280.0,84.6,1100,420,610,,on BaseFrame
+A01,Centrifugal Water Pump,A01-07,SM_ST001_A01_SuctionNozzle,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,227.0,114.3,114.3,1100,420,610,,integral with casing
+A01,Centrifugal Water Pump,A01-08,SM_ST001_A01_Flange_Suction,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,1100,420,610,,socket SUCTION
+A01,Centrifugal Water Pump,A01-09,SM_ST001_A01_DischargeNeck,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,88.9,88.9,92.2,1100,420,610,,integral with casing
+A01,Centrifugal Water Pump,A01-10,SM_ST001_A01_Flange_Discharge,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,200.0,200.0,35.0,1100,420,610,,socket DISCHARGE
+A01,Centrifugal Water Pump,A01-11,SM_ST001_A01_CouplingGuard,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,160.0,116.0,60.0,1100,420,610,,covers DriveShaft
+A01,Centrifugal Water Pump,A01-12,SM_ST001_A01_TerminalBox,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,155.0,140.0,80.0,1100,420,610,,on Motor
+A02,Industrial Air Compressor,A02-01,SM_ST001_A02_ReceiverTank,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,1368.0,480.0,480.0,1424,520,1069,,shell and two heads
+A02,Industrial Air Compressor,A02-02,SM_ST001_A02_FootRollers,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,1060.0,520.0,178.4,1424,520,1069,,under ReceiverTank (contact to be designed)
+A02,Industrial Air Compressor,A02-03,SM_ST001_A02_DeckPlate,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,620.0,340.0,80.0,1424,520,1069,,welded to tank
+A02,Industrial Air Compressor,A02-04,SM_ST001_A02_Motor,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,330.0,310.0,300.0,1424,520,1069,,on DeckPlate
+A02,Industrial Air Compressor,A02-05,SM_ST001_A02_CompressorHeads,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,244.0,258.0,262.5,1424,520,1069,,on DeckPlate
+A02,Industrial Air Compressor,A02-06,SM_ST001_A02_DischargeLine,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,519.9,40.0,614.8,1424,520,1069,,tank to head
+A02,Industrial Air Compressor,A02-07,SM_ST001_A02_DriveBelt,moving,False,PLANNED_STAGE3,MODELED_STAGE3,466.6,16.0,181.6,1424,520,1069,,motor to compressor
+A02,Industrial Air Compressor,A02-08,SM_ST001_A02_BeltGuard,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,514.5,52.0,289.8,1424,520,1069,,on DeckPlate
+A02,Industrial Air Compressor,A02-09,SM_ST001_A02_PressureSwitch,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,80.0,70.0,85.2,1424,520,1069,,on tank
+A03,Diesel Generator,A03-01,SM_ST001_A03_SkidBase,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,2400.0,1000.0,140.0,2400,1015,1500,M_ST001_PaintedSteel_Dark,floor contact
+A03,Diesel Generator,A03-02,SM_ST001_A03_Enclosure,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,2300.0,950.0,1150.0,2400,1015,1500,,on SkidBase
+A03,Diesel Generator,A03-03,SM_ST001_A03_AccessDoors,moving,False,IN_BLOCKOUT,MODELED_STAGE3,1700.0,12.0,850.0,2400,1015,1500,,hinged to Enclosure
+A03,Diesel Generator,A03-04,SM_ST001_A03_Louvres,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,450.0,12.0,465.0,2400,1015,1500,,in left door
+A03,Diesel Generator,A03-05,SM_ST001_A03_ControlPanel,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,240.0,30.0,180.0,2400,1015,1500,,front face
+A03,Diesel Generator,A03-06,SM_ST001_A03_ExhaustStack,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,240.0,240.0,210.0,2400,1015,1500,,roof flange
+A03,Diesel Generator,A03-07,SM_ST001_A03_DoorHinges,fixed,False,PLANNED_STAGE3,MODELED_STAGE3,1215.4,16.0,720.0,2400,1015,1500,,door to Enclosure
+A03,Diesel Generator,A03-08,SM_ST001_A03_DoorHandles,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,1224.0,22.0,110.0,2400,1015,1500,,on AccessDoors
+A03,Diesel Generator,A03-09,SM_ST001_A03_PowerOutlet,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,140.0,40.0,120.0,2400,1015,1500,,cable interface
+A04,Industrial Cooling Unit,A04-01,SM_ST001_A04_BaseFrame,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,2000.0,1000.0,120.0,2000,1000,1466,M_ST001_PaintedSteel_Dark,floor contact
+A04,Industrial Cooling Unit,A04-02,SM_ST001_A04_Casing,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,1950.0,960.0,1200.0,2000,1000,1466,,on BaseFrame
+A04,Industrial Cooling Unit,A04-03,SM_ST001_A04_FanShrouds,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,1840.0,540.0,130.0,2000,1000,1466,,roof of Casing
+A04,Industrial Cooling Unit,A04-04,SM_ST001_A04_FanDiscs,moving,False,IN_BLOCKOUT,MODELED_STAGE3,1727.2,449.2,110.0,2000,1000,1466,,"proxy for three rotors, rotate on Z"
+A04,Industrial Cooling Unit,A04-05,SM_ST001_A04_CoilLouvres,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,1830.0,14.0,935.0,2000,1000,1466,,front face
+A04,Industrial Cooling Unit,A04-06,SM_ST001_A04_FanGuards,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,1836.0,536.0,16.0,2000,1000,1466,,over shrouds
+A04,Industrial Cooling Unit,A04-07,SM_ST001_A04_ServicePanel,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,23.0,720.0,920.0,2000,1000,1466,,removable side panel
+A05,Ventilation Fan,A05-01,SM_ST001_A05_Frame,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,1000.0,250.0,1000.0,1000,250,1000,M_ST001_GalvanizedMetal,wall opening 1000x1000
+A05,Ventilation Fan,A05-02,SM_ST001_A05_HubMotor,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,200.0,185.0,200.0,1000,250,1000,,held by GuardSpokes
+A05,Ventilation Fan,A05-03,SM_ST001_A05_Blades,moving,False,IN_BLOCKOUT,MODELED_STAGE3,793.4,90.0,806.0,1000,250,1000,,rotate on Y about hub
+A05,Ventilation Fan,A05-04,SM_ST001_A05_GuardRings,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,891.3,12.0,891.3,1000,250,1000,,front of Frame
+A05,Ventilation Fan,A05-05,SM_ST001_A05_GuardSpokes,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,940.0,24.0,940.0,1000,250,1000,,frame to hub
+A05,Ventilation Fan,A05-06,SM_ST001_A05_MountingHoles,fixed,False,PLANNED_STAGE3,FEATURE_IN_PARENT,,,,1000,250,1000,,4 holes cut into Frame; no separate object
+B01,Main Electrical Control Cabinet,B01-01,SM_ST001_B01_Plinth,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,1200.0,500.0,100.0,1200,536,2000,,"floor anchor, cable entry below"
+B01,Main Electrical Control Cabinet,B01-02,SM_ST001_B01_CabinetBody,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,1200.0,500.0,1900.0,1200,536,2000,,on Plinth
+B01,Main Electrical Control Cabinet,B01-03,SM_ST001_B01_Door_L,moving,False,IN_BLOCKOUT,MODELED_STAGE3,570.0,12.0,1850.0,1200,536,2000,,hinge on left edge
+B01,Main Electrical Control Cabinet,B01-04,SM_ST001_B01_Handle_L,moving,False,IN_BLOCKOUT,MODELED_STAGE3,22.0,24.0,140.0,1200,536,2000,,on Door_L
+B01,Main Electrical Control Cabinet,B01-05,SM_ST001_B01_Door_R,moving,False,IN_BLOCKOUT,MODELED_STAGE3,570.0,12.0,1850.0,1200,536,2000,,hinge on right edge
+B01,Main Electrical Control Cabinet,B01-06,SM_ST001_B01_Handle_R,moving,False,IN_BLOCKOUT,MODELED_STAGE3,22.0,24.0,140.0,1200,536,2000,,on Door_R
+B01,Main Electrical Control Cabinet,B01-07,SM_ST001_B01_IndicatorLamps,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,264.0,23.0,48.0,1200,536,2000,,through Door_L
+B01,Main Electrical Control Cabinet,B01-08,SM_ST001_B01_HMIScreen,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,300.0,16.0,200.0,1200,536,2000,,front of Door_L
+B01,Main Electrical Control Cabinet,B01-09,SM_ST001_B01_Hinges,fixed,False,PLANNED_STAGE3,MODELED_STAGE3,1197.0,14.2,1448.0,1200,536,2000,,doors to body
+B01,Main Electrical Control Cabinet,B01-10,SM_ST001_B01_TerminalRails,bolted/detachable,True,PLANNED_STAGE3,PLANNED,,,,1200,536,2000,,interior
+B01,Main Electrical Control Cabinet,B01-11,SM_ST001_B01_CableGlandPlate,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,1120.0,420.0,8.0,1200,536,2000,,under body
+B02,Distribution Panel,B02-01,SM_ST001_B02_CabinetBody,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,600.0,220.0,900.0,600,256,962,M_ST001_PaintedSteel_Grey,wall back plane
+B02,Distribution Panel,B02-02,SM_ST001_B02_Door,moving,False,IN_BLOCKOUT,MODELED_STAGE3,570.0,12.0,850.0,600,256,962,,hinged to body
+B02,Distribution Panel,B02-03,SM_ST001_B02_Handle,moving,False,IN_BLOCKOUT,MODELED_STAGE3,22.0,24.0,140.0,600,256,962,,on Door
+B02,Distribution Panel,B02-04,SM_ST001_B02_IndicatorLamps,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,264.0,23.0,48.0,600,256,962,,through Door
+B02,Distribution Panel,B02-05,SM_ST001_B02_Hinges,fixed,False,PLANNED_STAGE3,MODELED_STAGE3,14.0,14.2,728.0,600,256,962,,door to body
+B02,Distribution Panel,B02-06,SM_ST001_B02_MountingLugs,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,490.0,8.0,962.0,600,256,962,,back face
+B02,Distribution Panel,B02-07,SM_ST001_B02_TerminalStrip,bolted/detachable,True,PLANNED_STAGE3,PLANNED,,,,600,256,962,,interior
+B02,Distribution Panel,B02-08,SM_ST001_B02_CableGlands,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,368.5,56.0,28.0,600,256,962,,bottom
+B03,Transformer Unit,B03-01,SM_ST001_B03_BaseFrame,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,1200.0,900.0,100.0,1200,904,1395,M_ST001_PaintedSteel_Dark,floor contact
+B03,Transformer Unit,B03-02,SM_ST001_B03_MainTank,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,930.0,650.0,950.0,1200,904,1395,,on BaseFrame
+B03,Transformer Unit,B03-03,SM_ST001_B03_RadiatorFins,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,777.0,904.0,750.0,1200,904,1395,,front and rear of MainTank
+B03,Transformer Unit,B03-04,SM_ST001_B03_Bushings,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,680.0,120.0,300.0,1200,904,1395,,"three, on tank lid"
+B03,Transformer Unit,B03-05,SM_ST001_B03_TerminalCaps,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,608.5,56.0,45.0,1200,904,1395,,top of Bushings
+B03,Transformer Unit,B03-06,SM_ST001_B03_LiftingLugs,fixed,False,PLANNED_STAGE3,MODELED_STAGE3,874.0,498.0,59.0,1200,904,1395,,tank lid
+B03,Transformer Unit,B03-07,SM_ST001_B03_EarthTerminal,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,40.0,60.0,50.0,1200,904,1395,,tank base
+B04,Industrial Junction Box,B04-01,SM_ST001_B04_BoxBody,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,400.0,160.0,400.0,400,192,460,,wall back plane
+B04,Industrial Junction Box,B04-02,SM_ST001_B04_Cover,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,385.0,16.0,385.0,400,192,460,,screwed to body
+B04,Industrial Junction Box,B04-03,SM_ST001_B04_CoverLatch,moving,False,IN_BLOCKOUT,MODELED_STAGE3,30.0,16.0,80.0,400,192,460,,on Cover
+B04,Industrial Junction Box,B04-04,SM_ST001_B04_CableGlands,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,295.4,64.0,60.0,400,192,460,,bottom of body
+B04,Industrial Junction Box,B04-05,SM_ST001_B04_TerminalBlock,bolted/detachable,True,PLANNED_STAGE3,PLANNED,,,,400,192,460,,interior
+B04,Industrial Junction Box,B04-06,SM_ST001_B04_CoverScrews,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,342.0,7.0,342.0,400,192,460,,cover corners
+B05,Cable Distribution Cabinet,B05-01,SM_ST001_B05_Plinth,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,900.0,400.0,100.0,905,482,1800,,floor anchor
+B05,Cable Distribution Cabinet,B05-02,SM_ST001_B05_CabinetBody,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,900.0,400.0,1700.0,905,482,1800,,on Plinth
+B05,Cable Distribution Cabinet,B05-03,SM_ST001_B05_Door_L,moving,False,IN_BLOCKOUT,MODELED_STAGE3,420.0,12.0,1650.0,905,482,1800,,hinged
+B05,Cable Distribution Cabinet,B05-04,SM_ST001_B05_Handle_L,moving,False,IN_BLOCKOUT,MODELED_STAGE3,22.0,24.0,140.0,905,482,1800,,on Door_L
+B05,Cable Distribution Cabinet,B05-05,SM_ST001_B05_Door_R,moving,False,IN_BLOCKOUT,MODELED_STAGE3,420.0,12.0,1650.0,905,482,1800,,hinged
+B05,Cable Distribution Cabinet,B05-06,SM_ST001_B05_Handle_R,moving,False,IN_BLOCKOUT,MODELED_STAGE3,22.0,24.0,140.0,905,482,1800,,on Door_R
+B05,Cable Distribution Cabinet,B05-07,SM_ST001_B05_CableConduits,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,710.0,60.0,620.0,905,482,1800,,floor to cabinet front
+B05,Cable Distribution Cabinet,B05-08,SM_ST001_B05_Hinges,fixed,False,PLANNED_STAGE3,MODELED_STAGE3,897.0,14.2,1304.0,905,482,1800,,doors to body
+B05,Cable Distribution Cabinet,B05-09,SM_ST001_B05_ConduitClamps,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,905.0,82.0,40.0,905,482,1800,,conduit to door frame
+B05,Cable Distribution Cabinet,B05-10,SM_ST001_B05_BusbarTerminals,bolted/detachable,True,PLANNED_STAGE3,PLANNED,,,,905,482,1800,,interior
+C01,Straight Flanged Pipe,C01-01,SM_ST001_C01_PipeBody,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,954.0,114.3,114.3,1000,220,220,,OD 114.3 wall 3.6 (solid in blockout)
+C01,Straight Flanged Pipe,C01-02,SM_ST001_C01_Flange_P1,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,1000,220,220,,socket P1
+C01,Straight Flanged Pipe,C01-03,SM_ST001_C01_Flange_P2,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,1000,220,220,,socket P2
+C01,Straight Flanged Pipe,C01-04,SM_ST001_C01_GaugeBoss,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,44.0,44.0,39.4,1000,220,220,,"G1/2 at mid-span, socket GAUGE"
+C01,Straight Flanged Pipe,C01-05,SM_ST001_C01_GaugePlug,removable,True,IN_BLOCKOUT,MODELED_STAGE3,27.7,32.0,24.0,1000,220,220,M_ST001_Brass,"separate child object, remove to fit D04"
+C02,90 Degree Pipe Elbow,C02-01,SM_ST001_C02_ElbowBody,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,284.2,114.3,284.2,360,220,360,,"90 deg bend, centre-to-face 250"
+C02,90 Degree Pipe Elbow,C02-02,SM_ST001_C02_Flange_P1,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,360,220,360,,socket P1
+C02,90 Degree Pipe Elbow,C02-03,SM_ST001_C02_Flange_P2,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,220.0,220.0,35.0,360,220,360,,socket P2
+C03,T-Junction Pipe,C03-01,SM_ST001_C03_TeeRun,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,454.0,114.3,114.3,500,220,360,,straight run
+C03,T-Junction Pipe,C03-02,SM_ST001_C03_TeeBranch,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,114.3,114.3,227.0,500,220,360,M_ST001_StainlessSteel,welded to run
+C03,T-Junction Pipe,C03-03,SM_ST001_C03_Flange_P1,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,500,220,360,,socket P1
+C03,T-Junction Pipe,C03-04,SM_ST001_C03_Flange_P2,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,500,220,360,,socket P2
+C03,T-Junction Pipe,C03-05,SM_ST001_C03_Flange_P3,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,220.0,220.0,35.0,500,220,360,,socket P3
+C04,Pipe Reducer,C04-01,SM_ST001_C04_ReducerBody,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,204.0,114.3,114.3,250,220,220,,two necks and concentric cone
+C04,Pipe Reducer,C04-02,SM_ST001_C04_Flange_P1_DN100,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,250,220,220,,socket P1
+C04,Pipe Reducer,C04-03,SM_ST001_C04_Flange_P2_DN80,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,200.0,200.0,250,220,220,,socket P2
+C05,Cross Connector,C05-01,SM_ST001_C05_CrossRun,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,454.0,114.3,114.3,500,220,500,,X run
+C05,Cross Connector,C05-02,SM_ST001_C05_CrossBranch,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,114.3,114.3,454.0,500,220,500,,Z run
+C05,Cross Connector,C05-03,SM_ST001_C05_Flange_P1,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,500,220,500,,socket P1
+C05,Cross Connector,C05-04,SM_ST001_C05_Flange_P2,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,500,220,500,,socket P2
+C05,Cross Connector,C05-05,SM_ST001_C05_Flange_P3,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,220.0,220.0,35.0,500,220,500,,socket P3
+C05,Cross Connector,C05-06,SM_ST001_C05_Flange_P4,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,220.0,220.0,35.0,500,220,500,,socket P4
+D01,Gate Valve,D01-01,SM_ST001_D01_Flange_P1,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,272,272,630,,socket P1
+D01,Gate Valve,D01-02,SM_ST001_D01_Flange_P2,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,272,272,630,,socket P2
+D01,Gate Valve,D01-03,SM_ST001_D01_ValveBody,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,204.0,170.0,266.0,272,272,630,,body and gate chest
+D01,Gate Valve,D01-04,SM_ST001_D01_Bonnet,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,170.0,170.0,52.0,272,272,630,,bolted to body
+D01,Gate Valve,D01-05,SM_ST001_D01_Yoke,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,50.0,140.0,187.5,272,272,630,,on bonnet
+D01,Gate Valve,D01-06,SM_ST001_D01_Stem,moving,False,IN_BLOCKOUT,MODELED_STAGE3,28.0,28.0,366.0,272,272,630,,translates on Z
+D01,Gate Valve,D01-07,SM_ST001_D01_Handwheel,moving,False,IN_BLOCKOUT,MODELED_STAGE3,272.0,272.0,33.0,272,272,630,,"rotates about Z, on Stem"
+D01,Gate Valve,D01-08,SM_ST001_D01_Gate,moving,False,PLANNED_STAGE3,MODELED_STAGE3,26.0,108.0,85.0,272,272,630,,internal wedge
+D02,Butterfly Valve,D02-01,SM_ST001_D02_Flange_P1,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,250,410,398,,socket P1
+D02,Butterfly Valve,D02-02,SM_ST001_D02_Flange_P2,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,250,410,398,,socket P2
+D02,Butterfly Valve,D02-03,SM_ST001_D02_ValveBody,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,204.0,170.0,170.0,250,410,398,,between flanges
+D02,Butterfly Valve,D02-04,SM_ST001_D02_Neck,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,90.0,90.0,142.6,250,410,398,,neck and actuator pad
+D02,Butterfly Valve,D02-05,SM_ST001_D02_Stem,moving,False,IN_BLOCKOUT,MODELED_STAGE3,24.0,24.0,348.0,250,410,398,,rotates about Z
+D02,Butterfly Valve,D02-06,SM_ST001_D02_Lever,moving,False,IN_BLOCKOUT,MODELED_STAGE3,40.0,300.0,22.0,250,410,398,,fixed to Stem
+D02,Butterfly Valve,D02-07,SM_ST001_D02_LeverGrip,moving,False,IN_BLOCKOUT,MODELED_STAGE3,36.0,100.0,36.0,250,410,398,,on Lever (check attachment)
+D02,Butterfly Valve,D02-08,SM_ST001_D02_Disc,moving,False,PLANNED_STAGE3,MODELED_STAGE3,100.0,10.0,97.1,250,410,398,,"internal, on Stem"
+D03,Pressure Relief Valve,D03-01,SM_ST001_D03_Flange_Inlet,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,220.0,220.0,35.0,360,220,660,,socket INLET
+D03,Pressure Relief Valve,D03-02,SM_ST001_D03_InletBody,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,173.5,190.0,322.0,360,220,660,M_ST001_PaintedSteel_Grey,inlet leg and chamber
+D03,Pressure Relief Valve,D03-03,SM_ST001_D03_OutletBranch,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,151.6,114.3,114.3,360,220,660,M_ST001_PaintedSteel_Grey,to outlet
+D03,Pressure Relief Valve,D03-04,SM_ST001_D03_Flange_Outlet,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,360,220,660,,socket OUTLET
+D03,Pressure Relief Valve,D03-05,SM_ST001_D03_SpringBonnet,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,164.0,164.0,286.1,360,220,660,,on chamber
+D03,Pressure Relief Valve,D03-06,SM_ST001_D03_Cap,removable,True,IN_BLOCKOUT,MODELED_STAGE3,52.0,52.0,60.0,360,220,660,,on bonnet
+D03,Pressure Relief Valve,D03-07,SM_ST001_D03_TestLever,moving,False,PLANNED_STAGE3,MODELED_STAGE3,111.0,19.0,10.0,360,220,660,,on cap
+D03,Pressure Relief Valve,D03-08,SM_ST001_D03_SpringAndDisc,moving,False,PLANNED_STAGE3,PLANNED,,,,360,220,660,,internal
+D04,Pressure Gauge,D04-01,SM_ST001_D04_ThreadStem,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,21.0,21.0,14.0,104,43,166,M_ST001_Brass,"G1/2, engages 14 mm into C01 boss"
+D04,Pressure Gauge,D04-02,SM_ST001_D04_HexNut,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,27.7,32.0,30.0,104,43,166,M_ST001_Brass,wrench flat
+D04,Pressure Gauge,D04-03,SM_ST001_D04_Neck,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,18.0,18.0,25.0,104,43,166,,hex to case
+D04,Pressure Gauge,D04-04,SM_ST001_D04_Case,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,104.0,40.0,104.0,104,43,166,,dial 100
+D04,Pressure Gauge,D04-05,SM_ST001_D04_Lens,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,96.0,3.0,96.0,104,43,166,,front of case
+D04,Pressure Gauge,D04-06,SM_ST001_D04_Needle,moving,False,IN_BLOCKOUT,MODELED_STAGE3,10.0,9.2,42.0,104,43,166,,pivot at dial centre
+D04,Pressure Gauge,D04-07,SM_ST001_D04_DialPlate,fixed,False,PLANNED_STAGE3,MODELED_STAGE3,92.0,6.0,91.5,104,43,166,,inside case
+D05,Flow Meter,D05-01,SM_ST001_D05_Flange_P1,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,250,220,405,,socket P1
+D05,Flow Meter,D05-02,SM_ST001_D05_Flange_P2,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,250,220,405,,socket P2
+D05,Flow Meter,D05-03,SM_ST001_D05_MeterBody,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,204.0,196.0,196.0,250,220,405,,between flanges
+D05,Flow Meter,D05-04,SM_ST001_D05_TransmitterNeck,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,60.0,60.0,96.8,250,220,405,,on body
+D05,Flow Meter,D05-05,SM_ST001_D05_MeterHousing,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,150.0,110.0,110.0,250,220,405,,on neck
+D05,Flow Meter,D05-06,SM_ST001_D05_Display,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,100.0,10.0,64.0,250,220,405,,front of housing
+D05,Flow Meter,D05-07,SM_ST001_D05_CableGland,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,28.0,36.0,31.2,250,220,405,,housing side
+E01,Vertical Pressure Tank,E01-01,SM_ST001_E01_Legs,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,610.8,610.8,391.7,1030,900,2230,,"welded to shell, floor contact"
+E01,Vertical Pressure Tank,E01-02,SM_ST001_E01_Shell,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,900.0,900.0,1803.3,1030,900,2230,,cylinder and two heads
+E01,Vertical Pressure Tank,E01-03,SM_ST001_E01_Nozzle_Top,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,114.3,114.3,106.3,1030,900,2230,,on top head
+E01,Vertical Pressure Tank,E01-04,SM_ST001_E01_Flange_Top,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,220.0,220.0,35.0,1030,900,2230,,socket TOP
+E01,Vertical Pressure Tank,E01-05,SM_ST001_E01_Nozzle_Side,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,111.1,114.3,114.3,1030,900,2230,,on shell
+E01,Vertical Pressure Tank,E01-06,SM_ST001_E01_Flange_Side,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,1030,900,2230,,socket SIDE
+E01,Vertical Pressure Tank,E01-07,SM_ST001_E01_Manway,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,260.0,260.0,125.3,1030,900,2230,,shell
+E01,Vertical Pressure Tank,E01-08,SM_ST001_E01_DrainPlug,removable,True,PLANNED_STAGE3,MODELED_STAGE3,69.3,80.0,63.5,1030,900,2230,,bottom head
+E02,Horizontal Storage Tank,E02-01,SM_ST001_E02_Saddles,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,1480.0,950.0,420.0,2392,1186,1580,,floor contact
+E02,Horizontal Storage Tank,E02-02,SM_ST001_E02_Shell,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,2285.0,1100.0,1100.0,2392,1186,1580,,cylinder and two heads
+E02,Horizontal Storage Tank,E02-03,SM_ST001_E02_Nozzle_Top,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,114.3,114.3,110.1,2392,1186,1580,,on shell
+E02,Horizontal Storage Tank,E02-04,SM_ST001_E02_Flange_Top,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,220.0,220.0,35.0,2392,1186,1580,,socket TOP
+E02,Horizontal Storage Tank,E02-05,SM_ST001_E02_Nozzle_End,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,117.6,114.3,114.3,2392,1186,1580,,on end head
+E02,Horizontal Storage Tank,E02-06,SM_ST001_E02_Flange_End,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,2392,1186,1580,,socket END
+E02,Horizontal Storage Tank,E02-07,SM_ST001_E02_Ladder,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,472.0,32.0,1450.0,2392,1186,1580,,Stage 3+ correction: add brackets to shell
+E02,Horizontal Storage Tank,E02-08,SM_ST001_E02_LadderBrackets,fixed,False,PLANNED_STAGE3,MODELED_STAGE3,515.0,145.8,635.0,2392,1186,1580,,ladder to shell (required)
+E02,Horizontal Storage Tank,E02-09,SM_ST001_E02_Manway,bolted/detachable,True,PLANNED_STAGE3,MODELED_STAGE3,350.0,350.0,83.3,2392,1186,1580,,shell top
+E03,Chemical Storage Container,E03-01,SM_ST001_E03_Pallet,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,1200.0,1000.0,140.0,1202,1061,1150,,floor contact
+E03,Chemical Storage Container,E03-02,SM_ST001_E03_Bottle,removable,True,IN_BLOCKOUT,MODELED_STAGE3,1120.0,920.0,940.0,1202,1061,1150,,sits inside cage on Pallet
+E03,Chemical Storage Container,E03-03,SM_ST001_E03_Cage,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,1202.0,1002.0,991.0,1202,1061,1150,,bolted to Pallet
+E03,Chemical Storage Container,E03-04,SM_ST001_E03_FillCap,removable,True,IN_BLOCKOUT,MODELED_STAGE3,190.0,190.0,70.0,1202,1061,1150,,screwed on Bottle
+E03,Chemical Storage Container,E03-05,SM_ST001_E03_DrainValve,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,80.0,100.0,130.0,1202,1061,1150,,"bottom front, not DN"
+E04,Industrial Filter Housing,E04-01,SM_ST001_E04_BasePlate,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,450.0,450.0,40.0,660,450,1395,M_ST001_PaintedSteel_Dark,floor anchor
+E04,Industrial Filter Housing,E04-02,SM_ST001_E04_Legs,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,320.0,40.0,340.0,660,450,1395,,base to shell
+E04,Industrial Filter Housing,E04-03,SM_ST001_E04_Shell,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,380.0,380.0,870.0,660,450,1395,M_ST001_GalvanizedMetal,filter vessel
+E04,Industrial Filter Housing,E04-04,SM_ST001_E04_ClampRing,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,440.0,440.0,65.0,660,450,1395,M_ST001_GalvanizedMetal,holds Lid
+E04,Industrial Filter Housing,E04-05,SM_ST001_E04_Lid,removable,True,IN_BLOCKOUT,MODELED_STAGE3,380.0,380.0,95.0,660,450,1395,,for cartridge service
+E04,Industrial Filter Housing,E04-06,SM_ST001_E04_Nozzle_In,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,125.9,114.3,114.3,660,450,1395,,on shell
+E04,Industrial Filter Housing,E04-07,SM_ST001_E04_Flange_In,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,660,450,1395,,socket IN
+E04,Industrial Filter Housing,E04-08,SM_ST001_E04_Nozzle_Out,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,125.9,114.3,114.3,660,450,1395,,on shell
+E04,Industrial Filter Housing,E04-09,SM_ST001_E04_Flange_Out,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,660,450,1395,,socket OUT
+E04,Industrial Filter Housing,E04-10,SM_ST001_E04_FilterCartridge,removable,True,PLANNED_STAGE3,PLANNED,,,,660,450,1395,,internal
+E05,Water Treatment Vessel,E05-01,SM_ST001_E05_Skid,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,1700.0,700.0,100.0,1700,710,1770,,floor contact
+E05,Water Treatment Vessel,E05-02,SM_ST001_E05_Vessel_1,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,380.0,380.0,1494.2,1700,710,1770,,on Skid
+E05,Water Treatment Vessel,E05-03,SM_ST001_E05_Vessel_2,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,380.0,380.0,1494.2,1700,710,1770,,on Skid
+E05,Water Treatment Vessel,E05-04,SM_ST001_E05_Vessel_3,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,380.0,380.0,1494.2,1700,710,1770,,on Skid
+E05,Water Treatment Vessel,E05-05,SM_ST001_E05_Header_In,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,1377.0,114.3,114.3,1700,710,1770,,joins vessel tops
+E05,Water Treatment Vessel,E05-06,SM_ST001_E05_Flange_In,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,1700,710,1770,,socket IN
+E05,Water Treatment Vessel,E05-07,SM_ST001_E05_Header_Out,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,1377.0,114.3,114.3,1700,710,1770,,lower manifold
+E05,Water Treatment Vessel,E05-08,SM_ST001_E05_Flange_Out,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,35.0,220.0,220.0,1700,710,1770,,socket OUT
+E05,Water Treatment Vessel,E05-09,SM_ST001_E05_PanelPost,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,120.0,120.0,1100.0,1700,710,1770,,on Skid
+E05,Water Treatment Vessel,E05-10,SM_ST001_E05_ControlBox,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,260.0,160.0,420.0,1700,710,1770,,on PanelPost
+E05,Water Treatment Vessel,E05-11,SM_ST001_E05_VesselSupports,fixed,False,PLANNED_STAGE3,MODELED_STAGE3,1230.0,290.0,58.8,1700,710,1770,,vessel to skid
+E05,Water Treatment Vessel,E05-12,SM_ST001_E05_OutletBranches,fixed,False,PLANNED_STAGE3,MODELED_STAGE3,1020.0,23.6,80.0,1700,710,1770,,vessel to Header_Out
+F01,Cable Reel,F01-01,SM_ST001_F01_SideDiscs,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,600.0,364.0,600.0,600,550,660,,on drum
+F01,Cable Reel,F01-02,SM_ST001_F01_Legs,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,507.7,495.0,391.1,600,550,660,,frame
+F01,Cable Reel,F01-03,SM_ST001_F01_Drum,moving,False,IN_BLOCKOUT,MODELED_STAGE3,420.0,316.0,420.0,600,550,660,,rotates on Y
+F01,Cable Reel,F01-04,SM_ST001_F01_Axle,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,50.0,500.0,50.0,600,550,660,,through drum
+F01,Cable Reel,F01-05,SM_ST001_F01_FootBars,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,516.0,496.0,36.0,600,550,660,,floor contact
+F01,Cable Reel,F01-06,SM_ST001_F01_Cable,moving,False,PLANNED_STAGE3,MODELED_STAGE3,469.0,300.0,469.0,600,550,660,,wound on drum
+F01,Cable Reel,F01-07,SM_ST001_F01_CrankHandle,moving,False,PLANNED_STAGE3,MODELED_STAGE3,36.0,118.0,36.0,600,550,660,,on disc
+F02,Industrial Work Light,F02-01,SM_ST001_F02_TripodLegs,moving,False,IN_BLOCKOUT,MODELED_STAGE3,783.5,686.0,570.0,800,686,1820,,fold at hub
+F02,Industrial Work Light,F02-02,SM_ST001_F02_Mast,moving,False,IN_BLOCKOUT,MODELED_STAGE3,44.0,44.0,980.0,800,686,1820,,telescopic
+F02,Industrial Work Light,F02-03,SM_ST001_F02_Crossbar,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,560.0,64.0,55.0,800,686,1820,,on Mast
+F02,Industrial Work Light,F02-04,SM_ST001_F02_LampHousing_L,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,320.0,102.0,260.0,800,686,1820,,on Crossbar
+F02,Industrial Work Light,F02-05,SM_ST001_F02_Lens_L,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,280.0,8.0,200.0,800,686,1820,,front of housing
+F02,Industrial Work Light,F02-06,SM_ST001_F02_LampHousing_R,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,320.0,102.0,260.0,800,686,1820,,on Crossbar
+F02,Industrial Work Light,F02-07,SM_ST001_F02_Lens_R,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,280.0,8.0,200.0,800,686,1820,,front of housing
+F02,Industrial Work Light,F02-08,SM_ST001_F02_PowerCable,removable,True,PLANNED_STAGE3,MODELED_STAGE3,63.3,24.8,902.1,800,686,1820,,along Mast
+F03,Emergency Power Box,F03-01,SM_ST001_F03_BoxBody,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,500.0,250.0,650.0,500,286,650,,wall back plane
+F03,Emergency Power Box,F03-02,SM_ST001_F03_Door,moving,False,IN_BLOCKOUT,MODELED_STAGE3,470.0,12.0,600.0,500,286,650,,hinged
+F03,Emergency Power Box,F03-03,SM_ST001_F03_Handle,moving,False,IN_BLOCKOUT,MODELED_STAGE3,22.0,24.0,140.0,500,286,650,,on Door
+F03,Emergency Power Box,F03-04,SM_ST001_F03_WarningSymbol,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,140.0,0.8,125.0,500,286,650,,on Door (decal at texture stage)
+F03,Emergency Power Box,F03-05,SM_ST001_F03_Hinges,fixed,False,PLANNED_STAGE3,MODELED_STAGE3,14.0,14.2,548.0,500,286,650,,door to body
+F03,Emergency Power Box,F03-06,SM_ST001_F03_Sockets,bolted/detachable,True,PLANNED_STAGE3,PLANNED,,,,500,286,650,,interior
+F04,Wall-mounted Hose Reel,F04-01,SM_ST001_F04_WallBracket,bolted/detachable,True,IN_BLOCKOUT,MODELED_STAGE3,300.0,20.0,400.0,558,295,770,,wall back plane
+F04,Wall-mounted Hose Reel,F04-02,SM_ST001_F04_ReelDiscs,moving,False,IN_BLOCKOUT,MODELED_STAGE3,540.0,160.0,540.0,558,295,770,,rotate on Y
+F04,Wall-mounted Hose Reel,F04-03,SM_ST001_F04_Drum,moving,False,IN_BLOCKOUT,MODELED_STAGE3,380.0,120.0,380.0,558,295,770,,with discs
+F04,Wall-mounted Hose Reel,F04-04,SM_ST001_F04_Hub,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,100.0,220.0,100.0,558,295,770,,on WallBracket
+F04,Wall-mounted Hose Reel,F04-05,SM_ST001_F04_Hose,moving,False,IN_BLOCKOUT,MODELED_STAGE3,104.4,36.0,381.2,558,295,770,,from drum
+F04,Wall-mounted Hose Reel,F04-06,SM_ST001_F04_Nozzle,removable,True,IN_BLOCKOUT,MODELED_STAGE3,56.0,56.0,80.0,558,295,770,,hose end
+F04,Wall-mounted Hose Reel,F04-07,SM_ST001_F04_CrankHandle,moving,False,PLANNED_STAGE3,MODELED_STAGE3,34.0,85.0,34.0,558,295,770,,on front disc
+F05,Industrial Safety Cabinet,F05-01,SM_ST001_F05_Plinth,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,900.0,450.0,80.0,900,486,1800,,floor contact
+F05,Industrial Safety Cabinet,F05-02,SM_ST001_F05_CabinetBody,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,900.0,450.0,1720.0,900,486,1800,,on Plinth
+F05,Industrial Safety Cabinet,F05-03,SM_ST001_F05_Door_L,moving,False,IN_BLOCKOUT,MODELED_STAGE3,420.0,12.0,1670.0,900,486,1800,,hinged
+F05,Industrial Safety Cabinet,F05-04,SM_ST001_F05_Handle_L,moving,False,IN_BLOCKOUT,MODELED_STAGE3,22.0,24.0,140.0,900,486,1800,,on Door_L
+F05,Industrial Safety Cabinet,F05-05,SM_ST001_F05_Door_R,moving,False,IN_BLOCKOUT,MODELED_STAGE3,420.0,12.0,1670.0,900,486,1800,,hinged
+F05,Industrial Safety Cabinet,F05-06,SM_ST001_F05_Handle_R,moving,False,IN_BLOCKOUT,MODELED_STAGE3,22.0,24.0,140.0,900,486,1800,,on Door_R
+F05,Industrial Safety Cabinet,F05-07,SM_ST001_F05_WarningSymbol,fixed,False,IN_BLOCKOUT,MODELED_STAGE3,160.0,0.8,140.0,900,486,1800,,decal at texture stage
+F05,Industrial Safety Cabinet,F05-08,SM_ST001_F05_Hinges,fixed,False,PLANNED_STAGE3,MODELED_STAGE3,897.0,14.2,1318.4,900,486,1800,,doors to body
+F05,Industrial Safety Cabinet,F05-09,SM_ST001_F05_Shelves,bolted/detachable,True,PLANNED_STAGE3,PLANNED,,,,900,486,1800,,interior

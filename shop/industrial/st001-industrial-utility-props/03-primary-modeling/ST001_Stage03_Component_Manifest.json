@@ -1,0 +1,5765 @@
+{
+ "product": "ST001 Industrial Utility Props Pack",
+ "stage": "03 Primary Modeling (awaiting review)",
+ "units": "mm",
+ "note": "Dimensions and component bounding boxes measured from the Stage 03 geometry. PROPOSED; C/D modular sizes CUSTOM; DN/PN16 PROVISIONAL. No EN 1092-1 compliance claimed. Materials are intended materials from Stage 02; the blend uses review clay.",
+ "asset_count": 30,
+ "assets": [
+  {
+   "asset_id": "A01",
+   "asset_name": "Centrifugal Water Pump",
+   "category": "Industrial Machinery",
+   "priority": "P1",
+   "root_object": "SM_ST001_A01_CentrifugalWaterPump",
+   "collection": "ST001_A01_CentrifugalWaterPump",
+   "dimensions_mm": {
+    "width_x": 1100,
+    "depth_y": 420,
+    "height_z": 610
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "PROVISIONAL (not verified)",
+   "pivot": "Centre of footprint on floor (Z=0); front faces -Y",
+   "connection": "Suction DN100 PN16; discharge DN80 PN16 (use C04 to step to DN100)",
+   "materials": [
+    "M_ST001_PaintedSteel_Blue",
+    "M_ST001_StainlessSteel",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_Rubber_Black",
+    "M_ST001_PaintedSteel_Dark"
+   ],
+   "material_classes": [
+    "Galvanized steel",
+    "Painted steel",
+    "Rubber",
+    "Stainless steel"
+   ],
+   "texture_resolution_px": 4096,
+   "sockets": [
+    {
+     "name": "SOCKET_A01_DISCHARGE",
+     "port": "DISCHARGE",
+     "standard": "DN80 PN16",
+     "position_mm": [
+      -220.0,
+      0.0,
+      610.0
+     ],
+     "x_outward": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "z_up_ref": [
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "SOCKET_A01_SUCTION",
+     "port": "SUCTION",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      -550.0,
+      0.0,
+      300.0
+     ],
+     "x_outward": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ],
+   "components": [
+    {
+     "component_id": "A01-01",
+     "object_name": "SM_ST001_A01_BaseFrame",
+     "part": "BaseFrame",
+     "parent": "SM_ST001_A01_CentrifugalWaterPump",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "floor anchor",
+     "bbox_mm": [
+      1100.0,
+      420.0,
+      80.0
+     ],
+     "materials": [
+      "M_ST001_PaintedSteel_Dark"
+     ],
+     "material_classes": [
+      "Painted steel"
+     ],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A01-02",
+     "object_name": "SM_ST001_A01_Motor",
+     "part": "Motor",
+     "parent": "SM_ST001_A01_CentrifugalWaterPump",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "bolted to BaseFrame via MotorFoot",
+     "bbox_mm": [
+      472.0,
+      352.0,
+      352.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A01-03",
+     "object_name": "SM_ST001_A01_MotorFoot",
+     "part": "MotorFoot",
+     "parent": "SM_ST001_A01_CentrifugalWaterPump",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "welded to BaseFrame",
+     "bbox_mm": [
+      300.0,
+      240.0,
+      90.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A01-04",
+     "object_name": "SM_ST001_A01_DriveShaft",
+     "part": "DriveShaft",
+     "parent": "SM_ST001_A01_CentrifugalWaterPump",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "rotates on X, motor to volute",
+     "bbox_mm": [
+      230.0,
+      60.0,
+      60.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A01-05",
+     "object_name": "SM_ST001_A01_VoluteCasing",
+     "part": "VoluteCasing",
+     "parent": "SM_ST001_A01_CentrifugalWaterPump",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "bolted to VoluteFoot",
+     "bbox_mm": [
+      160.0,
+      400.0,
+      400.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A01-06",
+     "object_name": "SM_ST001_A01_VoluteFoot",
+     "part": "VoluteFoot",
+     "parent": "SM_ST001_A01_CentrifugalWaterPump",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on BaseFrame",
+     "bbox_mm": [
+      140.0,
+      280.0,
+      84.6
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A01-07",
+     "object_name": "SM_ST001_A01_SuctionNozzle",
+     "part": "SuctionNozzle",
+     "parent": "SM_ST001_A01_CentrifugalWaterPump",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "integral with casing",
+     "bbox_mm": [
+      227.0,
+      114.3,
+      114.3
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A01-08",
+     "object_name": "SM_ST001_A01_Flange_Suction",
+     "part": "Flange_Suction",
+     "parent": "SM_ST001_A01_CentrifugalWaterPump",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket SUCTION",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A01-09",
+     "object_name": "SM_ST001_A01_DischargeNeck",
+     "part": "DischargeNeck",
+     "parent": "SM_ST001_A01_CentrifugalWaterPump",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "integral with casing",
+     "bbox_mm": [
+      88.9,
+      88.9,
+      92.2
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A01-10",
+     "object_name": "SM_ST001_A01_Flange_Discharge",
+     "part": "Flange_Discharge",
+     "parent": "SM_ST001_A01_CentrifugalWaterPump",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket DISCHARGE",
+     "bbox_mm": [
+      200.0,
+      200.0,
+      35.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A01-11",
+     "object_name": "SM_ST001_A01_CouplingGuard",
+     "part": "CouplingGuard",
+     "parent": "SM_ST001_A01_CentrifugalWaterPump",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "covers DriveShaft",
+     "bbox_mm": [
+      160.0,
+      116.0,
+      60.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "A01-12",
+     "object_name": "SM_ST001_A01_TerminalBox",
+     "part": "TerminalBox",
+     "parent": "SM_ST001_A01_CentrifugalWaterPump",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "on Motor",
+     "bbox_mm": [
+      155.0,
+      140.0,
+      80.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "A02",
+   "asset_name": "Industrial Air Compressor",
+   "category": "Industrial Machinery",
+   "priority": "P2",
+   "root_object": "SM_ST001_A02_IndustrialAirCompressor",
+   "collection": "ST001_A02_IndustrialAirCompressor",
+   "dimensions_mm": {
+    "width_x": 1424,
+    "depth_y": 520,
+    "height_z": 1069
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "NONE",
+   "pivot": "Centre of footprint on floor (Z=0); front faces -Y",
+   "connection": "Compressed-air outlet, not part of DN pipe system",
+   "materials": [
+    "M_ST001_PaintedSteel_Grey",
+    "M_ST001_Rubber_Black",
+    "M_ST001_PaintedSteel_Dark"
+   ],
+   "material_classes": [
+    "Painted steel",
+    "Rubber"
+   ],
+   "texture_resolution_px": 4096,
+   "sockets": [],
+   "components": [
+    {
+     "component_id": "A02-01",
+     "object_name": "SM_ST001_A02_ReceiverTank",
+     "part": "ReceiverTank",
+     "parent": "SM_ST001_A02_IndustrialAirCompressor",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "shell and two heads",
+     "bbox_mm": [
+      1368.0,
+      480.0,
+      480.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A02-02",
+     "object_name": "SM_ST001_A02_FootRollers",
+     "part": "FootRollers",
+     "parent": "SM_ST001_A02_IndustrialAirCompressor",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "under ReceiverTank (contact to be designed)",
+     "bbox_mm": [
+      1060.0,
+      520.0,
+      178.4
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A02-03",
+     "object_name": "SM_ST001_A02_DeckPlate",
+     "part": "DeckPlate",
+     "parent": "SM_ST001_A02_IndustrialAirCompressor",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "welded to tank",
+     "bbox_mm": [
+      620.0,
+      340.0,
+      80.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A02-04",
+     "object_name": "SM_ST001_A02_Motor",
+     "part": "Motor",
+     "parent": "SM_ST001_A02_IndustrialAirCompressor",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "on DeckPlate",
+     "bbox_mm": [
+      330.0,
+      310.0,
+      300.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A02-05",
+     "object_name": "SM_ST001_A02_CompressorHeads",
+     "part": "CompressorHeads",
+     "parent": "SM_ST001_A02_IndustrialAirCompressor",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "on DeckPlate",
+     "bbox_mm": [
+      244.0,
+      258.0,
+      262.5
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A02-06",
+     "object_name": "SM_ST001_A02_DischargeLine",
+     "part": "DischargeLine",
+     "parent": "SM_ST001_A02_IndustrialAirCompressor",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "tank to head",
+     "bbox_mm": [
+      519.9,
+      40.0,
+      614.8
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A02-07",
+     "object_name": "SM_ST001_A02_DriveBelt",
+     "part": "DriveBelt",
+     "parent": "SM_ST001_A02_IndustrialAirCompressor",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "motor to compressor",
+     "bbox_mm": [
+      466.6,
+      16.0,
+      181.6
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "A02-08",
+     "object_name": "SM_ST001_A02_BeltGuard",
+     "part": "BeltGuard",
+     "parent": "SM_ST001_A02_IndustrialAirCompressor",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "on DeckPlate",
+     "bbox_mm": [
+      514.5,
+      52.0,
+      289.8
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "A02-09",
+     "object_name": "SM_ST001_A02_PressureSwitch",
+     "part": "PressureSwitch",
+     "parent": "SM_ST001_A02_IndustrialAirCompressor",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "on tank",
+     "bbox_mm": [
+      80.0,
+      70.0,
+      85.2
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "A03",
+   "asset_name": "Diesel Generator",
+   "category": "Industrial Machinery",
+   "priority": "P2",
+   "root_object": "SM_ST001_A03_DieselGenerator",
+   "collection": "ST001_A03_DieselGenerator",
+   "dimensions_mm": {
+    "width_x": 2400,
+    "depth_y": 1015,
+    "height_z": 1500
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "NONE",
+   "pivot": "Centre of footprint on floor (Z=0); front faces -Y",
+   "connection": "Exhaust and power outlet, not part of DN pipe system",
+   "materials": [
+    "M_ST001_PaintedSteel_SafetyYellow",
+    "M_ST001_PaintedSteel_Dark"
+   ],
+   "material_classes": [
+    "Painted steel"
+   ],
+   "texture_resolution_px": 4096,
+   "sockets": [],
+   "components": [
+    {
+     "component_id": "A03-01",
+     "object_name": "SM_ST001_A03_SkidBase",
+     "part": "SkidBase",
+     "parent": "SM_ST001_A03_DieselGenerator",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "floor contact",
+     "bbox_mm": [
+      2400.0,
+      1000.0,
+      140.0
+     ],
+     "materials": [
+      "M_ST001_PaintedSteel_Dark"
+     ],
+     "material_classes": [
+      "Painted steel"
+     ],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A03-02",
+     "object_name": "SM_ST001_A03_Enclosure",
+     "part": "Enclosure",
+     "parent": "SM_ST001_A03_DieselGenerator",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on SkidBase",
+     "bbox_mm": [
+      2300.0,
+      950.0,
+      1150.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A03-03",
+     "object_name": "SM_ST001_A03_AccessDoors",
+     "part": "AccessDoors",
+     "parent": "SM_ST001_A03_DieselGenerator",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "hinged to Enclosure",
+     "bbox_mm": [
+      1700.0,
+      12.0,
+      850.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A03-04",
+     "object_name": "SM_ST001_A03_Louvres",
+     "part": "Louvres",
+     "parent": "SM_ST001_A03_DieselGenerator",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "in left door",
+     "bbox_mm": [
+      450.0,
+      12.0,
+      465.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A03-05",
+     "object_name": "SM_ST001_A03_ControlPanel",
+     "part": "ControlPanel",
+     "parent": "SM_ST001_A03_DieselGenerator",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "front face",
+     "bbox_mm": [
+      240.0,
+      30.0,
+      180.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A03-06",
+     "object_name": "SM_ST001_A03_ExhaustStack",
+     "part": "ExhaustStack",
+     "parent": "SM_ST001_A03_DieselGenerator",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "roof flange",
+     "bbox_mm": [
+      240.0,
+      240.0,
+      210.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A03-07",
+     "object_name": "SM_ST001_A03_DoorHinges",
+     "part": "DoorHinges",
+     "parent": "SM_ST001_A03_DieselGenerator",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "door to Enclosure",
+     "bbox_mm": [
+      1215.4,
+      16.0,
+      720.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "A03-08",
+     "object_name": "SM_ST001_A03_DoorHandles",
+     "part": "DoorHandles",
+     "parent": "SM_ST001_A03_DieselGenerator",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "on AccessDoors",
+     "bbox_mm": [
+      1224.0,
+      22.0,
+      110.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "A03-09",
+     "object_name": "SM_ST001_A03_PowerOutlet",
+     "part": "PowerOutlet",
+     "parent": "SM_ST001_A03_DieselGenerator",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "cable interface",
+     "bbox_mm": [
+      140.0,
+      40.0,
+      120.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "A04",
+   "asset_name": "Industrial Cooling Unit",
+   "category": "Industrial Machinery",
+   "priority": "P3",
+   "root_object": "SM_ST001_A04_IndustrialCoolingUnit",
+   "collection": "ST001_A04_IndustrialCoolingUnit",
+   "dimensions_mm": {
+    "width_x": 2000,
+    "depth_y": 1000,
+    "height_z": 1466
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "NONE",
+   "pivot": "Centre of footprint on floor (Z=0); front faces -Y",
+   "connection": "No pipe ports proposed (review)",
+   "materials": [
+    "M_ST001_PaintedSteel_Grey",
+    "M_ST001_Rubber_Black",
+    "M_ST001_PaintedSteel_Dark"
+   ],
+   "material_classes": [
+    "Painted steel",
+    "Rubber"
+   ],
+   "texture_resolution_px": 4096,
+   "sockets": [],
+   "components": [
+    {
+     "component_id": "A04-01",
+     "object_name": "SM_ST001_A04_BaseFrame",
+     "part": "BaseFrame",
+     "parent": "SM_ST001_A04_IndustrialCoolingUnit",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "floor contact",
+     "bbox_mm": [
+      2000.0,
+      1000.0,
+      120.0
+     ],
+     "materials": [
+      "M_ST001_PaintedSteel_Dark"
+     ],
+     "material_classes": [
+      "Painted steel"
+     ],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A04-02",
+     "object_name": "SM_ST001_A04_Casing",
+     "part": "Casing",
+     "parent": "SM_ST001_A04_IndustrialCoolingUnit",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on BaseFrame",
+     "bbox_mm": [
+      1950.0,
+      960.0,
+      1200.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A04-03",
+     "object_name": "SM_ST001_A04_FanShrouds",
+     "part": "FanShrouds",
+     "parent": "SM_ST001_A04_IndustrialCoolingUnit",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "roof of Casing",
+     "bbox_mm": [
+      1840.0,
+      540.0,
+      130.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A04-04",
+     "object_name": "SM_ST001_A04_FanDiscs",
+     "part": "FanDiscs",
+     "parent": "SM_ST001_A04_IndustrialCoolingUnit",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "proxy for three rotors, rotate on Z",
+     "bbox_mm": [
+      1727.2,
+      449.2,
+      110.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A04-05",
+     "object_name": "SM_ST001_A04_CoilLouvres",
+     "part": "CoilLouvres",
+     "parent": "SM_ST001_A04_IndustrialCoolingUnit",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "front face",
+     "bbox_mm": [
+      1830.0,
+      14.0,
+      935.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A04-06",
+     "object_name": "SM_ST001_A04_FanGuards",
+     "part": "FanGuards",
+     "parent": "SM_ST001_A04_IndustrialCoolingUnit",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "over shrouds",
+     "bbox_mm": [
+      1836.0,
+      536.0,
+      16.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "A04-07",
+     "object_name": "SM_ST001_A04_ServicePanel",
+     "part": "ServicePanel",
+     "parent": "SM_ST001_A04_IndustrialCoolingUnit",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "removable side panel",
+     "bbox_mm": [
+      23.0,
+      720.0,
+      920.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "A05",
+   "asset_name": "Ventilation Fan",
+   "category": "Industrial Machinery",
+   "priority": "P3",
+   "root_object": "SM_ST001_A05_VentilationFan",
+   "collection": "ST001_A05_VentilationFan",
+   "dimensions_mm": {
+    "width_x": 1000,
+    "depth_y": 250,
+    "height_z": 1000
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "NONE",
+   "pivot": "Centre of rear mounting face (Y=0); front faces -Y",
+   "connection": "Wall opening 1000 x 1000 mm",
+   "materials": [
+    "M_ST001_PaintedSteel_SafetyYellow",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_PaintedSteel_Dark"
+   ],
+   "material_classes": [
+    "Galvanized steel",
+    "Painted steel"
+   ],
+   "texture_resolution_px": 2048,
+   "sockets": [],
+   "components": [
+    {
+     "component_id": "A05-01",
+     "object_name": "SM_ST001_A05_Frame",
+     "part": "Frame",
+     "parent": "SM_ST001_A05_VentilationFan",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "wall opening 1000x1000",
+     "bbox_mm": [
+      1000.0,
+      250.0,
+      1000.0
+     ],
+     "materials": [
+      "M_ST001_GalvanizedMetal"
+     ],
+     "material_classes": [
+      "Galvanized steel"
+     ],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A05-02",
+     "object_name": "SM_ST001_A05_HubMotor",
+     "part": "HubMotor",
+     "parent": "SM_ST001_A05_VentilationFan",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "held by GuardSpokes",
+     "bbox_mm": [
+      200.0,
+      185.0,
+      200.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A05-03",
+     "object_name": "SM_ST001_A05_Blades",
+     "part": "Blades",
+     "parent": "SM_ST001_A05_VentilationFan",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "rotate on Y about hub",
+     "bbox_mm": [
+      793.4,
+      90.0,
+      806.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A05-04",
+     "object_name": "SM_ST001_A05_GuardRings",
+     "part": "GuardRings",
+     "parent": "SM_ST001_A05_VentilationFan",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "front of Frame",
+     "bbox_mm": [
+      891.3,
+      12.0,
+      891.3
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A05-05",
+     "object_name": "SM_ST001_A05_GuardSpokes",
+     "part": "GuardSpokes",
+     "parent": "SM_ST001_A05_VentilationFan",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "frame to hub",
+     "bbox_mm": [
+      940.0,
+      24.0,
+      940.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "A05-06",
+     "object_name": "SM_ST001_A05_MountingHoles",
+     "part": "MountingHoles",
+     "parent": "SM_ST001_A05_VentilationFan",
+     "type": "fixed",
+     "detachable": false,
+     "status": "FEATURE_IN_PARENT",
+     "connection": "4 holes cut into Frame; no separate object",
+     "bbox_mm": null,
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "B01",
+   "asset_name": "Main Electrical Control Cabinet",
+   "category": "Electrical Systems",
+   "priority": "P2",
+   "root_object": "SM_ST001_B01_MainElectricalControlCabinet",
+   "collection": "ST001_B01_MainElectricalControlCabinet",
+   "dimensions_mm": {
+    "width_x": 1200,
+    "depth_y": 536,
+    "height_z": 2000
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "NONE",
+   "pivot": "Centre of footprint on floor (Z=0); front faces -Y",
+   "connection": "Cable entry from below",
+   "materials": [
+    "M_ST001_PaintedSteel_Grey",
+    "M_ST001_PaintedSteel_SafetyYellow",
+    "M_ST001_PaintedSteel_SafetyRed",
+    "M_ST001_Brass",
+    "M_ST001_Rubber_Black",
+    "M_ST001_PaintedSteel_Dark"
+   ],
+   "material_classes": [
+    "Brass",
+    "Painted steel",
+    "Rubber"
+   ],
+   "texture_resolution_px": 4096,
+   "sockets": [],
+   "components": [
+    {
+     "component_id": "B01-01",
+     "object_name": "SM_ST001_B01_Plinth",
+     "part": "Plinth",
+     "parent": "SM_ST001_B01_MainElectricalControlCabinet",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "floor anchor, cable entry below",
+     "bbox_mm": [
+      1200.0,
+      500.0,
+      100.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B01-02",
+     "object_name": "SM_ST001_B01_CabinetBody",
+     "part": "CabinetBody",
+     "parent": "SM_ST001_B01_MainElectricalControlCabinet",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on Plinth",
+     "bbox_mm": [
+      1200.0,
+      500.0,
+      1900.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B01-03",
+     "object_name": "SM_ST001_B01_Door_L",
+     "part": "Door_L",
+     "parent": "SM_ST001_B01_MainElectricalControlCabinet",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "hinge on left edge",
+     "bbox_mm": [
+      570.0,
+      12.0,
+      1850.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B01-04",
+     "object_name": "SM_ST001_B01_Handle_L",
+     "part": "Handle_L",
+     "parent": "SM_ST001_B01_MainElectricalControlCabinet",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on Door_L",
+     "bbox_mm": [
+      22.0,
+      24.0,
+      140.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B01-05",
+     "object_name": "SM_ST001_B01_Door_R",
+     "part": "Door_R",
+     "parent": "SM_ST001_B01_MainElectricalControlCabinet",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "hinge on right edge",
+     "bbox_mm": [
+      570.0,
+      12.0,
+      1850.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B01-06",
+     "object_name": "SM_ST001_B01_Handle_R",
+     "part": "Handle_R",
+     "parent": "SM_ST001_B01_MainElectricalControlCabinet",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on Door_R",
+     "bbox_mm": [
+      22.0,
+      24.0,
+      140.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B01-07",
+     "object_name": "SM_ST001_B01_IndicatorLamps",
+     "part": "IndicatorLamps",
+     "parent": "SM_ST001_B01_MainElectricalControlCabinet",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "through Door_L",
+     "bbox_mm": [
+      264.0,
+      23.0,
+      48.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B01-08",
+     "object_name": "SM_ST001_B01_HMIScreen",
+     "part": "HMIScreen",
+     "parent": "SM_ST001_B01_MainElectricalControlCabinet",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "front of Door_L",
+     "bbox_mm": [
+      300.0,
+      16.0,
+      200.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B01-09",
+     "object_name": "SM_ST001_B01_Hinges",
+     "part": "Hinges",
+     "parent": "SM_ST001_B01_MainElectricalControlCabinet",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "doors to body",
+     "bbox_mm": [
+      1197.0,
+      14.2,
+      1448.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "B01-10",
+     "object_name": "SM_ST001_B01_TerminalRails",
+     "part": "TerminalRails",
+     "parent": "SM_ST001_B01_MainElectricalControlCabinet",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "PLANNED",
+     "connection": "interior",
+     "bbox_mm": null,
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "B01-11",
+     "object_name": "SM_ST001_B01_CableGlandPlate",
+     "part": "CableGlandPlate",
+     "parent": "SM_ST001_B01_MainElectricalControlCabinet",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "under body",
+     "bbox_mm": [
+      1120.0,
+      420.0,
+      8.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "B02",
+   "asset_name": "Distribution Panel",
+   "category": "Electrical Systems",
+   "priority": "P2",
+   "root_object": "SM_ST001_B02_DistributionPanel",
+   "collection": "ST001_B02_DistributionPanel",
+   "dimensions_mm": {
+    "width_x": 600,
+    "depth_y": 256,
+    "height_z": 962
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "NONE",
+   "pivot": "Centre of rear mounting face (Y=0); front faces -Y",
+   "connection": "Wall mounted",
+   "materials": [
+    "M_ST001_PaintedSteel_Grey",
+    "M_ST001_PaintedSteel_SafetyYellow",
+    "M_ST001_PaintedSteel_SafetyRed",
+    "M_ST001_Brass",
+    "M_ST001_Rubber_Black"
+   ],
+   "material_classes": [
+    "Brass",
+    "Painted steel",
+    "Rubber"
+   ],
+   "texture_resolution_px": 2048,
+   "sockets": [],
+   "components": [
+    {
+     "component_id": "B02-01",
+     "object_name": "SM_ST001_B02_CabinetBody",
+     "part": "CabinetBody",
+     "parent": "SM_ST001_B02_DistributionPanel",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "wall back plane",
+     "bbox_mm": [
+      600.0,
+      220.0,
+      900.0
+     ],
+     "materials": [
+      "M_ST001_PaintedSteel_Grey"
+     ],
+     "material_classes": [
+      "Painted steel"
+     ],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B02-02",
+     "object_name": "SM_ST001_B02_Door",
+     "part": "Door",
+     "parent": "SM_ST001_B02_DistributionPanel",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "hinged to body",
+     "bbox_mm": [
+      570.0,
+      12.0,
+      850.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B02-03",
+     "object_name": "SM_ST001_B02_Handle",
+     "part": "Handle",
+     "parent": "SM_ST001_B02_DistributionPanel",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on Door",
+     "bbox_mm": [
+      22.0,
+      24.0,
+      140.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B02-04",
+     "object_name": "SM_ST001_B02_IndicatorLamps",
+     "part": "IndicatorLamps",
+     "parent": "SM_ST001_B02_DistributionPanel",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "through Door",
+     "bbox_mm": [
+      264.0,
+      23.0,
+      48.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B02-05",
+     "object_name": "SM_ST001_B02_Hinges",
+     "part": "Hinges",
+     "parent": "SM_ST001_B02_DistributionPanel",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "door to body",
+     "bbox_mm": [
+      14.0,
+      14.2,
+      728.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "B02-06",
+     "object_name": "SM_ST001_B02_MountingLugs",
+     "part": "MountingLugs",
+     "parent": "SM_ST001_B02_DistributionPanel",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "back face",
+     "bbox_mm": [
+      490.0,
+      8.0,
+      962.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "B02-07",
+     "object_name": "SM_ST001_B02_TerminalStrip",
+     "part": "TerminalStrip",
+     "parent": "SM_ST001_B02_DistributionPanel",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "PLANNED",
+     "connection": "interior",
+     "bbox_mm": null,
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "B02-08",
+     "object_name": "SM_ST001_B02_CableGlands",
+     "part": "CableGlands",
+     "parent": "SM_ST001_B02_DistributionPanel",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "bottom",
+     "bbox_mm": [
+      368.5,
+      56.0,
+      28.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "B03",
+   "asset_name": "Transformer Unit",
+   "category": "Electrical Systems",
+   "priority": "P2",
+   "root_object": "SM_ST001_B03_TransformerUnit",
+   "collection": "ST001_B03_TransformerUnit",
+   "dimensions_mm": {
+    "width_x": 1200,
+    "depth_y": 904,
+    "height_z": 1395
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "NONE",
+   "pivot": "Centre of footprint on floor (Z=0); front faces -Y",
+   "connection": "Three top bushings",
+   "materials": [
+    "M_ST001_PaintedSteel_Grey",
+    "M_ST001_Brass",
+    "M_ST001_Plastic_Industrial",
+    "M_ST001_PaintedSteel_Dark"
+   ],
+   "material_classes": [
+    "Brass",
+    "Industrial plastic",
+    "Painted steel"
+   ],
+   "texture_resolution_px": 4096,
+   "sockets": [],
+   "components": [
+    {
+     "component_id": "B03-01",
+     "object_name": "SM_ST001_B03_BaseFrame",
+     "part": "BaseFrame",
+     "parent": "SM_ST001_B03_TransformerUnit",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "floor contact",
+     "bbox_mm": [
+      1200.0,
+      900.0,
+      100.0
+     ],
+     "materials": [
+      "M_ST001_PaintedSteel_Dark"
+     ],
+     "material_classes": [
+      "Painted steel"
+     ],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B03-02",
+     "object_name": "SM_ST001_B03_MainTank",
+     "part": "MainTank",
+     "parent": "SM_ST001_B03_TransformerUnit",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on BaseFrame",
+     "bbox_mm": [
+      930.0,
+      650.0,
+      950.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B03-03",
+     "object_name": "SM_ST001_B03_RadiatorFins",
+     "part": "RadiatorFins",
+     "parent": "SM_ST001_B03_TransformerUnit",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "front and rear of MainTank",
+     "bbox_mm": [
+      777.0,
+      904.0,
+      750.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B03-04",
+     "object_name": "SM_ST001_B03_Bushings",
+     "part": "Bushings",
+     "parent": "SM_ST001_B03_TransformerUnit",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "three, on tank lid",
+     "bbox_mm": [
+      680.0,
+      120.0,
+      300.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B03-05",
+     "object_name": "SM_ST001_B03_TerminalCaps",
+     "part": "TerminalCaps",
+     "parent": "SM_ST001_B03_TransformerUnit",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "top of Bushings",
+     "bbox_mm": [
+      608.5,
+      56.0,
+      45.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "B03-06",
+     "object_name": "SM_ST001_B03_LiftingLugs",
+     "part": "LiftingLugs",
+     "parent": "SM_ST001_B03_TransformerUnit",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "tank lid",
+     "bbox_mm": [
+      874.0,
+      498.0,
+      59.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "B03-07",
+     "object_name": "SM_ST001_B03_EarthTerminal",
+     "part": "EarthTerminal",
+     "parent": "SM_ST001_B03_TransformerUnit",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "tank base",
+     "bbox_mm": [
+      40.0,
+      60.0,
+      50.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "B04",
+   "asset_name": "Industrial Junction Box",
+   "category": "Electrical Systems",
+   "priority": "P3",
+   "root_object": "SM_ST001_B04_IndustrialJunctionBox",
+   "collection": "ST001_B04_IndustrialJunctionBox",
+   "dimensions_mm": {
+    "width_x": 400,
+    "depth_y": 192,
+    "height_z": 460
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "NONE",
+   "pivot": "Centre of rear mounting face (Y=0); front faces -Y",
+   "connection": "Three bottom cable glands",
+   "materials": [
+    "M_ST001_PaintedSteel_Grey",
+    "M_ST001_Rubber_Black"
+   ],
+   "material_classes": [
+    "Painted steel",
+    "Rubber"
+   ],
+   "texture_resolution_px": 1024,
+   "sockets": [],
+   "components": [
+    {
+     "component_id": "B04-01",
+     "object_name": "SM_ST001_B04_BoxBody",
+     "part": "BoxBody",
+     "parent": "SM_ST001_B04_IndustrialJunctionBox",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "wall back plane",
+     "bbox_mm": [
+      400.0,
+      160.0,
+      400.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B04-02",
+     "object_name": "SM_ST001_B04_Cover",
+     "part": "Cover",
+     "parent": "SM_ST001_B04_IndustrialJunctionBox",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "screwed to body",
+     "bbox_mm": [
+      385.0,
+      16.0,
+      385.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B04-03",
+     "object_name": "SM_ST001_B04_CoverLatch",
+     "part": "CoverLatch",
+     "parent": "SM_ST001_B04_IndustrialJunctionBox",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on Cover",
+     "bbox_mm": [
+      30.0,
+      16.0,
+      80.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B04-04",
+     "object_name": "SM_ST001_B04_CableGlands",
+     "part": "CableGlands",
+     "parent": "SM_ST001_B04_IndustrialJunctionBox",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "bottom of body",
+     "bbox_mm": [
+      295.4,
+      64.0,
+      60.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B04-05",
+     "object_name": "SM_ST001_B04_TerminalBlock",
+     "part": "TerminalBlock",
+     "parent": "SM_ST001_B04_IndustrialJunctionBox",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "PLANNED",
+     "connection": "interior",
+     "bbox_mm": null,
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "B04-06",
+     "object_name": "SM_ST001_B04_CoverScrews",
+     "part": "CoverScrews",
+     "parent": "SM_ST001_B04_IndustrialJunctionBox",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "cover corners",
+     "bbox_mm": [
+      342.0,
+      7.0,
+      342.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "B05",
+   "asset_name": "Cable Distribution Cabinet",
+   "category": "Electrical Systems",
+   "priority": "P3",
+   "root_object": "SM_ST001_B05_CableDistributionCabinet",
+   "collection": "ST001_B05_CableDistributionCabinet",
+   "dimensions_mm": {
+    "width_x": 905,
+    "depth_y": 482,
+    "height_z": 1800
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "NONE",
+   "pivot": "Centre of footprint on floor (Z=0); front faces -Y",
+   "connection": "Front cable conduits",
+   "materials": [
+    "M_ST001_PaintedSteel_Grey",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_Rubber_Black",
+    "M_ST001_PaintedSteel_Dark"
+   ],
+   "material_classes": [
+    "Galvanized steel",
+    "Painted steel",
+    "Rubber"
+   ],
+   "texture_resolution_px": 2048,
+   "sockets": [],
+   "components": [
+    {
+     "component_id": "B05-01",
+     "object_name": "SM_ST001_B05_Plinth",
+     "part": "Plinth",
+     "parent": "SM_ST001_B05_CableDistributionCabinet",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "floor anchor",
+     "bbox_mm": [
+      900.0,
+      400.0,
+      100.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B05-02",
+     "object_name": "SM_ST001_B05_CabinetBody",
+     "part": "CabinetBody",
+     "parent": "SM_ST001_B05_CableDistributionCabinet",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on Plinth",
+     "bbox_mm": [
+      900.0,
+      400.0,
+      1700.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B05-03",
+     "object_name": "SM_ST001_B05_Door_L",
+     "part": "Door_L",
+     "parent": "SM_ST001_B05_CableDistributionCabinet",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "hinged",
+     "bbox_mm": [
+      420.0,
+      12.0,
+      1650.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B05-04",
+     "object_name": "SM_ST001_B05_Handle_L",
+     "part": "Handle_L",
+     "parent": "SM_ST001_B05_CableDistributionCabinet",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on Door_L",
+     "bbox_mm": [
+      22.0,
+      24.0,
+      140.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B05-05",
+     "object_name": "SM_ST001_B05_Door_R",
+     "part": "Door_R",
+     "parent": "SM_ST001_B05_CableDistributionCabinet",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "hinged",
+     "bbox_mm": [
+      420.0,
+      12.0,
+      1650.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B05-06",
+     "object_name": "SM_ST001_B05_Handle_R",
+     "part": "Handle_R",
+     "parent": "SM_ST001_B05_CableDistributionCabinet",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on Door_R",
+     "bbox_mm": [
+      22.0,
+      24.0,
+      140.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B05-07",
+     "object_name": "SM_ST001_B05_CableConduits",
+     "part": "CableConduits",
+     "parent": "SM_ST001_B05_CableDistributionCabinet",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "floor to cabinet front",
+     "bbox_mm": [
+      710.0,
+      60.0,
+      620.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "B05-08",
+     "object_name": "SM_ST001_B05_Hinges",
+     "part": "Hinges",
+     "parent": "SM_ST001_B05_CableDistributionCabinet",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "doors to body",
+     "bbox_mm": [
+      897.0,
+      14.2,
+      1304.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "B05-09",
+     "object_name": "SM_ST001_B05_ConduitClamps",
+     "part": "ConduitClamps",
+     "parent": "SM_ST001_B05_CableDistributionCabinet",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "conduit to door frame",
+     "bbox_mm": [
+      905.0,
+      82.0,
+      40.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "B05-10",
+     "object_name": "SM_ST001_B05_BusbarTerminals",
+     "part": "BusbarTerminals",
+     "parent": "SM_ST001_B05_CableDistributionCabinet",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "PLANNED",
+     "connection": "interior",
+     "bbox_mm": null,
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "C01",
+   "asset_name": "Straight Flanged Pipe",
+   "category": "Pipe Systems",
+   "priority": "P1",
+   "root_object": "SM_ST001_C01_StraightFlangedPipe",
+   "collection": "ST001_C01_StraightFlangedPipe",
+   "dimensions_mm": {
+    "width_x": 1000,
+    "depth_y": 220,
+    "height_z": 220
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "CUSTOM_MODULAR",
+   "interface_standard_status": "PROVISIONAL (not verified)",
+   "pivot": "Centre of inlet flange face (port P1); run along +X",
+   "connection": "2 x DN100 PN16; face-to-face 1000; G1/2 gauge boss at mid-span; plug is a separate child object, remove it to fit D04",
+   "materials": [
+    "M_ST001_StainlessSteel",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_Rubber_Black"
+   ],
+   "material_classes": [
+    "Galvanized steel",
+    "Rubber",
+    "Stainless steel"
+   ],
+   "texture_resolution_px": 2048,
+   "sockets": [
+    {
+     "name": "SOCKET_C01_GAUGE",
+     "port": "GAUGE",
+     "standard": "G1/2",
+     "position_mm": [
+      500.0,
+      0.0,
+      92.2
+     ],
+     "x_outward": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "z_up_ref": [
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "SOCKET_C01_P1",
+     "port": "P1",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "x_outward": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SOCKET_C01_P2",
+     "port": "P2",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      1000.0,
+      0.0,
+      0.0
+     ],
+     "x_outward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ],
+   "components": [
+    {
+     "component_id": "C01-01",
+     "object_name": "SM_ST001_C01_PipeBody",
+     "part": "PipeBody",
+     "parent": "SM_ST001_C01_StraightFlangedPipe",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "OD 114.3 wall 3.6 (solid in blockout)",
+     "bbox_mm": [
+      954.0,
+      114.3,
+      114.3
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "C01-02",
+     "object_name": "SM_ST001_C01_Flange_P1",
+     "part": "Flange_P1",
+     "parent": "SM_ST001_C01_StraightFlangedPipe",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P1",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "C01-03",
+     "object_name": "SM_ST001_C01_Flange_P2",
+     "part": "Flange_P2",
+     "parent": "SM_ST001_C01_StraightFlangedPipe",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P2",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "C01-04",
+     "object_name": "SM_ST001_C01_GaugeBoss",
+     "part": "GaugeBoss",
+     "parent": "SM_ST001_C01_StraightFlangedPipe",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "G1/2 at mid-span, socket GAUGE",
+     "bbox_mm": [
+      44.0,
+      44.0,
+      39.4
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "C01-05",
+     "object_name": "SM_ST001_C01_GaugePlug",
+     "part": "GaugePlug",
+     "parent": "SM_ST001_C01_StraightFlangedPipe",
+     "type": "removable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "separate child object, remove to fit D04",
+     "bbox_mm": [
+      27.7,
+      32.0,
+      24.0
+     ],
+     "materials": [
+      "M_ST001_Brass"
+     ],
+     "material_classes": [
+      "Brass"
+     ],
+     "previous_status": "IN_BLOCKOUT"
+    }
+   ]
+  },
+  {
+   "asset_id": "C02",
+   "asset_name": "90 Degree Pipe Elbow",
+   "category": "Pipe Systems",
+   "priority": "P1",
+   "root_object": "SM_ST001_C02_90DegreePipeElbow",
+   "collection": "ST001_C02_90DegreePipeElbow",
+   "dimensions_mm": {
+    "width_x": 360,
+    "depth_y": 220,
+    "height_z": 360
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "CUSTOM_MODULAR",
+   "interface_standard_status": "PROVISIONAL (not verified)",
+   "pivot": "Centre of inlet flange face (port P1); run along +X",
+   "connection": "2 x DN100 PN16; centre-to-face 250",
+   "materials": [
+    "M_ST001_StainlessSteel",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_Rubber_Black"
+   ],
+   "material_classes": [
+    "Galvanized steel",
+    "Rubber",
+    "Stainless steel"
+   ],
+   "texture_resolution_px": 2048,
+   "sockets": [
+    {
+     "name": "SOCKET_C02_P1",
+     "port": "P1",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "x_outward": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SOCKET_C02_P2",
+     "port": "P2",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      250.0,
+      0.0,
+      250.0
+     ],
+     "x_outward": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "z_up_ref": [
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "components": [
+    {
+     "component_id": "C02-01",
+     "object_name": "SM_ST001_C02_ElbowBody",
+     "part": "ElbowBody",
+     "parent": "SM_ST001_C02_90DegreePipeElbow",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "90 deg bend, centre-to-face 250",
+     "bbox_mm": [
+      284.2,
+      114.3,
+      284.2
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "C02-02",
+     "object_name": "SM_ST001_C02_Flange_P1",
+     "part": "Flange_P1",
+     "parent": "SM_ST001_C02_90DegreePipeElbow",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P1",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "C02-03",
+     "object_name": "SM_ST001_C02_Flange_P2",
+     "part": "Flange_P2",
+     "parent": "SM_ST001_C02_90DegreePipeElbow",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P2",
+     "bbox_mm": [
+      220.0,
+      220.0,
+      35.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    }
+   ]
+  },
+  {
+   "asset_id": "C03",
+   "asset_name": "T-Junction Pipe",
+   "category": "Pipe Systems",
+   "priority": "P1",
+   "root_object": "SM_ST001_C03_TJunctionPipe",
+   "collection": "ST001_C03_TJunctionPipe",
+   "dimensions_mm": {
+    "width_x": 500,
+    "depth_y": 220,
+    "height_z": 360
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "CUSTOM_MODULAR",
+   "interface_standard_status": "PROVISIONAL (not verified)",
+   "pivot": "Centre of inlet flange face (port P1); run along +X",
+   "connection": "3 x DN100 PN16; centre-to-face 250",
+   "materials": [
+    "M_ST001_StainlessSteel",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_Rubber_Black"
+   ],
+   "material_classes": [
+    "Galvanized steel",
+    "Rubber",
+    "Stainless steel"
+   ],
+   "texture_resolution_px": 2048,
+   "sockets": [
+    {
+     "name": "SOCKET_C03_P1",
+     "port": "P1",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "x_outward": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SOCKET_C03_P2",
+     "port": "P2",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      500.0,
+      0.0,
+      0.0
+     ],
+     "x_outward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SOCKET_C03_P3",
+     "port": "P3",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      250.0,
+      0.0,
+      250.0
+     ],
+     "x_outward": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "z_up_ref": [
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "components": [
+    {
+     "component_id": "C03-01",
+     "object_name": "SM_ST001_C03_TeeRun",
+     "part": "TeeRun",
+     "parent": "SM_ST001_C03_TJunctionPipe",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "straight run",
+     "bbox_mm": [
+      454.0,
+      114.3,
+      114.3
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "C03-02",
+     "object_name": "SM_ST001_C03_TeeBranch",
+     "part": "TeeBranch",
+     "parent": "SM_ST001_C03_TJunctionPipe",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "welded to run",
+     "bbox_mm": [
+      114.3,
+      114.3,
+      227.0
+     ],
+     "materials": [
+      "M_ST001_StainlessSteel"
+     ],
+     "material_classes": [
+      "Stainless steel"
+     ],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "C03-03",
+     "object_name": "SM_ST001_C03_Flange_P1",
+     "part": "Flange_P1",
+     "parent": "SM_ST001_C03_TJunctionPipe",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P1",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "C03-04",
+     "object_name": "SM_ST001_C03_Flange_P2",
+     "part": "Flange_P2",
+     "parent": "SM_ST001_C03_TJunctionPipe",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P2",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "C03-05",
+     "object_name": "SM_ST001_C03_Flange_P3",
+     "part": "Flange_P3",
+     "parent": "SM_ST001_C03_TJunctionPipe",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P3",
+     "bbox_mm": [
+      220.0,
+      220.0,
+      35.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    }
+   ]
+  },
+  {
+   "asset_id": "C04",
+   "asset_name": "Pipe Reducer",
+   "category": "Pipe Systems",
+   "priority": "P1",
+   "root_object": "SM_ST001_C04_PipeReducer",
+   "collection": "ST001_C04_PipeReducer",
+   "dimensions_mm": {
+    "width_x": 250,
+    "depth_y": 220,
+    "height_z": 220
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "CUSTOM_MODULAR",
+   "interface_standard_status": "PROVISIONAL (not verified)",
+   "pivot": "Centre of inlet flange face (port P1); run along +X",
+   "connection": "DN100 to DN80 PN16 concentric; face-to-face 250",
+   "materials": [
+    "M_ST001_StainlessSteel",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_Rubber_Black"
+   ],
+   "material_classes": [
+    "Galvanized steel",
+    "Rubber",
+    "Stainless steel"
+   ],
+   "texture_resolution_px": 1024,
+   "sockets": [
+    {
+     "name": "SOCKET_C04_P1",
+     "port": "P1",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "x_outward": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SOCKET_C04_P2",
+     "port": "P2",
+     "standard": "DN80 PN16",
+     "position_mm": [
+      250.0,
+      0.0,
+      0.0
+     ],
+     "x_outward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ],
+   "components": [
+    {
+     "component_id": "C04-01",
+     "object_name": "SM_ST001_C04_ReducerBody",
+     "part": "ReducerBody",
+     "parent": "SM_ST001_C04_PipeReducer",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "two necks and concentric cone",
+     "bbox_mm": [
+      204.0,
+      114.3,
+      114.3
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "C04-02",
+     "object_name": "SM_ST001_C04_Flange_P1_DN100",
+     "part": "Flange_P1_DN100",
+     "parent": "SM_ST001_C04_PipeReducer",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P1",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "C04-03",
+     "object_name": "SM_ST001_C04_Flange_P2_DN80",
+     "part": "Flange_P2_DN80",
+     "parent": "SM_ST001_C04_PipeReducer",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P2",
+     "bbox_mm": [
+      35.0,
+      200.0,
+      200.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    }
+   ]
+  },
+  {
+   "asset_id": "C05",
+   "asset_name": "Cross Connector",
+   "category": "Pipe Systems",
+   "priority": "P1",
+   "root_object": "SM_ST001_C05_CrossConnector",
+   "collection": "ST001_C05_CrossConnector",
+   "dimensions_mm": {
+    "width_x": 500,
+    "depth_y": 220,
+    "height_z": 500
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "CUSTOM_MODULAR",
+   "interface_standard_status": "PROVISIONAL (not verified)",
+   "pivot": "Centre of inlet flange face (port P1); run along +X",
+   "connection": "4 x DN100 PN16; centre-to-face 250",
+   "materials": [
+    "M_ST001_StainlessSteel",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_Rubber_Black"
+   ],
+   "material_classes": [
+    "Galvanized steel",
+    "Rubber",
+    "Stainless steel"
+   ],
+   "texture_resolution_px": 2048,
+   "sockets": [
+    {
+     "name": "SOCKET_C05_P1",
+     "port": "P1",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "x_outward": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SOCKET_C05_P2",
+     "port": "P2",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      500.0,
+      0.0,
+      0.0
+     ],
+     "x_outward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SOCKET_C05_P3",
+     "port": "P3",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      250.0,
+      0.0,
+      250.0
+     ],
+     "x_outward": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "z_up_ref": [
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "SOCKET_C05_P4",
+     "port": "P4",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      250.0,
+      0.0,
+      -250.0
+     ],
+     "x_outward": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "z_up_ref": [
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "components": [
+    {
+     "component_id": "C05-01",
+     "object_name": "SM_ST001_C05_CrossRun",
+     "part": "CrossRun",
+     "parent": "SM_ST001_C05_CrossConnector",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "X run",
+     "bbox_mm": [
+      454.0,
+      114.3,
+      114.3
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "C05-02",
+     "object_name": "SM_ST001_C05_CrossBranch",
+     "part": "CrossBranch",
+     "parent": "SM_ST001_C05_CrossConnector",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "Z run",
+     "bbox_mm": [
+      114.3,
+      114.3,
+      454.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "C05-03",
+     "object_name": "SM_ST001_C05_Flange_P1",
+     "part": "Flange_P1",
+     "parent": "SM_ST001_C05_CrossConnector",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P1",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "C05-04",
+     "object_name": "SM_ST001_C05_Flange_P2",
+     "part": "Flange_P2",
+     "parent": "SM_ST001_C05_CrossConnector",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P2",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "C05-05",
+     "object_name": "SM_ST001_C05_Flange_P3",
+     "part": "Flange_P3",
+     "parent": "SM_ST001_C05_CrossConnector",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P3",
+     "bbox_mm": [
+      220.0,
+      220.0,
+      35.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "C05-06",
+     "object_name": "SM_ST001_C05_Flange_P4",
+     "part": "Flange_P4",
+     "parent": "SM_ST001_C05_CrossConnector",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P4",
+     "bbox_mm": [
+      220.0,
+      220.0,
+      35.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    }
+   ]
+  },
+  {
+   "asset_id": "D01",
+   "asset_name": "Gate Valve",
+   "category": "Valves & Instruments",
+   "priority": "P1",
+   "root_object": "SM_ST001_D01_GateValve",
+   "collection": "ST001_D01_GateValve",
+   "dimensions_mm": {
+    "width_x": 272,
+    "depth_y": 272,
+    "height_z": 630
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "CUSTOM_MODULAR",
+   "interface_standard_status": "PROVISIONAL (not verified)",
+   "pivot": "Centre of inlet flange face (port P1); run along +X",
+   "connection": "2 x DN100 PN16; face-to-face 250",
+   "materials": [
+    "M_ST001_PaintedSteel_Grey",
+    "M_ST001_PaintedSteel_Blue",
+    "M_ST001_StainlessSteel",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_Rubber_Black"
+   ],
+   "material_classes": [
+    "Galvanized steel",
+    "Painted steel",
+    "Rubber",
+    "Stainless steel"
+   ],
+   "texture_resolution_px": 2048,
+   "sockets": [
+    {
+     "name": "SOCKET_D01_P1",
+     "port": "P1",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "x_outward": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SOCKET_D01_P2",
+     "port": "P2",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      250.0,
+      0.0,
+      0.0
+     ],
+     "x_outward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ],
+   "components": [
+    {
+     "component_id": "D01-01",
+     "object_name": "SM_ST001_D01_Flange_P1",
+     "part": "Flange_P1",
+     "parent": "SM_ST001_D01_GateValve",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P1",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D01-02",
+     "object_name": "SM_ST001_D01_Flange_P2",
+     "part": "Flange_P2",
+     "parent": "SM_ST001_D01_GateValve",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P2",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D01-03",
+     "object_name": "SM_ST001_D01_ValveBody",
+     "part": "ValveBody",
+     "parent": "SM_ST001_D01_GateValve",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "body and gate chest",
+     "bbox_mm": [
+      204.0,
+      170.0,
+      266.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D01-04",
+     "object_name": "SM_ST001_D01_Bonnet",
+     "part": "Bonnet",
+     "parent": "SM_ST001_D01_GateValve",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "bolted to body",
+     "bbox_mm": [
+      170.0,
+      170.0,
+      52.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D01-05",
+     "object_name": "SM_ST001_D01_Yoke",
+     "part": "Yoke",
+     "parent": "SM_ST001_D01_GateValve",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "on bonnet",
+     "bbox_mm": [
+      50.0,
+      140.0,
+      187.5
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D01-06",
+     "object_name": "SM_ST001_D01_Stem",
+     "part": "Stem",
+     "parent": "SM_ST001_D01_GateValve",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "translates on Z",
+     "bbox_mm": [
+      28.0,
+      28.0,
+      366.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D01-07",
+     "object_name": "SM_ST001_D01_Handwheel",
+     "part": "Handwheel",
+     "parent": "SM_ST001_D01_GateValve",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "rotates about Z, on Stem",
+     "bbox_mm": [
+      272.0,
+      272.0,
+      33.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D01-08",
+     "object_name": "SM_ST001_D01_Gate",
+     "part": "Gate",
+     "parent": "SM_ST001_D01_GateValve",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "internal wedge",
+     "bbox_mm": [
+      26.0,
+      108.0,
+      85.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "D02",
+   "asset_name": "Butterfly Valve",
+   "category": "Valves & Instruments",
+   "priority": "P1",
+   "root_object": "SM_ST001_D02_ButterflyValve",
+   "collection": "ST001_D02_ButterflyValve",
+   "dimensions_mm": {
+    "width_x": 250,
+    "depth_y": 410,
+    "height_z": 398
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "CUSTOM_MODULAR",
+   "interface_standard_status": "PROVISIONAL (not verified)",
+   "pivot": "Centre of inlet flange face (port P1); run along +X",
+   "connection": "2 x DN100 PN16 (double flanged); face-to-face 250",
+   "materials": [
+    "M_ST001_PaintedSteel_Grey",
+    "M_ST001_PaintedSteel_Blue",
+    "M_ST001_StainlessSteel",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_Rubber_Black",
+    "M_ST001_PaintedSteel_Dark"
+   ],
+   "material_classes": [
+    "Galvanized steel",
+    "Painted steel",
+    "Rubber",
+    "Stainless steel"
+   ],
+   "texture_resolution_px": 2048,
+   "sockets": [
+    {
+     "name": "SOCKET_D02_P1",
+     "port": "P1",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "x_outward": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SOCKET_D02_P2",
+     "port": "P2",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      250.0,
+      0.0,
+      0.0
+     ],
+     "x_outward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ],
+   "components": [
+    {
+     "component_id": "D02-01",
+     "object_name": "SM_ST001_D02_Flange_P1",
+     "part": "Flange_P1",
+     "parent": "SM_ST001_D02_ButterflyValve",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P1",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D02-02",
+     "object_name": "SM_ST001_D02_Flange_P2",
+     "part": "Flange_P2",
+     "parent": "SM_ST001_D02_ButterflyValve",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P2",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D02-03",
+     "object_name": "SM_ST001_D02_ValveBody",
+     "part": "ValveBody",
+     "parent": "SM_ST001_D02_ButterflyValve",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "between flanges",
+     "bbox_mm": [
+      204.0,
+      170.0,
+      170.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D02-04",
+     "object_name": "SM_ST001_D02_Neck",
+     "part": "Neck",
+     "parent": "SM_ST001_D02_ButterflyValve",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "neck and actuator pad",
+     "bbox_mm": [
+      90.0,
+      90.0,
+      142.6
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D02-05",
+     "object_name": "SM_ST001_D02_Stem",
+     "part": "Stem",
+     "parent": "SM_ST001_D02_ButterflyValve",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "rotates about Z",
+     "bbox_mm": [
+      24.0,
+      24.0,
+      348.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D02-06",
+     "object_name": "SM_ST001_D02_Lever",
+     "part": "Lever",
+     "parent": "SM_ST001_D02_ButterflyValve",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "fixed to Stem",
+     "bbox_mm": [
+      40.0,
+      300.0,
+      22.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D02-07",
+     "object_name": "SM_ST001_D02_LeverGrip",
+     "part": "LeverGrip",
+     "parent": "SM_ST001_D02_ButterflyValve",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on Lever (check attachment)",
+     "bbox_mm": [
+      36.0,
+      100.0,
+      36.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D02-08",
+     "object_name": "SM_ST001_D02_Disc",
+     "part": "Disc",
+     "parent": "SM_ST001_D02_ButterflyValve",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "internal, on Stem",
+     "bbox_mm": [
+      100.0,
+      10.0,
+      97.1
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "D03",
+   "asset_name": "Pressure Relief Valve",
+   "category": "Valves & Instruments",
+   "priority": "P1",
+   "root_object": "SM_ST001_D03_PressureReliefValve",
+   "collection": "ST001_D03_PressureReliefValve",
+   "dimensions_mm": {
+    "width_x": 360,
+    "depth_y": 220,
+    "height_z": 660
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "CUSTOM_MODULAR",
+   "interface_standard_status": "PROVISIONAL (not verified)",
+   "pivot": "Centre of inlet flange face (port INLET); inlet faces -Z, outlet faces +X",
+   "connection": "Inlet (bottom) and outlet DN100 PN16; centre-to-face 250",
+   "materials": [
+    "M_ST001_PaintedSteel_Grey",
+    "M_ST001_PaintedSteel_SafetyRed",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_Brass",
+    "M_ST001_Rubber_Black"
+   ],
+   "material_classes": [
+    "Brass",
+    "Galvanized steel",
+    "Painted steel",
+    "Rubber"
+   ],
+   "texture_resolution_px": 2048,
+   "sockets": [
+    {
+     "name": "SOCKET_D03_INLET",
+     "port": "INLET",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "x_outward": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "z_up_ref": [
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "SOCKET_D03_OUTLET",
+     "port": "OUTLET",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      250.0,
+      0.0,
+      250.0
+     ],
+     "x_outward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ],
+   "components": [
+    {
+     "component_id": "D03-01",
+     "object_name": "SM_ST001_D03_Flange_Inlet",
+     "part": "Flange_Inlet",
+     "parent": "SM_ST001_D03_PressureReliefValve",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket INLET",
+     "bbox_mm": [
+      220.0,
+      220.0,
+      35.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D03-02",
+     "object_name": "SM_ST001_D03_InletBody",
+     "part": "InletBody",
+     "parent": "SM_ST001_D03_PressureReliefValve",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "inlet leg and chamber",
+     "bbox_mm": [
+      173.5,
+      190.0,
+      322.0
+     ],
+     "materials": [
+      "M_ST001_PaintedSteel_Grey"
+     ],
+     "material_classes": [
+      "Painted steel"
+     ],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D03-03",
+     "object_name": "SM_ST001_D03_OutletBranch",
+     "part": "OutletBranch",
+     "parent": "SM_ST001_D03_PressureReliefValve",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "to outlet",
+     "bbox_mm": [
+      151.6,
+      114.3,
+      114.3
+     ],
+     "materials": [
+      "M_ST001_PaintedSteel_Grey"
+     ],
+     "material_classes": [
+      "Painted steel"
+     ],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D03-04",
+     "object_name": "SM_ST001_D03_Flange_Outlet",
+     "part": "Flange_Outlet",
+     "parent": "SM_ST001_D03_PressureReliefValve",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket OUTLET",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D03-05",
+     "object_name": "SM_ST001_D03_SpringBonnet",
+     "part": "SpringBonnet",
+     "parent": "SM_ST001_D03_PressureReliefValve",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "on chamber",
+     "bbox_mm": [
+      164.0,
+      164.0,
+      286.1
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D03-06",
+     "object_name": "SM_ST001_D03_Cap",
+     "part": "Cap",
+     "parent": "SM_ST001_D03_PressureReliefValve",
+     "type": "removable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "on bonnet",
+     "bbox_mm": [
+      52.0,
+      52.0,
+      60.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D03-07",
+     "object_name": "SM_ST001_D03_TestLever",
+     "part": "TestLever",
+     "parent": "SM_ST001_D03_PressureReliefValve",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on cap",
+     "bbox_mm": [
+      111.0,
+      19.0,
+      10.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "D03-08",
+     "object_name": "SM_ST001_D03_SpringAndDisc",
+     "part": "SpringAndDisc",
+     "parent": "SM_ST001_D03_PressureReliefValve",
+     "type": "moving",
+     "detachable": false,
+     "status": "PLANNED",
+     "connection": "internal",
+     "bbox_mm": null,
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "D04",
+   "asset_name": "Pressure Gauge",
+   "category": "Valves & Instruments",
+   "priority": "P1",
+   "root_object": "SM_ST001_D04_PressureGauge",
+   "collection": "ST001_D04_PressureGauge",
+   "dimensions_mm": {
+    "width_x": 104,
+    "depth_y": 43,
+    "height_z": 166
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "PROVISIONAL (not verified)",
+   "pivot": "Thread seating face; stem along -Z",
+   "connection": "G1/2 bottom stem; seats on C01 gauge boss; dial 100",
+   "materials": [
+    "M_ST001_PaintedSteel_SafetyRed",
+    "M_ST001_StainlessSteel",
+    "M_ST001_Brass",
+    "M_ST001_Glass_Lens"
+   ],
+   "material_classes": [
+    "Brass",
+    "Glass",
+    "Painted steel",
+    "Stainless steel"
+   ],
+   "texture_resolution_px": 1024,
+   "sockets": [
+    {
+     "name": "SOCKET_D04_STEM",
+     "port": "STEM",
+     "standard": "G1/2",
+     "position_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "x_outward": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "z_up_ref": [
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "components": [
+    {
+     "component_id": "D04-01",
+     "object_name": "SM_ST001_D04_ThreadStem",
+     "part": "ThreadStem",
+     "parent": "SM_ST001_D04_PressureGauge",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "G1/2, engages 14 mm into C01 boss",
+     "bbox_mm": [
+      21.0,
+      21.0,
+      14.0
+     ],
+     "materials": [
+      "M_ST001_Brass"
+     ],
+     "material_classes": [
+      "Brass"
+     ],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D04-02",
+     "object_name": "SM_ST001_D04_HexNut",
+     "part": "HexNut",
+     "parent": "SM_ST001_D04_PressureGauge",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "wrench flat",
+     "bbox_mm": [
+      27.7,
+      32.0,
+      30.0
+     ],
+     "materials": [
+      "M_ST001_Brass"
+     ],
+     "material_classes": [
+      "Brass"
+     ],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D04-03",
+     "object_name": "SM_ST001_D04_Neck",
+     "part": "Neck",
+     "parent": "SM_ST001_D04_PressureGauge",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "hex to case",
+     "bbox_mm": [
+      18.0,
+      18.0,
+      25.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D04-04",
+     "object_name": "SM_ST001_D04_Case",
+     "part": "Case",
+     "parent": "SM_ST001_D04_PressureGauge",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "dial 100",
+     "bbox_mm": [
+      104.0,
+      40.0,
+      104.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D04-05",
+     "object_name": "SM_ST001_D04_Lens",
+     "part": "Lens",
+     "parent": "SM_ST001_D04_PressureGauge",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "front of case",
+     "bbox_mm": [
+      96.0,
+      3.0,
+      96.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D04-06",
+     "object_name": "SM_ST001_D04_Needle",
+     "part": "Needle",
+     "parent": "SM_ST001_D04_PressureGauge",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "pivot at dial centre",
+     "bbox_mm": [
+      10.0,
+      9.2,
+      42.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D04-07",
+     "object_name": "SM_ST001_D04_DialPlate",
+     "part": "DialPlate",
+     "parent": "SM_ST001_D04_PressureGauge",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "inside case",
+     "bbox_mm": [
+      92.0,
+      6.0,
+      91.5
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "D05",
+   "asset_name": "Flow Meter",
+   "category": "Valves & Instruments",
+   "priority": "P1",
+   "root_object": "SM_ST001_D05_FlowMeter",
+   "collection": "ST001_D05_FlowMeter",
+   "dimensions_mm": {
+    "width_x": 250,
+    "depth_y": 220,
+    "height_z": 405
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "CUSTOM_MODULAR",
+   "interface_standard_status": "PROVISIONAL (not verified)",
+   "pivot": "Centre of inlet flange face (port P1); run along +X",
+   "connection": "2 x DN100 PN16; face-to-face 250",
+   "materials": [
+    "M_ST001_PaintedSteel_Grey",
+    "M_ST001_PaintedSteel_Blue",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_Rubber_Black",
+    "M_ST001_PaintedSteel_Dark"
+   ],
+   "material_classes": [
+    "Galvanized steel",
+    "Painted steel",
+    "Rubber"
+   ],
+   "texture_resolution_px": 2048,
+   "sockets": [
+    {
+     "name": "SOCKET_D05_P1",
+     "port": "P1",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "x_outward": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SOCKET_D05_P2",
+     "port": "P2",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      250.0,
+      0.0,
+      0.0
+     ],
+     "x_outward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ],
+   "components": [
+    {
+     "component_id": "D05-01",
+     "object_name": "SM_ST001_D05_Flange_P1",
+     "part": "Flange_P1",
+     "parent": "SM_ST001_D05_FlowMeter",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P1",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D05-02",
+     "object_name": "SM_ST001_D05_Flange_P2",
+     "part": "Flange_P2",
+     "parent": "SM_ST001_D05_FlowMeter",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket P2",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D05-03",
+     "object_name": "SM_ST001_D05_MeterBody",
+     "part": "MeterBody",
+     "parent": "SM_ST001_D05_FlowMeter",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "between flanges",
+     "bbox_mm": [
+      204.0,
+      196.0,
+      196.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D05-04",
+     "object_name": "SM_ST001_D05_TransmitterNeck",
+     "part": "TransmitterNeck",
+     "parent": "SM_ST001_D05_FlowMeter",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on body",
+     "bbox_mm": [
+      60.0,
+      60.0,
+      96.8
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D05-05",
+     "object_name": "SM_ST001_D05_MeterHousing",
+     "part": "MeterHousing",
+     "parent": "SM_ST001_D05_FlowMeter",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "on neck",
+     "bbox_mm": [
+      150.0,
+      110.0,
+      110.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D05-06",
+     "object_name": "SM_ST001_D05_Display",
+     "part": "Display",
+     "parent": "SM_ST001_D05_FlowMeter",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "front of housing",
+     "bbox_mm": [
+      100.0,
+      10.0,
+      64.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "D05-07",
+     "object_name": "SM_ST001_D05_CableGland",
+     "part": "CableGland",
+     "parent": "SM_ST001_D05_FlowMeter",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "housing side",
+     "bbox_mm": [
+      28.0,
+      36.0,
+      31.2
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "E01",
+   "asset_name": "Vertical Pressure Tank",
+   "category": "Industrial Storage",
+   "priority": "P2",
+   "root_object": "SM_ST001_E01_VerticalPressureTank",
+   "collection": "ST001_E01_VerticalPressureTank",
+   "dimensions_mm": {
+    "width_x": 1030,
+    "depth_y": 900,
+    "height_z": 2230
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "PROVISIONAL (not verified)",
+   "pivot": "Centre of footprint on floor (Z=0); front faces -Y",
+   "connection": "Top and side DN100 PN16",
+   "materials": [
+    "M_ST001_StainlessSteel",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_Rubber_Black"
+   ],
+   "material_classes": [
+    "Galvanized steel",
+    "Rubber",
+    "Stainless steel"
+   ],
+   "texture_resolution_px": 4096,
+   "sockets": [
+    {
+     "name": "SOCKET_E01_SIDE",
+     "port": "SIDE",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      -515.0,
+      0.0,
+      750.0
+     ],
+     "x_outward": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SOCKET_E01_TOP",
+     "port": "TOP",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      65.0,
+      0.0,
+      2230.0
+     ],
+     "x_outward": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "z_up_ref": [
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "components": [
+    {
+     "component_id": "E01-01",
+     "object_name": "SM_ST001_E01_Legs",
+     "part": "Legs",
+     "parent": "SM_ST001_E01_VerticalPressureTank",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "welded to shell, floor contact",
+     "bbox_mm": [
+      610.8,
+      610.8,
+      391.7
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E01-02",
+     "object_name": "SM_ST001_E01_Shell",
+     "part": "Shell",
+     "parent": "SM_ST001_E01_VerticalPressureTank",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "cylinder and two heads",
+     "bbox_mm": [
+      900.0,
+      900.0,
+      1803.3
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E01-03",
+     "object_name": "SM_ST001_E01_Nozzle_Top",
+     "part": "Nozzle_Top",
+     "parent": "SM_ST001_E01_VerticalPressureTank",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on top head",
+     "bbox_mm": [
+      114.3,
+      114.3,
+      106.3
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E01-04",
+     "object_name": "SM_ST001_E01_Flange_Top",
+     "part": "Flange_Top",
+     "parent": "SM_ST001_E01_VerticalPressureTank",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket TOP",
+     "bbox_mm": [
+      220.0,
+      220.0,
+      35.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E01-05",
+     "object_name": "SM_ST001_E01_Nozzle_Side",
+     "part": "Nozzle_Side",
+     "parent": "SM_ST001_E01_VerticalPressureTank",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on shell",
+     "bbox_mm": [
+      111.1,
+      114.3,
+      114.3
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E01-06",
+     "object_name": "SM_ST001_E01_Flange_Side",
+     "part": "Flange_Side",
+     "parent": "SM_ST001_E01_VerticalPressureTank",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket SIDE",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E01-07",
+     "object_name": "SM_ST001_E01_Manway",
+     "part": "Manway",
+     "parent": "SM_ST001_E01_VerticalPressureTank",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "shell",
+     "bbox_mm": [
+      260.0,
+      260.0,
+      125.3
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "E01-08",
+     "object_name": "SM_ST001_E01_DrainPlug",
+     "part": "DrainPlug",
+     "parent": "SM_ST001_E01_VerticalPressureTank",
+     "type": "removable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "bottom head",
+     "bbox_mm": [
+      69.3,
+      80.0,
+      63.5
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "E02",
+   "asset_name": "Horizontal Storage Tank",
+   "category": "Industrial Storage",
+   "priority": "P2",
+   "root_object": "SM_ST001_E02_HorizontalStorageTank",
+   "collection": "ST001_E02_HorizontalStorageTank",
+   "dimensions_mm": {
+    "width_x": 2392,
+    "depth_y": 1186,
+    "height_z": 1580
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "PROVISIONAL (not verified)",
+   "pivot": "Centre of footprint on floor (Z=0); front faces -Y",
+   "connection": "Top and end DN100 PN16",
+   "materials": [
+    "M_ST001_PaintedSteel_SafetyYellow",
+    "M_ST001_StainlessSteel",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_Rubber_Black",
+    "M_ST001_PaintedSteel_Dark"
+   ],
+   "material_classes": [
+    "Galvanized steel",
+    "Painted steel",
+    "Rubber",
+    "Stainless steel"
+   ],
+   "texture_resolution_px": 4096,
+   "sockets": [
+    {
+     "name": "SOCKET_E02_END",
+     "port": "END",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      1196.2,
+      43.0,
+      650.0
+     ],
+     "x_outward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SOCKET_E02_TOP",
+     "port": "TOP",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      -53.8,
+      43.0,
+      1580.0
+     ],
+     "x_outward": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "z_up_ref": [
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "components": [
+    {
+     "component_id": "E02-01",
+     "object_name": "SM_ST001_E02_Saddles",
+     "part": "Saddles",
+     "parent": "SM_ST001_E02_HorizontalStorageTank",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "floor contact",
+     "bbox_mm": [
+      1480.0,
+      950.0,
+      420.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E02-02",
+     "object_name": "SM_ST001_E02_Shell",
+     "part": "Shell",
+     "parent": "SM_ST001_E02_HorizontalStorageTank",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "cylinder and two heads",
+     "bbox_mm": [
+      2285.0,
+      1100.0,
+      1100.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E02-03",
+     "object_name": "SM_ST001_E02_Nozzle_Top",
+     "part": "Nozzle_Top",
+     "parent": "SM_ST001_E02_HorizontalStorageTank",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on shell",
+     "bbox_mm": [
+      114.3,
+      114.3,
+      110.1
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E02-04",
+     "object_name": "SM_ST001_E02_Flange_Top",
+     "part": "Flange_Top",
+     "parent": "SM_ST001_E02_HorizontalStorageTank",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket TOP",
+     "bbox_mm": [
+      220.0,
+      220.0,
+      35.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E02-05",
+     "object_name": "SM_ST001_E02_Nozzle_End",
+     "part": "Nozzle_End",
+     "parent": "SM_ST001_E02_HorizontalStorageTank",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on end head",
+     "bbox_mm": [
+      117.6,
+      114.3,
+      114.3
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E02-06",
+     "object_name": "SM_ST001_E02_Flange_End",
+     "part": "Flange_End",
+     "parent": "SM_ST001_E02_HorizontalStorageTank",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket END",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E02-07",
+     "object_name": "SM_ST001_E02_Ladder",
+     "part": "Ladder",
+     "parent": "SM_ST001_E02_HorizontalStorageTank",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "Stage 3+ correction: add brackets to shell",
+     "bbox_mm": [
+      472.0,
+      32.0,
+      1450.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E02-08",
+     "object_name": "SM_ST001_E02_LadderBrackets",
+     "part": "LadderBrackets",
+     "parent": "SM_ST001_E02_HorizontalStorageTank",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "ladder to shell (required)",
+     "bbox_mm": [
+      515.0,
+      145.8,
+      635.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "E02-09",
+     "object_name": "SM_ST001_E02_Manway",
+     "part": "Manway",
+     "parent": "SM_ST001_E02_HorizontalStorageTank",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "shell top",
+     "bbox_mm": [
+      350.0,
+      350.0,
+      83.3
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "E03",
+   "asset_name": "Chemical Storage Container",
+   "category": "Industrial Storage",
+   "priority": "P3",
+   "root_object": "SM_ST001_E03_ChemicalStorageContainer",
+   "collection": "ST001_E03_ChemicalStorageContainer",
+   "dimensions_mm": {
+    "width_x": 1202,
+    "depth_y": 1061,
+    "height_z": 1150
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "NONE",
+   "pivot": "Centre of footprint on floor (Z=0); front faces -Y",
+   "connection": "IBC-style; bottom drain, not DN system",
+   "materials": [
+    "M_ST001_PaintedSteel_SafetyRed",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_Plastic_Industrial",
+    "M_ST001_PaintedSteel_Dark"
+   ],
+   "material_classes": [
+    "Galvanized steel",
+    "Industrial plastic",
+    "Painted steel"
+   ],
+   "texture_resolution_px": 2048,
+   "sockets": [],
+   "components": [
+    {
+     "component_id": "E03-01",
+     "object_name": "SM_ST001_E03_Pallet",
+     "part": "Pallet",
+     "parent": "SM_ST001_E03_ChemicalStorageContainer",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "floor contact",
+     "bbox_mm": [
+      1200.0,
+      1000.0,
+      140.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E03-02",
+     "object_name": "SM_ST001_E03_Bottle",
+     "part": "Bottle",
+     "parent": "SM_ST001_E03_ChemicalStorageContainer",
+     "type": "removable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "sits inside cage on Pallet",
+     "bbox_mm": [
+      1120.0,
+      920.0,
+      940.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E03-03",
+     "object_name": "SM_ST001_E03_Cage",
+     "part": "Cage",
+     "parent": "SM_ST001_E03_ChemicalStorageContainer",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "bolted to Pallet",
+     "bbox_mm": [
+      1202.0,
+      1002.0,
+      991.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E03-04",
+     "object_name": "SM_ST001_E03_FillCap",
+     "part": "FillCap",
+     "parent": "SM_ST001_E03_ChemicalStorageContainer",
+     "type": "removable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "screwed on Bottle",
+     "bbox_mm": [
+      190.0,
+      190.0,
+      70.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E03-05",
+     "object_name": "SM_ST001_E03_DrainValve",
+     "part": "DrainValve",
+     "parent": "SM_ST001_E03_ChemicalStorageContainer",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "bottom front, not DN",
+     "bbox_mm": [
+      80.0,
+      100.0,
+      130.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    }
+   ]
+  },
+  {
+   "asset_id": "E04",
+   "asset_name": "Industrial Filter Housing",
+   "category": "Industrial Storage",
+   "priority": "P2",
+   "root_object": "SM_ST001_E04_IndustrialFilterHousing",
+   "collection": "ST001_E04_IndustrialFilterHousing",
+   "dimensions_mm": {
+    "width_x": 660,
+    "depth_y": 450,
+    "height_z": 1395
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "PROVISIONAL (not verified)",
+   "pivot": "Centre of footprint on floor (Z=0); front faces -Y",
+   "connection": "Inlet and outlet DN100 PN16",
+   "materials": [
+    "M_ST001_PaintedSteel_Blue",
+    "M_ST001_StainlessSteel",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_Rubber_Black",
+    "M_ST001_PaintedSteel_Dark"
+   ],
+   "material_classes": [
+    "Galvanized steel",
+    "Painted steel",
+    "Rubber",
+    "Stainless steel"
+   ],
+   "texture_resolution_px": 2048,
+   "sockets": [
+    {
+     "name": "SOCKET_E04_IN",
+     "port": "IN",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      -330.0,
+      0.0,
+      550.0
+     ],
+     "x_outward": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SOCKET_E04_OUT",
+     "port": "OUT",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      330.0,
+      0.0,
+      1050.0
+     ],
+     "x_outward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ],
+   "components": [
+    {
+     "component_id": "E04-01",
+     "object_name": "SM_ST001_E04_BasePlate",
+     "part": "BasePlate",
+     "parent": "SM_ST001_E04_IndustrialFilterHousing",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "floor anchor",
+     "bbox_mm": [
+      450.0,
+      450.0,
+      40.0
+     ],
+     "materials": [
+      "M_ST001_PaintedSteel_Dark"
+     ],
+     "material_classes": [
+      "Painted steel"
+     ],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E04-02",
+     "object_name": "SM_ST001_E04_Legs",
+     "part": "Legs",
+     "parent": "SM_ST001_E04_IndustrialFilterHousing",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "base to shell",
+     "bbox_mm": [
+      320.0,
+      40.0,
+      340.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E04-03",
+     "object_name": "SM_ST001_E04_Shell",
+     "part": "Shell",
+     "parent": "SM_ST001_E04_IndustrialFilterHousing",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "filter vessel",
+     "bbox_mm": [
+      380.0,
+      380.0,
+      870.0
+     ],
+     "materials": [
+      "M_ST001_GalvanizedMetal"
+     ],
+     "material_classes": [
+      "Galvanized steel"
+     ],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E04-04",
+     "object_name": "SM_ST001_E04_ClampRing",
+     "part": "ClampRing",
+     "parent": "SM_ST001_E04_IndustrialFilterHousing",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "holds Lid",
+     "bbox_mm": [
+      440.0,
+      440.0,
+      65.0
+     ],
+     "materials": [
+      "M_ST001_GalvanizedMetal"
+     ],
+     "material_classes": [
+      "Galvanized steel"
+     ],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E04-05",
+     "object_name": "SM_ST001_E04_Lid",
+     "part": "Lid",
+     "parent": "SM_ST001_E04_IndustrialFilterHousing",
+     "type": "removable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "for cartridge service",
+     "bbox_mm": [
+      380.0,
+      380.0,
+      95.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E04-06",
+     "object_name": "SM_ST001_E04_Nozzle_In",
+     "part": "Nozzle_In",
+     "parent": "SM_ST001_E04_IndustrialFilterHousing",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on shell",
+     "bbox_mm": [
+      125.9,
+      114.3,
+      114.3
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E04-07",
+     "object_name": "SM_ST001_E04_Flange_In",
+     "part": "Flange_In",
+     "parent": "SM_ST001_E04_IndustrialFilterHousing",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket IN",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E04-08",
+     "object_name": "SM_ST001_E04_Nozzle_Out",
+     "part": "Nozzle_Out",
+     "parent": "SM_ST001_E04_IndustrialFilterHousing",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on shell",
+     "bbox_mm": [
+      125.9,
+      114.3,
+      114.3
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E04-09",
+     "object_name": "SM_ST001_E04_Flange_Out",
+     "part": "Flange_Out",
+     "parent": "SM_ST001_E04_IndustrialFilterHousing",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket OUT",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E04-10",
+     "object_name": "SM_ST001_E04_FilterCartridge",
+     "part": "FilterCartridge",
+     "parent": "SM_ST001_E04_IndustrialFilterHousing",
+     "type": "removable",
+     "detachable": true,
+     "status": "PLANNED",
+     "connection": "internal",
+     "bbox_mm": null,
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "E05",
+   "asset_name": "Water Treatment Vessel",
+   "category": "Industrial Storage",
+   "priority": "P3",
+   "root_object": "SM_ST001_E05_WaterTreatmentVessel",
+   "collection": "ST001_E05_WaterTreatmentVessel",
+   "dimensions_mm": {
+    "width_x": 1700,
+    "depth_y": 710,
+    "height_z": 1770
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "PROVISIONAL (not verified)",
+   "pivot": "Centre of footprint on floor (Z=0); front faces -Y",
+   "connection": "Inlet and outlet DN100 PN16",
+   "materials": [
+    "M_ST001_PaintedSteel_Blue",
+    "M_ST001_StainlessSteel",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_Rubber_Black",
+    "M_ST001_Plastic_Industrial",
+    "M_ST001_PaintedSteel_Dark"
+   ],
+   "material_classes": [
+    "Galvanized steel",
+    "Industrial plastic",
+    "Painted steel",
+    "Rubber",
+    "Stainless steel"
+   ],
+   "texture_resolution_px": 4096,
+   "sockets": [
+    {
+     "name": "SOCKET_E05_IN",
+     "port": "IN",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      -800.0,
+      -5.0,
+      1660.0
+     ],
+     "x_outward": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "name": "SOCKET_E05_OUT",
+     "port": "OUT",
+     "standard": "DN100 PN16",
+     "position_mm": [
+      -800.0,
+      245.0,
+      300.0
+     ],
+     "x_outward": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "z_up_ref": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ],
+   "components": [
+    {
+     "component_id": "E05-01",
+     "object_name": "SM_ST001_E05_Skid",
+     "part": "Skid",
+     "parent": "SM_ST001_E05_WaterTreatmentVessel",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "floor contact",
+     "bbox_mm": [
+      1700.0,
+      700.0,
+      100.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E05-02",
+     "object_name": "SM_ST001_E05_Vessel_1",
+     "part": "Vessel_1",
+     "parent": "SM_ST001_E05_WaterTreatmentVessel",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "on Skid",
+     "bbox_mm": [
+      380.0,
+      380.0,
+      1494.2
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E05-03",
+     "object_name": "SM_ST001_E05_Vessel_2",
+     "part": "Vessel_2",
+     "parent": "SM_ST001_E05_WaterTreatmentVessel",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "on Skid",
+     "bbox_mm": [
+      380.0,
+      380.0,
+      1494.2
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E05-04",
+     "object_name": "SM_ST001_E05_Vessel_3",
+     "part": "Vessel_3",
+     "parent": "SM_ST001_E05_WaterTreatmentVessel",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "on Skid",
+     "bbox_mm": [
+      380.0,
+      380.0,
+      1494.2
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E05-05",
+     "object_name": "SM_ST001_E05_Header_In",
+     "part": "Header_In",
+     "parent": "SM_ST001_E05_WaterTreatmentVessel",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "joins vessel tops",
+     "bbox_mm": [
+      1377.0,
+      114.3,
+      114.3
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E05-06",
+     "object_name": "SM_ST001_E05_Flange_In",
+     "part": "Flange_In",
+     "parent": "SM_ST001_E05_WaterTreatmentVessel",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket IN",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E05-07",
+     "object_name": "SM_ST001_E05_Header_Out",
+     "part": "Header_Out",
+     "parent": "SM_ST001_E05_WaterTreatmentVessel",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "lower manifold",
+     "bbox_mm": [
+      1377.0,
+      114.3,
+      114.3
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E05-08",
+     "object_name": "SM_ST001_E05_Flange_Out",
+     "part": "Flange_Out",
+     "parent": "SM_ST001_E05_WaterTreatmentVessel",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "socket OUT",
+     "bbox_mm": [
+      35.0,
+      220.0,
+      220.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E05-09",
+     "object_name": "SM_ST001_E05_PanelPost",
+     "part": "PanelPost",
+     "parent": "SM_ST001_E05_WaterTreatmentVessel",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on Skid",
+     "bbox_mm": [
+      120.0,
+      120.0,
+      1100.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E05-10",
+     "object_name": "SM_ST001_E05_ControlBox",
+     "part": "ControlBox",
+     "parent": "SM_ST001_E05_WaterTreatmentVessel",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "on PanelPost",
+     "bbox_mm": [
+      260.0,
+      160.0,
+      420.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "E05-11",
+     "object_name": "SM_ST001_E05_VesselSupports",
+     "part": "VesselSupports",
+     "parent": "SM_ST001_E05_WaterTreatmentVessel",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "vessel to skid",
+     "bbox_mm": [
+      1230.0,
+      290.0,
+      58.8
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "E05-12",
+     "object_name": "SM_ST001_E05_OutletBranches",
+     "part": "OutletBranches",
+     "parent": "SM_ST001_E05_WaterTreatmentVessel",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "vessel to Header_Out",
+     "bbox_mm": [
+      1020.0,
+      23.6,
+      80.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "F01",
+   "asset_name": "Cable Reel",
+   "category": "Utility Accessories",
+   "priority": "P3",
+   "root_object": "SM_ST001_F01_CableReel",
+   "collection": "ST001_F01_CableReel",
+   "dimensions_mm": {
+    "width_x": 600,
+    "depth_y": 550,
+    "height_z": 660
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "NONE",
+   "pivot": "Centre of footprint on floor (Z=0); front faces -Y",
+   "connection": "Free standing",
+   "materials": [
+    "M_ST001_PaintedSteel_SafetyYellow",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_Rubber_Black",
+    "M_ST001_PaintedSteel_Dark"
+   ],
+   "material_classes": [
+    "Galvanized steel",
+    "Painted steel",
+    "Rubber"
+   ],
+   "texture_resolution_px": 2048,
+   "sockets": [],
+   "components": [
+    {
+     "component_id": "F01-01",
+     "object_name": "SM_ST001_F01_SideDiscs",
+     "part": "SideDiscs",
+     "parent": "SM_ST001_F01_CableReel",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on drum",
+     "bbox_mm": [
+      600.0,
+      364.0,
+      600.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F01-02",
+     "object_name": "SM_ST001_F01_Legs",
+     "part": "Legs",
+     "parent": "SM_ST001_F01_CableReel",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "frame",
+     "bbox_mm": [
+      507.7,
+      495.0,
+      391.1
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F01-03",
+     "object_name": "SM_ST001_F01_Drum",
+     "part": "Drum",
+     "parent": "SM_ST001_F01_CableReel",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "rotates on Y",
+     "bbox_mm": [
+      420.0,
+      316.0,
+      420.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F01-04",
+     "object_name": "SM_ST001_F01_Axle",
+     "part": "Axle",
+     "parent": "SM_ST001_F01_CableReel",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "through drum",
+     "bbox_mm": [
+      50.0,
+      500.0,
+      50.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F01-05",
+     "object_name": "SM_ST001_F01_FootBars",
+     "part": "FootBars",
+     "parent": "SM_ST001_F01_CableReel",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "floor contact",
+     "bbox_mm": [
+      516.0,
+      496.0,
+      36.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F01-06",
+     "object_name": "SM_ST001_F01_Cable",
+     "part": "Cable",
+     "parent": "SM_ST001_F01_CableReel",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "wound on drum",
+     "bbox_mm": [
+      469.0,
+      300.0,
+      469.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "F01-07",
+     "object_name": "SM_ST001_F01_CrankHandle",
+     "part": "CrankHandle",
+     "parent": "SM_ST001_F01_CableReel",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on disc",
+     "bbox_mm": [
+      36.0,
+      118.0,
+      36.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "F02",
+   "asset_name": "Industrial Work Light",
+   "category": "Utility Accessories",
+   "priority": "P3",
+   "root_object": "SM_ST001_F02_IndustrialWorkLight",
+   "collection": "ST001_F02_IndustrialWorkLight",
+   "dimensions_mm": {
+    "width_x": 800,
+    "depth_y": 686,
+    "height_z": 1820
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "NONE",
+   "pivot": "Centre of footprint on floor (Z=0); front faces -Y",
+   "connection": "Free standing tripod",
+   "materials": [
+    "M_ST001_PaintedSteel_SafetyYellow",
+    "M_ST001_PaintedSteel_Dark",
+    "M_ST001_Glass_Lens"
+   ],
+   "material_classes": [
+    "Glass",
+    "Painted steel"
+   ],
+   "texture_resolution_px": 2048,
+   "sockets": [],
+   "components": [
+    {
+     "component_id": "F02-01",
+     "object_name": "SM_ST001_F02_TripodLegs",
+     "part": "TripodLegs",
+     "parent": "SM_ST001_F02_IndustrialWorkLight",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "fold at hub",
+     "bbox_mm": [
+      783.5,
+      686.0,
+      570.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F02-02",
+     "object_name": "SM_ST001_F02_Mast",
+     "part": "Mast",
+     "parent": "SM_ST001_F02_IndustrialWorkLight",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "telescopic",
+     "bbox_mm": [
+      44.0,
+      44.0,
+      980.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F02-03",
+     "object_name": "SM_ST001_F02_Crossbar",
+     "part": "Crossbar",
+     "parent": "SM_ST001_F02_IndustrialWorkLight",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "on Mast",
+     "bbox_mm": [
+      560.0,
+      64.0,
+      55.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F02-04",
+     "object_name": "SM_ST001_F02_LampHousing_L",
+     "part": "LampHousing_L",
+     "parent": "SM_ST001_F02_IndustrialWorkLight",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "on Crossbar",
+     "bbox_mm": [
+      320.0,
+      102.0,
+      260.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F02-05",
+     "object_name": "SM_ST001_F02_Lens_L",
+     "part": "Lens_L",
+     "parent": "SM_ST001_F02_IndustrialWorkLight",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "front of housing",
+     "bbox_mm": [
+      280.0,
+      8.0,
+      200.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F02-06",
+     "object_name": "SM_ST001_F02_LampHousing_R",
+     "part": "LampHousing_R",
+     "parent": "SM_ST001_F02_IndustrialWorkLight",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "on Crossbar",
+     "bbox_mm": [
+      320.0,
+      102.0,
+      260.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F02-07",
+     "object_name": "SM_ST001_F02_Lens_R",
+     "part": "Lens_R",
+     "parent": "SM_ST001_F02_IndustrialWorkLight",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "front of housing",
+     "bbox_mm": [
+      280.0,
+      8.0,
+      200.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F02-08",
+     "object_name": "SM_ST001_F02_PowerCable",
+     "part": "PowerCable",
+     "parent": "SM_ST001_F02_IndustrialWorkLight",
+     "type": "removable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "along Mast",
+     "bbox_mm": [
+      63.3,
+      24.8,
+      902.1
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "F03",
+   "asset_name": "Emergency Power Box",
+   "category": "Utility Accessories",
+   "priority": "P3",
+   "root_object": "SM_ST001_F03_EmergencyPowerBox",
+   "collection": "ST001_F03_EmergencyPowerBox",
+   "dimensions_mm": {
+    "width_x": 500,
+    "depth_y": 286,
+    "height_z": 650
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "NONE",
+   "pivot": "Centre of rear mounting face (Y=0); front faces -Y",
+   "connection": "Wall mounted",
+   "materials": [
+    "M_ST001_PaintedSteel_SafetyYellow",
+    "M_ST001_PaintedSteel_SafetyRed",
+    "M_ST001_Rubber_Black"
+   ],
+   "material_classes": [
+    "Painted steel",
+    "Rubber"
+   ],
+   "texture_resolution_px": 1024,
+   "sockets": [],
+   "components": [
+    {
+     "component_id": "F03-01",
+     "object_name": "SM_ST001_F03_BoxBody",
+     "part": "BoxBody",
+     "parent": "SM_ST001_F03_EmergencyPowerBox",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "wall back plane",
+     "bbox_mm": [
+      500.0,
+      250.0,
+      650.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F03-02",
+     "object_name": "SM_ST001_F03_Door",
+     "part": "Door",
+     "parent": "SM_ST001_F03_EmergencyPowerBox",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "hinged",
+     "bbox_mm": [
+      470.0,
+      12.0,
+      600.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F03-03",
+     "object_name": "SM_ST001_F03_Handle",
+     "part": "Handle",
+     "parent": "SM_ST001_F03_EmergencyPowerBox",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on Door",
+     "bbox_mm": [
+      22.0,
+      24.0,
+      140.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F03-04",
+     "object_name": "SM_ST001_F03_WarningSymbol",
+     "part": "WarningSymbol",
+     "parent": "SM_ST001_F03_EmergencyPowerBox",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on Door (decal at texture stage)",
+     "bbox_mm": [
+      140.0,
+      0.8,
+      125.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F03-05",
+     "object_name": "SM_ST001_F03_Hinges",
+     "part": "Hinges",
+     "parent": "SM_ST001_F03_EmergencyPowerBox",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "door to body",
+     "bbox_mm": [
+      14.0,
+      14.2,
+      548.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "F03-06",
+     "object_name": "SM_ST001_F03_Sockets",
+     "part": "Sockets",
+     "parent": "SM_ST001_F03_EmergencyPowerBox",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "PLANNED",
+     "connection": "interior",
+     "bbox_mm": null,
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "F04",
+   "asset_name": "Wall-mounted Hose Reel",
+   "category": "Utility Accessories",
+   "priority": "P3",
+   "root_object": "SM_ST001_F04_WallmountedHoseReel",
+   "collection": "ST001_F04_WallmountedHoseReel",
+   "dimensions_mm": {
+    "width_x": 558,
+    "depth_y": 295,
+    "height_z": 770
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "NONE",
+   "pivot": "Centre of rear mounting face (Y=0); front faces -Y",
+   "connection": "Wall mounted",
+   "materials": [
+    "M_ST001_PaintedSteel_SafetyRed",
+    "M_ST001_GalvanizedMetal",
+    "M_ST001_Brass",
+    "M_ST001_Rubber_Black",
+    "M_ST001_PaintedSteel_Dark"
+   ],
+   "material_classes": [
+    "Brass",
+    "Galvanized steel",
+    "Painted steel",
+    "Rubber"
+   ],
+   "texture_resolution_px": 2048,
+   "sockets": [],
+   "components": [
+    {
+     "component_id": "F04-01",
+     "object_name": "SM_ST001_F04_WallBracket",
+     "part": "WallBracket",
+     "parent": "SM_ST001_F04_WallmountedHoseReel",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "wall back plane",
+     "bbox_mm": [
+      300.0,
+      20.0,
+      400.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F04-02",
+     "object_name": "SM_ST001_F04_ReelDiscs",
+     "part": "ReelDiscs",
+     "parent": "SM_ST001_F04_WallmountedHoseReel",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "rotate on Y",
+     "bbox_mm": [
+      540.0,
+      160.0,
+      540.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F04-03",
+     "object_name": "SM_ST001_F04_Drum",
+     "part": "Drum",
+     "parent": "SM_ST001_F04_WallmountedHoseReel",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "with discs",
+     "bbox_mm": [
+      380.0,
+      120.0,
+      380.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F04-04",
+     "object_name": "SM_ST001_F04_Hub",
+     "part": "Hub",
+     "parent": "SM_ST001_F04_WallmountedHoseReel",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on WallBracket",
+     "bbox_mm": [
+      100.0,
+      220.0,
+      100.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F04-05",
+     "object_name": "SM_ST001_F04_Hose",
+     "part": "Hose",
+     "parent": "SM_ST001_F04_WallmountedHoseReel",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "from drum",
+     "bbox_mm": [
+      104.4,
+      36.0,
+      381.2
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F04-06",
+     "object_name": "SM_ST001_F04_Nozzle",
+     "part": "Nozzle",
+     "parent": "SM_ST001_F04_WallmountedHoseReel",
+     "type": "removable",
+     "detachable": true,
+     "status": "MODELED_STAGE3",
+     "connection": "hose end",
+     "bbox_mm": [
+      56.0,
+      56.0,
+      80.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F04-07",
+     "object_name": "SM_ST001_F04_CrankHandle",
+     "part": "CrankHandle",
+     "parent": "SM_ST001_F04_WallmountedHoseReel",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on front disc",
+     "bbox_mm": [
+      34.0,
+      85.0,
+      34.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  },
+  {
+   "asset_id": "F05",
+   "asset_name": "Industrial Safety Cabinet",
+   "category": "Utility Accessories",
+   "priority": "P3",
+   "root_object": "SM_ST001_F05_IndustrialSafetyCabinet",
+   "collection": "ST001_F05_IndustrialSafetyCabinet",
+   "dimensions_mm": {
+    "width_x": 900,
+    "depth_y": 486,
+    "height_z": 1800
+   },
+   "dimension_status": "PROPOSED",
+   "dimension_type": "PROPOSED_BLOCKOUT",
+   "interface_standard_status": "NONE",
+   "pivot": "Centre of footprint on floor (Z=0); front faces -Y",
+   "connection": "Free standing",
+   "materials": [
+    "M_ST001_PaintedSteel_SafetyYellow",
+    "M_ST001_Rubber_Black",
+    "M_ST001_PaintedSteel_Dark"
+   ],
+   "material_classes": [
+    "Painted steel",
+    "Rubber"
+   ],
+   "texture_resolution_px": 2048,
+   "sockets": [],
+   "components": [
+    {
+     "component_id": "F05-01",
+     "object_name": "SM_ST001_F05_Plinth",
+     "part": "Plinth",
+     "parent": "SM_ST001_F05_IndustrialSafetyCabinet",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "floor contact",
+     "bbox_mm": [
+      900.0,
+      450.0,
+      80.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F05-02",
+     "object_name": "SM_ST001_F05_CabinetBody",
+     "part": "CabinetBody",
+     "parent": "SM_ST001_F05_IndustrialSafetyCabinet",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on Plinth",
+     "bbox_mm": [
+      900.0,
+      450.0,
+      1720.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F05-03",
+     "object_name": "SM_ST001_F05_Door_L",
+     "part": "Door_L",
+     "parent": "SM_ST001_F05_IndustrialSafetyCabinet",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "hinged",
+     "bbox_mm": [
+      420.0,
+      12.0,
+      1670.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F05-04",
+     "object_name": "SM_ST001_F05_Handle_L",
+     "part": "Handle_L",
+     "parent": "SM_ST001_F05_IndustrialSafetyCabinet",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on Door_L",
+     "bbox_mm": [
+      22.0,
+      24.0,
+      140.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F05-05",
+     "object_name": "SM_ST001_F05_Door_R",
+     "part": "Door_R",
+     "parent": "SM_ST001_F05_IndustrialSafetyCabinet",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "hinged",
+     "bbox_mm": [
+      420.0,
+      12.0,
+      1670.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F05-06",
+     "object_name": "SM_ST001_F05_Handle_R",
+     "part": "Handle_R",
+     "parent": "SM_ST001_F05_IndustrialSafetyCabinet",
+     "type": "moving",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "on Door_R",
+     "bbox_mm": [
+      22.0,
+      24.0,
+      140.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F05-07",
+     "object_name": "SM_ST001_F05_WarningSymbol",
+     "part": "WarningSymbol",
+     "parent": "SM_ST001_F05_IndustrialSafetyCabinet",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "decal at texture stage",
+     "bbox_mm": [
+      160.0,
+      0.8,
+      140.0
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "IN_BLOCKOUT"
+    },
+    {
+     "component_id": "F05-08",
+     "object_name": "SM_ST001_F05_Hinges",
+     "part": "Hinges",
+     "parent": "SM_ST001_F05_IndustrialSafetyCabinet",
+     "type": "fixed",
+     "detachable": false,
+     "status": "MODELED_STAGE3",
+     "connection": "doors to body",
+     "bbox_mm": [
+      897.0,
+      14.2,
+      1318.4
+     ],
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    },
+    {
+     "component_id": "F05-09",
+     "object_name": "SM_ST001_F05_Shelves",
+     "part": "Shelves",
+     "parent": "SM_ST001_F05_IndustrialSafetyCabinet",
+     "type": "bolted/detachable",
+     "detachable": true,
+     "status": "PLANNED",
+     "connection": "interior",
+     "bbox_mm": null,
+     "materials": [],
+     "material_classes": [],
+     "previous_status": "PLANNED_STAGE3"
+    }
+   ]
+  }
+ ]
+}
