@@ -1,0 +1,66 @@
+# ST001 - Spesifikasi Teknis (DRAFT, menunggu review)
+
+Semua angka di bawah berstatus **usulan**.
+
+## 1. Scene
+- Blender 5.1.2, metric, meter, 1 unit = 1 m. Z ke atas, depan aset = -Y.
+- `ST001_Assets`: 30 aset ukuran asli, satu collection per aset di dalam 6 collection grup.
+- `ST001_Catalog`: instance berskala tampilan (tidak skala asli).
+- Kamera: `CAM_Hero`, `CAM_Catalog`, `CAM_Ortho_{Front,Back,Side,Top}`, `CAM_Detail_{A-F}`.
+- Render: Cycles + denoise, view transform Standard, 3 sun light (key, fill, rim).
+
+## 2. Penamaan
+| Jenis | Pola |
+|---|---|
+| Mesh/objek | `SM_ST001_<ID>_<Nama>` |
+| Collection | `ST001_<ID>_<Nama>` |
+| Socket | `SOCKET_<ID>_<Port>` |
+| Material | `M_ST001_<Nama>` |
+| Tekstur (stage nanti) | `T_ST001_<ID>_<BaseColor\|Roughness\|Metallic\|Normal>` |
+
+Normal map: OpenGL (+Y). BaseColor sRGB, sisanya Non-Color.
+
+## 3. Standar flange dan pipa
+Disederhanakan dari nilai nominal EN 1092-1 PN16. Cocokkan dengan dokumen standar resmi sebelum mengklaim kepatuhan di listing.
+
+| mm | DN100 | DN80 |
+|---|---|---|
+| OD flange | 220 | 200 |
+| PCD baut | 180 | 160 |
+| Lubang | 8 x 18 (M16) | 8 x 18 (M16) |
+| Tebal flange | 20 | 20 |
+| Raised face (dia. x tinggi) | 158 x 3 | 138 x 3 |
+| Pipa OD x dinding | 114.3 x 3.6 | 88.9 x 3.2 |
+| Lubang pertama | 22.5 derajat dari sumbu atas | sama |
+
+- Modul panjang 250 mm: elbow/tee/cross centre-to-face 250; reducer dan valve inline face-to-face 250; pipa lurus 1000.
+- Face-to-face valve dan flow meter diseragamkan demi modularitas, **bukan** mengikuti seri EN 558.
+- Gauge: port G1/2 pada boss di tengah C01. Mesh boss + plug masih menyatu; dipisah saat detailing.
+- Di blockout, lubang baut diwakili kepala baut di sisi belakang flange.
+
+## 4. Socket dan sambungan
+- Origin socket di pusat bidang sambung, **+X lokal = arah keluar**, +Z lokal = referensi atas.
+- Dua port tersambung bila posisinya berimpit, sumbu X berlawanan, dan roll kelipatan 45 derajat.
+- Hanya port dengan standar sama yang boleh dipasangkan.
+- Konversi sumbu di engine (glTF/FBX) belum diuji di Unity/Unreal.
+
+## 5. Pivot
+| Tipe | Aturan |
+|---|---|
+| Berdiri di lantai | Pusat tapak di Z=0 |
+| Menempel dinding | Pusat bidang belakang (Y=0) |
+| Inline (C, D01-D03, D05) | Pusat muka flange inlet; jalur ke +X |
+| Gauge D04 | Bidang dudukan ulir |
+
+Di master scene objek digeser untuk tata letak; set lokasi ke 0 saat ekspor per aset.
+
+## 6. Tekstur yang direncanakan
+4096 untuk mesin/tangki besar, 2048 untuk aset sedang, 1024 untuk aset kecil (lihat manifest). Belum ada UV maupun tekstur.
+Material saat ini hanya nilai PBR datar. Foto referensi tidak dipakai sebagai tekstur karena lisensinya belum diketahui.
+
+## 7. Temuan pada mockup
+- "Water Treatment Vessel" berlabel B05; seharusnya **E05**.
+- Contoh ortho Elbow (tampak Top) perlu digambar ulang dari model, bukan dari mockup.
+
+## 8. Belum dikerjakan
+Detailed modeling, part bergerak terpisah (handwheel, tuas, kipas), UV, tekstur, LOD, collision, ekspor FBX/OBJ, minimal 20 preview 8K, wireframe, turntable.

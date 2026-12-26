@@ -1,0 +1,102 @@
+{
+  "export_roundtrip": {
+    "A01": true,
+    "A02": true,
+    "A03": true,
+    "A04": true,
+    "A05": true,
+    "B01": true,
+    "B02": true,
+    "B03": true,
+    "B04": true,
+    "B05": true,
+    "C01": true,
+    "C02": true,
+    "C03": true,
+    "C04": true,
+    "C05": true,
+    "D01": true,
+    "D02": true,
+    "D03": true,
+    "D04": true,
+    "D05": true,
+    "E01": true,
+    "E02": true,
+    "E03": true,
+    "E04": true,
+    "E05": true,
+    "F01": true,
+    "F02": true,
+    "F03": true,
+    "F04": true,
+    "F05": true
+  },
+  "assembly": [
+    {
+      "joint": "C01.P2 -> D01.P1",
+      "gap_mm": 0.0,
+      "normals_dot": -1.0,
+      "standard_match": true
+    },
+    {
+      "joint": "D01.P2 -> C03.P1",
+      "gap_mm": 0.0,
+      "normals_dot": -1.0,
+      "standard_match": true
+    },
+    {
+      "joint": "C03.P3 -> D03.INLET",
+      "gap_mm": 0.0,
+      "normals_dot": -1.0,
+      "standard_match": true
+    },
+    {
+      "joint": "C03.P2 -> D02.P1",
+      "gap_mm": 0.0,
+      "normals_dot": -1.0,
+      "standard_match": true
+    },
+    {
+      "joint": "D02.P2 -> D05.P1",
+      "gap_mm": 0.0,
+      "normals_dot": -1.0,
+      "standard_match": true
+    },
+    {
+      "joint": "D05.P2 -> C05.P1",
+      "gap_mm": 0.0,
+      "normals_dot": -1.0,
+      "standard_match": true
+    },
+    {
+      "joint": "C05.P2 -> C04.P1",
+      "gap_mm": 0.0,
+      "normals_dot": -1.0,
+      "standard_match": true
+    },
+    {
+      "joint": "C05.P3 -> C02.P1",
+      "gap_mm": 0.0,
+      "normals_dot": -1.0,
+      "standard_match": true
+    },
+    {
+      "joint": "C02.P2 -> C01.P1",
+      "gap_mm": 0.0,
+      "normals_dot": -1.0,
+      "standard_match": true
+    },
+    {
+      "joint": "C01.GAUGE -> D04.STEM",
+      "gap_mm": 0.0,
+      "normals_dot": -1.0,
+      "standard_match": true
+    }
+  ],
+  "summary": {
+    "export_ok": 30,
+    "export_total": 30,
+    "joints_ok": 10,
+    "joints_total": 10
+  }
+}

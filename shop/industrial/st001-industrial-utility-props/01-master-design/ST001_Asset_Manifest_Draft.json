@@ -1,0 +1,1142 @@
+{
+  "product": "ST001 Industrial Utility Props Pack - Factory Systems Edition",
+  "stage": "01 Master Design Foundation (draft)",
+  "units": "millimetres",
+  "dimension_note": "All values are proposed; bounding box of the proxy blockout.",
+  "flange_standard": {
+    "DN100": {
+      "od": 220.0,
+      "pcd": 180.0,
+      "holes": 8,
+      "hole": 18.0,
+      "thk": 20.0,
+      "rf": 158.0,
+      "rfh": 3.0,
+      "pipe_od": 114.3,
+      "wall": 3.6,
+      "bolt": "M16",
+      "first_hole_deg": 22.5
+    },
+    "DN80": {
+      "od": 200.0,
+      "pcd": 160.0,
+      "holes": 8,
+      "hole": 18.0,
+      "thk": 20.0,
+      "rf": 138.0,
+      "rfh": 3.0,
+      "pipe_od": 88.9,
+      "wall": 3.2,
+      "bolt": "M16",
+      "first_hole_deg": 22.5
+    }
+  },
+  "assets": [
+    {
+      "asset_id": "A01",
+      "asset_name": "Centrifugal Water Pump",
+      "category": "Industrial Machinery",
+      "object_name": "SM_ST001_A01_CentrifugalWaterPump",
+      "width_x_mm": 1100,
+      "depth_y_mm": 420,
+      "height_z_mm": 610,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_Blue",
+        "M_ST001_StainlessSteel",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_Rubber_Black",
+        "M_ST001_PaintedSteel_Dark"
+      ],
+      "pivot_origin": "Centre of footprint on floor (Z=0); front faces -Y",
+      "connection": "Suction DN100 PN16; discharge DN80 PN16 (use C04 to step to DN100)",
+      "ports": [
+        {
+          "name": "SUCTION",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            -549.9,
+            0.0,
+            300.0
+          ],
+          "outward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "DISCHARGE",
+          "standard": "DN80 PN16",
+          "position_mm": [
+            -219.9,
+            0.0,
+            610.0
+          ],
+          "outward": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "texture_resolution_px": 4096,
+      "modeling_priority": "P1"
+    },
+    {
+      "asset_id": "A02",
+      "asset_name": "Industrial Air Compressor",
+      "category": "Industrial Machinery",
+      "object_name": "SM_ST001_A02_IndustrialAirCompressor",
+      "width_x_mm": 1423,
+      "depth_y_mm": 520,
+      "height_z_mm": 1069,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_Grey",
+        "M_ST001_Rubber_Black",
+        "M_ST001_PaintedSteel_Dark"
+      ],
+      "pivot_origin": "Centre of footprint on floor (Z=0); front faces -Y",
+      "connection": "Compressed-air outlet, not part of DN pipe system",
+      "ports": [],
+      "texture_resolution_px": 4096,
+      "modeling_priority": "P2"
+    },
+    {
+      "asset_id": "A03",
+      "asset_name": "Diesel Generator",
+      "category": "Industrial Machinery",
+      "object_name": "SM_ST001_A03_DieselGenerator",
+      "width_x_mm": 2400,
+      "depth_y_mm": 1000,
+      "height_z_mm": 1500,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_SafetyYellow",
+        "M_ST001_PaintedSteel_Dark"
+      ],
+      "pivot_origin": "Centre of footprint on floor (Z=0); front faces -Y",
+      "connection": "Exhaust and power outlet, not part of DN pipe system",
+      "ports": [],
+      "texture_resolution_px": 4096,
+      "modeling_priority": "P2"
+    },
+    {
+      "asset_id": "A04",
+      "asset_name": "Industrial Cooling Unit",
+      "category": "Industrial Machinery",
+      "object_name": "SM_ST001_A04_IndustrialCoolingUnit",
+      "width_x_mm": 2000,
+      "depth_y_mm": 1000,
+      "height_z_mm": 1455,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_Grey",
+        "M_ST001_Rubber_Black",
+        "M_ST001_PaintedSteel_Dark"
+      ],
+      "pivot_origin": "Centre of footprint on floor (Z=0); front faces -Y",
+      "connection": "No pipe ports proposed (review)",
+      "ports": [],
+      "texture_resolution_px": 4096,
+      "modeling_priority": "P3"
+    },
+    {
+      "asset_id": "A05",
+      "asset_name": "Ventilation Fan",
+      "category": "Industrial Machinery",
+      "object_name": "SM_ST001_A05_VentilationFan",
+      "width_x_mm": 1000,
+      "depth_y_mm": 253,
+      "height_z_mm": 1000,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_SafetyYellow",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_PaintedSteel_Dark"
+      ],
+      "pivot_origin": "Centre of rear mounting face (Y=0); front faces -Y",
+      "connection": "Wall opening 1000 x 1000 mm",
+      "ports": [],
+      "texture_resolution_px": 2048,
+      "modeling_priority": "P3"
+    },
+    {
+      "asset_id": "B01",
+      "asset_name": "Main Electrical Control Cabinet",
+      "category": "Electrical Systems",
+      "object_name": "SM_ST001_B01_MainElectricalControlCabinet",
+      "width_x_mm": 1200,
+      "depth_y_mm": 536,
+      "height_z_mm": 2000,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_Grey",
+        "M_ST001_PaintedSteel_SafetyYellow",
+        "M_ST001_PaintedSteel_SafetyRed",
+        "M_ST001_Brass",
+        "M_ST001_Rubber_Black",
+        "M_ST001_PaintedSteel_Dark"
+      ],
+      "pivot_origin": "Centre of footprint on floor (Z=0); front faces -Y",
+      "connection": "Cable entry from below",
+      "ports": [],
+      "texture_resolution_px": 4096,
+      "modeling_priority": "P2"
+    },
+    {
+      "asset_id": "B02",
+      "asset_name": "Distribution Panel",
+      "category": "Electrical Systems",
+      "object_name": "SM_ST001_B02_DistributionPanel",
+      "width_x_mm": 600,
+      "depth_y_mm": 257,
+      "height_z_mm": 900,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_Grey",
+        "M_ST001_PaintedSteel_SafetyYellow",
+        "M_ST001_PaintedSteel_SafetyRed",
+        "M_ST001_Brass",
+        "M_ST001_Rubber_Black"
+      ],
+      "pivot_origin": "Centre of rear mounting face (Y=0); front faces -Y",
+      "connection": "Wall mounted",
+      "ports": [],
+      "texture_resolution_px": 2048,
+      "modeling_priority": "P2"
+    },
+    {
+      "asset_id": "B03",
+      "asset_name": "Transformer Unit",
+      "category": "Electrical Systems",
+      "object_name": "SM_ST001_B03_TransformerUnit",
+      "width_x_mm": 1200,
+      "depth_y_mm": 900,
+      "height_z_mm": 1350,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_Grey",
+        "M_ST001_Brass",
+        "M_ST001_Plastic_Industrial",
+        "M_ST001_PaintedSteel_Dark"
+      ],
+      "pivot_origin": "Centre of footprint on floor (Z=0); front faces -Y",
+      "connection": "Three top bushings",
+      "ports": [],
+      "texture_resolution_px": 4096,
+      "modeling_priority": "P2"
+    },
+    {
+      "asset_id": "B04",
+      "asset_name": "Industrial Junction Box",
+      "category": "Electrical Systems",
+      "object_name": "SM_ST001_B04_IndustrialJunctionBox",
+      "width_x_mm": 400,
+      "depth_y_mm": 197,
+      "height_z_mm": 460,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_Grey",
+        "M_ST001_Rubber_Black"
+      ],
+      "pivot_origin": "Centre of rear mounting face (Y=0); front faces -Y",
+      "connection": "Three bottom cable glands",
+      "ports": [],
+      "texture_resolution_px": 1024,
+      "modeling_priority": "P3"
+    },
+    {
+      "asset_id": "B05",
+      "asset_name": "Cable Distribution Cabinet",
+      "category": "Electrical Systems",
+      "object_name": "SM_ST001_B05_CableDistributionCabinet",
+      "width_x_mm": 900,
+      "depth_y_mm": 475,
+      "height_z_mm": 1800,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_Grey",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_Rubber_Black",
+        "M_ST001_PaintedSteel_Dark"
+      ],
+      "pivot_origin": "Centre of footprint on floor (Z=0); front faces -Y",
+      "connection": "Front cable conduits",
+      "ports": [],
+      "texture_resolution_px": 2048,
+      "modeling_priority": "P3"
+    },
+    {
+      "asset_id": "C01",
+      "asset_name": "Straight Flanged Pipe",
+      "category": "Pipe Systems",
+      "object_name": "SM_ST001_C01_StraightFlangedPipe",
+      "width_x_mm": 1000,
+      "depth_y_mm": 220,
+      "height_z_mm": 220,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_StainlessSteel",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_Brass",
+        "M_ST001_Rubber_Black"
+      ],
+      "pivot_origin": "Centre of inlet flange face (port P1); run along +X",
+      "connection": "2 x DN100 PN16; face-to-face 1000; G1/2 gauge boss with plug at mid-span",
+      "ports": [
+        {
+          "name": "P1",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "P2",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            1000.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "GAUGE",
+          "standard": "G1/2",
+          "position_mm": [
+            500.0,
+            0.0,
+            92.2
+          ],
+          "outward": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "texture_resolution_px": 2048,
+      "modeling_priority": "P1"
+    },
+    {
+      "asset_id": "C02",
+      "asset_name": "90 Degree Pipe Elbow",
+      "category": "Pipe Systems",
+      "object_name": "SM_ST001_C02_90DegreePipeElbow",
+      "width_x_mm": 360,
+      "depth_y_mm": 220,
+      "height_z_mm": 360,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_StainlessSteel",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_Rubber_Black"
+      ],
+      "pivot_origin": "Centre of inlet flange face (port P1); run along +X",
+      "connection": "2 x DN100 PN16; centre-to-face 250",
+      "ports": [
+        {
+          "name": "P1",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "P2",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            250.0,
+            0.0,
+            250.0
+          ],
+          "outward": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "texture_resolution_px": 2048,
+      "modeling_priority": "P1"
+    },
+    {
+      "asset_id": "C03",
+      "asset_name": "T-Junction Pipe",
+      "category": "Pipe Systems",
+      "object_name": "SM_ST001_C03_TJunctionPipe",
+      "width_x_mm": 500,
+      "depth_y_mm": 220,
+      "height_z_mm": 360,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_StainlessSteel",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_Rubber_Black"
+      ],
+      "pivot_origin": "Centre of inlet flange face (port P1); run along +X",
+      "connection": "3 x DN100 PN16; centre-to-face 250",
+      "ports": [
+        {
+          "name": "P1",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "P2",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            500.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "P3",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            250.0,
+            0.0,
+            250.0
+          ],
+          "outward": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "texture_resolution_px": 2048,
+      "modeling_priority": "P1"
+    },
+    {
+      "asset_id": "C04",
+      "asset_name": "Pipe Reducer",
+      "category": "Pipe Systems",
+      "object_name": "SM_ST001_C04_PipeReducer",
+      "width_x_mm": 250,
+      "depth_y_mm": 220,
+      "height_z_mm": 220,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_StainlessSteel",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_Rubber_Black"
+      ],
+      "pivot_origin": "Centre of inlet flange face (port P1); run along +X",
+      "connection": "DN100 to DN80 PN16 concentric; face-to-face 250",
+      "ports": [
+        {
+          "name": "P1",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "P2",
+          "standard": "DN80 PN16",
+          "position_mm": [
+            250.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "texture_resolution_px": 1024,
+      "modeling_priority": "P1"
+    },
+    {
+      "asset_id": "C05",
+      "asset_name": "Cross Connector",
+      "category": "Pipe Systems",
+      "object_name": "SM_ST001_C05_CrossConnector",
+      "width_x_mm": 500,
+      "depth_y_mm": 220,
+      "height_z_mm": 500,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_StainlessSteel",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_Rubber_Black"
+      ],
+      "pivot_origin": "Centre of inlet flange face (port P1); run along +X",
+      "connection": "4 x DN100 PN16; centre-to-face 250",
+      "ports": [
+        {
+          "name": "P1",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "P2",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            500.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "P3",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            250.0,
+            0.0,
+            250.0
+          ],
+          "outward": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "name": "P4",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            250.0,
+            0.0,
+            -250.0
+          ],
+          "outward": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "texture_resolution_px": 2048,
+      "modeling_priority": "P1"
+    },
+    {
+      "asset_id": "D01",
+      "asset_name": "Gate Valve",
+      "category": "Valves & Instruments",
+      "object_name": "SM_ST001_D01_GateValve",
+      "width_x_mm": 271,
+      "depth_y_mm": 271,
+      "height_z_mm": 630,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_Grey",
+        "M_ST001_PaintedSteel_Blue",
+        "M_ST001_StainlessSteel",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_Rubber_Black"
+      ],
+      "pivot_origin": "Centre of inlet flange face (port P1); run along +X",
+      "connection": "2 x DN100 PN16; face-to-face 250",
+      "ports": [
+        {
+          "name": "P1",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "P2",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            250.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "texture_resolution_px": 2048,
+      "modeling_priority": "P1"
+    },
+    {
+      "asset_id": "D02",
+      "asset_name": "Butterfly Valve",
+      "category": "Valves & Instruments",
+      "object_name": "SM_ST001_D02_ButterflyValve",
+      "width_x_mm": 250,
+      "depth_y_mm": 410,
+      "height_z_mm": 398,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_Grey",
+        "M_ST001_PaintedSteel_Blue",
+        "M_ST001_StainlessSteel",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_Rubber_Black",
+        "M_ST001_PaintedSteel_Dark"
+      ],
+      "pivot_origin": "Centre of inlet flange face (port P1); run along +X",
+      "connection": "2 x DN100 PN16 (double flanged); face-to-face 250",
+      "ports": [
+        {
+          "name": "P1",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "P2",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            250.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "texture_resolution_px": 2048,
+      "modeling_priority": "P1"
+    },
+    {
+      "asset_id": "D03",
+      "asset_name": "Pressure Relief Valve",
+      "category": "Valves & Instruments",
+      "object_name": "SM_ST001_D03_PressureReliefValve",
+      "width_x_mm": 360,
+      "depth_y_mm": 220,
+      "height_z_mm": 660,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_Grey",
+        "M_ST001_PaintedSteel_SafetyRed",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_Brass",
+        "M_ST001_Rubber_Black"
+      ],
+      "pivot_origin": "Centre of inlet flange face (port P1); run along +X",
+      "connection": "Inlet (bottom) and outlet DN100 PN16; centre-to-face 250",
+      "ports": [
+        {
+          "name": "INLET",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "name": "OUTLET",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            250.0,
+            0.0,
+            250.0
+          ],
+          "outward": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "texture_resolution_px": 2048,
+      "modeling_priority": "P1"
+    },
+    {
+      "asset_id": "D04",
+      "asset_name": "Pressure Gauge",
+      "category": "Valves & Instruments",
+      "object_name": "SM_ST001_D04_PressureGauge",
+      "width_x_mm": 104,
+      "depth_y_mm": 43,
+      "height_z_mm": 166,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_SafetyRed",
+        "M_ST001_StainlessSteel",
+        "M_ST001_Brass",
+        "M_ST001_Glass_Lens"
+      ],
+      "pivot_origin": "Thread seating face; stem along -Z",
+      "connection": "G1/2 bottom stem; seats on C01 gauge boss; dial 100",
+      "ports": [
+        {
+          "name": "STEM",
+          "standard": "G1/2",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "texture_resolution_px": 1024,
+      "modeling_priority": "P1"
+    },
+    {
+      "asset_id": "D05",
+      "asset_name": "Flow Meter",
+      "category": "Valves & Instruments",
+      "object_name": "SM_ST001_D05_FlowMeter",
+      "width_x_mm": 250,
+      "depth_y_mm": 220,
+      "height_z_mm": 405,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_Grey",
+        "M_ST001_PaintedSteel_Blue",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_Rubber_Black",
+        "M_ST001_PaintedSteel_Dark"
+      ],
+      "pivot_origin": "Centre of inlet flange face (port P1); run along +X",
+      "connection": "2 x DN100 PN16; face-to-face 250",
+      "ports": [
+        {
+          "name": "P1",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "P2",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            250.0,
+            0.0,
+            0.0
+          ],
+          "outward": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "texture_resolution_px": 2048,
+      "modeling_priority": "P1"
+    },
+    {
+      "asset_id": "E01",
+      "asset_name": "Vertical Pressure Tank",
+      "category": "Industrial Storage",
+      "object_name": "SM_ST001_E01_VerticalPressureTank",
+      "width_x_mm": 1030,
+      "depth_y_mm": 900,
+      "height_z_mm": 2230,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_StainlessSteel",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_Rubber_Black"
+      ],
+      "pivot_origin": "Centre of footprint on floor (Z=0); front faces -Y",
+      "connection": "Top and side DN100 PN16",
+      "ports": [
+        {
+          "name": "TOP",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            65.1,
+            0.0,
+            2230.0
+          ],
+          "outward": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "name": "SIDE",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            -514.9,
+            0.0,
+            750.0
+          ],
+          "outward": [
+            -1,
+            0,
+            0
+          ]
+        }
+      ],
+      "texture_resolution_px": 4096,
+      "modeling_priority": "P2"
+    },
+    {
+      "asset_id": "E02",
+      "asset_name": "Horizontal Storage Tank",
+      "category": "Industrial Storage",
+      "object_name": "SM_ST001_E02_HorizontalStorageTank",
+      "width_x_mm": 2393,
+      "depth_y_mm": 1186,
+      "height_z_mm": 1580,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_SafetyYellow",
+        "M_ST001_StainlessSteel",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_Rubber_Black",
+        "M_ST001_PaintedSteel_Dark"
+      ],
+      "pivot_origin": "Centre of footprint on floor (Z=0); front faces -Y",
+      "connection": "Top and end DN100 PN16",
+      "ports": [
+        {
+          "name": "TOP",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            -53.9,
+            43.0,
+            1580.0
+          ],
+          "outward": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "name": "END",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            1196.1,
+            43.0,
+            650.0
+          ],
+          "outward": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "texture_resolution_px": 4096,
+      "modeling_priority": "P2"
+    },
+    {
+      "asset_id": "E03",
+      "asset_name": "Chemical Storage Container",
+      "category": "Industrial Storage",
+      "object_name": "SM_ST001_E03_ChemicalStorageContainer",
+      "width_x_mm": 1202,
+      "depth_y_mm": 1051,
+      "height_z_mm": 1150,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_SafetyRed",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_Plastic_Industrial",
+        "M_ST001_PaintedSteel_Dark"
+      ],
+      "pivot_origin": "Centre of footprint on floor (Z=0); front faces -Y",
+      "connection": "IBC-style; bottom drain, not DN system",
+      "ports": [],
+      "texture_resolution_px": 2048,
+      "modeling_priority": "P3"
+    },
+    {
+      "asset_id": "E04",
+      "asset_name": "Industrial Filter Housing",
+      "category": "Industrial Storage",
+      "object_name": "SM_ST001_E04_IndustrialFilterHousing",
+      "width_x_mm": 660,
+      "depth_y_mm": 450,
+      "height_z_mm": 1395,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_Blue",
+        "M_ST001_StainlessSteel",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_Rubber_Black",
+        "M_ST001_PaintedSteel_Dark"
+      ],
+      "pivot_origin": "Centre of footprint on floor (Z=0); front faces -Y",
+      "connection": "Inlet and outlet DN100 PN16",
+      "ports": [
+        {
+          "name": "IN",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            -330.0,
+            0.0,
+            550.0
+          ],
+          "outward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "OUT",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            330.0,
+            0.0,
+            1050.0
+          ],
+          "outward": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "texture_resolution_px": 2048,
+      "modeling_priority": "P2"
+    },
+    {
+      "asset_id": "E05",
+      "asset_name": "Water Treatment Vessel",
+      "category": "Industrial Storage",
+      "object_name": "SM_ST001_E05_WaterTreatmentVessel",
+      "width_x_mm": 1700,
+      "depth_y_mm": 710,
+      "height_z_mm": 1770,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_Blue",
+        "M_ST001_StainlessSteel",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_Rubber_Black",
+        "M_ST001_Plastic_Industrial",
+        "M_ST001_PaintedSteel_Dark"
+      ],
+      "pivot_origin": "Centre of footprint on floor (Z=0); front faces -Y",
+      "connection": "Inlet and outlet DN100 PN16",
+      "ports": [
+        {
+          "name": "IN",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            -800.0,
+            -5.0,
+            1660.0
+          ],
+          "outward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "OUT",
+          "standard": "DN100 PN16",
+          "position_mm": [
+            -800.0,
+            245.0,
+            300.0
+          ],
+          "outward": [
+            -1,
+            0,
+            0
+          ]
+        }
+      ],
+      "texture_resolution_px": 4096,
+      "modeling_priority": "P3"
+    },
+    {
+      "asset_id": "F01",
+      "asset_name": "Cable Reel",
+      "category": "Utility Accessories",
+      "object_name": "SM_ST001_F01_CableReel",
+      "width_x_mm": 600,
+      "depth_y_mm": 500,
+      "height_z_mm": 670,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_SafetyYellow",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_Rubber_Black",
+        "M_ST001_PaintedSteel_Dark"
+      ],
+      "pivot_origin": "Centre of footprint on floor (Z=0); front faces -Y",
+      "connection": "Free standing",
+      "ports": [],
+      "texture_resolution_px": 2048,
+      "modeling_priority": "P3"
+    },
+    {
+      "asset_id": "F02",
+      "asset_name": "Industrial Work Light",
+      "category": "Utility Accessories",
+      "object_name": "SM_ST001_F02_IndustrialWorkLight",
+      "width_x_mm": 800,
+      "depth_y_mm": 661,
+      "height_z_mm": 1811,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_SafetyYellow",
+        "M_ST001_PaintedSteel_Dark",
+        "M_ST001_Glass_Lens"
+      ],
+      "pivot_origin": "Centre of footprint on floor (Z=0); front faces -Y",
+      "connection": "Free standing tripod",
+      "ports": [],
+      "texture_resolution_px": 2048,
+      "modeling_priority": "P3"
+    },
+    {
+      "asset_id": "F03",
+      "asset_name": "Emergency Power Box",
+      "category": "Utility Accessories",
+      "object_name": "SM_ST001_F03_EmergencyPowerBox",
+      "width_x_mm": 500,
+      "depth_y_mm": 295,
+      "height_z_mm": 680,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_SafetyYellow",
+        "M_ST001_PaintedSteel_SafetyRed",
+        "M_ST001_Rubber_Black"
+      ],
+      "pivot_origin": "Centre of rear mounting face (Y=0); front faces -Y",
+      "connection": "Wall mounted",
+      "ports": [],
+      "texture_resolution_px": 1024,
+      "modeling_priority": "P3"
+    },
+    {
+      "asset_id": "F04",
+      "asset_name": "Wall-mounted Hose Reel",
+      "category": "Utility Accessories",
+      "object_name": "SM_ST001_F04_WallmountedHoseReel",
+      "width_x_mm": 555,
+      "depth_y_mm": 240,
+      "height_z_mm": 770,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_SafetyRed",
+        "M_ST001_GalvanizedMetal",
+        "M_ST001_Brass",
+        "M_ST001_Rubber_Black",
+        "M_ST001_PaintedSteel_Dark"
+      ],
+      "pivot_origin": "Centre of rear mounting face (Y=0); front faces -Y",
+      "connection": "Wall mounted",
+      "ports": [],
+      "texture_resolution_px": 2048,
+      "modeling_priority": "P3"
+    },
+    {
+      "asset_id": "F05",
+      "asset_name": "Industrial Safety Cabinet",
+      "category": "Utility Accessories",
+      "object_name": "SM_ST001_F05_IndustrialSafetyCabinet",
+      "width_x_mm": 900,
+      "depth_y_mm": 486,
+      "height_z_mm": 1800,
+      "dimension_status": "PROPOSED",
+      "main_materials": [
+        "M_ST001_PaintedSteel_SafetyYellow",
+        "M_ST001_Rubber_Black",
+        "M_ST001_PaintedSteel_Dark"
+      ],
+      "pivot_origin": "Centre of footprint on floor (Z=0); front faces -Y",
+      "connection": "Free standing",
+      "ports": [],
+      "texture_resolution_px": 2048,
+      "modeling_priority": "P3"
+    }
+  ]
+}
