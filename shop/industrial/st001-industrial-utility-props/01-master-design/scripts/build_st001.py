@@ -76,11 +76,18 @@ class Build:
                 s.bm.faces.new((a[j], a[(j+1) % seg], b[(j+1) % seg], b[j]))
         s.bm.faces.new(rings[0][::-1]); s.bm.faces.new(rings[-1])
         s._done([v for ring in rings for v in ring], mat, True)
+    def ring(s, p0, p1, r_in, r_out, mat, seg=48):
+        p0, p1 = V(p0), V(p1); q = V((0, 0, 1)).rotation_difference((p1-p0).normalized())
+        def loop(c, r): return [s.bm.verts.new(c + q @ V((r*math.cos(t), r*math.sin(t), 0))) for t in (2*math.pi*i/seg for i in range(seg))]
+        a, b_, c, d = loop(p0, r_out), loop(p1, r_out), loop(p1, r_in), loop(p0, r_in)
+        for x, y in ((a, b_), (b_, c), (c, d), (d, a)):
+            for i in range(seg): s.bm.faces.new((x[i], x[(i+1) % seg], y[(i+1) % seg], y[i]))
+        s._done(a+b_+c+d, mat)
     def flange(s, face, out, dn="DN100", mat="inox", port=True, name=None):
         """face = centre of mating plane, out = outward normal."""
         f = FL[dn]; face = V(face); o = V(out).normalized()
         a = face - o*f["rfh"]
-        s.cyl(f["rf"]/2, a, face, mat, seg=48)
+        s.ring(a, face, f["pipe_od"]/2-f["wall"], f["rf"]/2, mat)
         s.cyl(f["od"]/2, a - o*f["thk"], a, mat, seg=48)
         up = V((0, 0, 1)) if abs(o.z) < .9 else V((1, 0, 0))
         side = o.cross(up)
@@ -88,7 +95,7 @@ class Build:
             ang = math.radians(FIRST_HOLE_DEG + i*360/f["holes"])
             c = face + (up*math.cos(ang)+side*math.sin(ang))*f["pcd"]/2
             s.cyl(.012, c - o*(f["thk"]+f["rfh"]+.012), c - o*f["rfh"], "galv", seg=6)
-        s.cyl(f["pipe_od"]/2-f["wall"], face-o*.0008, face+o*.0002, "rubber", seg=32)  # bore marker
+        s.cyl(f["pipe_od"]/2-f["wall"], a, a+o*.0002, "rubber", seg=48)  # bore marker, recessed below the mating face
         if port: s.ports.append((name or f"P{len(s.ports)+1}", face, o, up, dn))
     def thread(s, face, out, name):  # G1/2 port
         face = V(face); o = V(out).normalized()
@@ -181,7 +188,6 @@ def C01(b):
     b.cyl(P, (.02, 0, 0), (.98, 0, 0), "inox")
     b.flange((0, 0, 0), (-1, 0, 0)); b.flange((1, 0, 0), (1, 0, 0))
     b.cyl(.022, (.5, 0, P-.005), (.5, 0, P+.035), "inox"); b.thread((.5, 0, P+.035), (0, 0, 1), "GAUGE")
-    b.cyl(.016, (.5, 0, P+.035), (.5, 0, P+.047), "brass", seg=6)
 def C02(b):
     b.tube(arc(), P, "inox", 32); b.flange((0, 0, 0), (-1, 0, 0)); b.flange((S, 0, S), (0, 0, 1))
 def C03(b):
@@ -302,7 +308,7 @@ INFO = {
  "B03": ("Transformer Unit", "floor", 4096, "P2", "Three top bushings"),
  "B04": ("Industrial Junction Box", "wall", 1024, "P3", "Three bottom cable glands"),
  "B05": ("Cable Distribution Cabinet", "floor", 2048, "P3", "Front cable conduits"),
- "C01": ("Straight Flanged Pipe", "inline", 2048, "P1", "2 x DN100 PN16; face-to-face 1000; G1/2 gauge boss with plug at mid-span"),
+ "C01": ("Straight Flanged Pipe", "inline", 2048, "P1", "2 x DN100 PN16; face-to-face 1000; G1/2 gauge boss at mid-span; plug is a separate child object, remove it to fit D04"),
  "C02": ("90 Degree Pipe Elbow", "inline", 2048, "P1", "2 x DN100 PN16; centre-to-face 250"),
  "C03": ("T-Junction Pipe", "inline", 2048, "P1", "3 x DN100 PN16; centre-to-face 250"),
  "C04": ("Pipe Reducer", "inline", 1024, "P1", "DN100 to DN80 PN16 concentric; face-to-face 250"),
@@ -353,6 +359,13 @@ for aid, (name, piv, tex, prio, conn) in INFO.items():
     me.materials.clear()
     for i in used: me.materials.append(M[MKEYS[i]])
     me.polygons.foreach_set("material_index", idx)
+    if aid == "C01":  # removable plug: hide or delete it when D04 is installed
+        pb = Build(); pb.cyl(.016, (0, 0, 0), (0, 0, .012), "brass", seg=6)
+        bmesh.ops.recalc_face_normals(pb.bm, faces=pb.bm.faces)
+        pm = bpy.data.meshes.new("SM_ST001_C01_GaugePlug"); pb.bm.to_mesh(pm); pb.bm.free()
+        pm.materials.append(M["brass"])
+        for p in pm.polygons: p.material_index = 0
+        plug = bpy.data.objects.new(pm.name, pm); c.objects.link(plug); plug.parent = ob; plug.location = (.5, 0, P+.035)
     ports = []
     for pname, pos, out, up, dn in b.ports:
         e = bpy.data.objects.new(f"SOCKET_{aid}_{pname}", None); e.empty_display_type = "ARROWS"; e.empty_display_size = .08
@@ -399,6 +412,9 @@ for aid, ob in objs.items():
     target = V(((col-4.5)*CW + (.12 if col >= 5 else -.12), 0, (1-row)*CH + .08))
     inst = bpy.data.objects.new(f"CAT_{aid}", ob.data); cat.collection.objects.link(inst)
     inst.matrix_world = Matrix.Translation(target - (mn+mx)/2*s) @ rot @ Matrix.Scale(s, 4)
+    for ch in (k for k in ob.children if k.type == "MESH"):
+        extra = bpy.data.objects.new(f"CAT_{ch.name}", ch.data); cat.collection.objects.link(extra)
+        extra.matrix_world = inst.matrix_world @ Matrix.Translation(ch.location)
 
 def camera(sc, name, loc, target, ortho=None, lens=50):
     c = bpy.data.cameras.new(name); o = bpy.data.objects.new(name, c); sc.collection.objects.link(o)

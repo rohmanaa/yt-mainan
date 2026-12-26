@@ -17,10 +17,11 @@ for a in man["assets"]:
     bpy.context.view_layer.update()
     meshes = [o for o in bpy.data.objects if o.type == "MESH"]
     socks = [o for o in bpy.data.objects if o.name.startswith("SOCKET_")]
-    co = [meshes[0].matrix_world @ v.co for v in meshes[0].data.vertices]
+    main = next(o for o in meshes if o.parent is None)
+    co = [main.matrix_world @ v.co for v in main.data.vertices]
     dims = [round((max(c[i] for c in co)-min(c[i] for c in co))*1000) for i in range(3)]
     want = [a["width_x_mm"], a["depth_y_mm"], a["height_z_mm"]]
-    ok = (len(meshes) == 1 and len(socks) == len(a["ports"]) and meshes[0].matrix_world.translation.length < 1e-5
+    ok = (len(meshes) == (2 if a["asset_id"] == "C01" else 1) and len(socks) == len(a["ports"]) and main.matrix_world.translation.length < 1e-5
           and all(abs(d-w) <= 1 for d, w in zip(dims, want)))
     res["export_roundtrip"][a["asset_id"]] = bool(ok)
 
@@ -53,7 +54,10 @@ v1 = mate(start, "P2", "D01", "P1"); c3 = mate(v1, "P2", "C03", "P1")
 v3 = mate(c3, "P3", "D03", "INLET")
 v2 = mate(c3, "P2", "D02", "P1"); fm = mate(v2, "P2", "D05", "P1")
 x = mate(fm, "P2", "C05", "P1"); red = mate(x, "P2", "C04", "P1")
-el = mate(x, "P3", "C02", "P1", 0); mate(el, "P2", "C01", "P1")
+el = mate(x, "P3", "C02", "P1", 0); end = mate(el, "P2", "C01", "P1")
+for ch in (k for k in assets["C01"].children if k.type == "MESH"):  # unused boss keeps its plug
+    plug = bpy.data.objects.new("plug_end", ch.data); demo.collection.objects.link(plug)
+    plug.matrix_world = end[0].matrix_world @ Matrix.Translation(ch.location)
 mate(start, "GAUGE", "D04", "STEM")
 bpy.ops.wm.save_as_mainfile(filepath=f"{tmp}/fit.blend")
 res["fit_blend"] = f"{tmp}/fit.blend"

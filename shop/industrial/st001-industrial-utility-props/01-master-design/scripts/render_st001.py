@@ -59,7 +59,7 @@ def ortho():
         for r, a in enumerate(items):
             target = bpy.data.objects[a["object_name"]]
             for o in sc.objects:
-                if o.type == "MESH": o.hide_render = o != target
+                if o.type == "MESH": o.hide_render = o != target and o.parent != target
             co = [target.matrix_world @ Vector(c) for c in target.bound_box]
             mid = sum(co, Vector())/8
             span = max(a["width_x_mm"], a["depth_y_mm"], a["height_z_mm"])/1000*1.18
@@ -101,7 +101,7 @@ def fit():
     sc.render.engine = "CYCLES"; sc.cycles.use_denoising = True; sc.view_settings.view_transform = "Standard"
     img = onbg(render(sc, 3840, 2160, 32)); d = ImageDraw.Draw(img)
     d.text((80, 60), "ST001 Modular Fit Test - C01-C05, D01-D05 snapped by socket transforms only", font=font(62, True), fill=INK)
-    d.text((80, 150), "Proxy blockout. DN100 PN16 line, C04 reducer to DN80, gauge on C01 G1/2 boss.", font=font(40), fill=ACC)
+    d.text((80, 150), "Proxy blockout. Provisional DN100 PN16 line, C04 reducer to DN80, gauge on C01 G1/2 boss.", font=font(40), fill=ACC)
     save(img, "ST001_Modular_Fit_Test.jpg")
 
 {"catalog": catalog, "ortho": ortho, "fit": fit}[sys.argv[1]]()
