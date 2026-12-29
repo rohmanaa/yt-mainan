@@ -22,6 +22,10 @@ async def test_stage06_command_tools_are_registered() -> None:
         "blender_assign_material",
         "blender_create_camera",
         "blender_set_lighting",
+        "blender_render",
+        "blender_get_render_result",
+        "blender_save_project",
+        "blender_open_project",
     }
     assert all(tool.inputSchema["type"] == "object" for tool in tools)
 

@@ -2,11 +2,13 @@ from __future__ import annotations
 
 import asyncio
 from contextlib import asynccontextmanager
+from pathlib import Path
 from typing import Any, AsyncIterator
 
 from mcp.server.fastmcp import FastMCP
 
 from bridge.config import BridgeConfig, PROJECT_ROOT
+from bridge.path_policy import resolve_workspace_path
 from bridge.protocol import BridgeError
 from bridge.server import BridgeServer
 
@@ -48,6 +50,43 @@ async def _call_blender(tool: str, arguments: dict[str, Any], timeout_seconds: i
         raise
     except Exception as error:
         return BridgeError(type(error).__name__, str(error)).as_dict()
+
+
+async def _project_path(
+    filepath: str,
+    *,
+    tool: str,
+    must_exist: bool = False,
+    overwrite: bool = False,
+) -> tuple[Path, str | None, bool]:
+    if _bridge is None:
+        raise BridgeError("BridgeNotStarted", "The MCP bridge lifespan is not running")
+    requested = Path(filepath).expanduser()
+    if not str(filepath).strip():
+        raise BridgeError("InvalidPath", "filepath must be a non-empty path")
+    workspace = _bridge.config.workspace_root
+    approved_root: str | None = None
+    try:
+        resolved = resolve_workspace_path(workspace, requested)
+    except BridgeError as error:
+        if error.code != "PathNotAllowed":
+            raise
+        resolved = requested.resolve() if requested.is_absolute() else (workspace / requested).resolve()
+        await _bridge.approvals.request(
+            "external_project_path",
+            {"tool": tool, "filepath": str(resolved), "workspace": str(workspace)},
+        )
+        approved_root = str(resolved.parent)
+    if must_exist and not resolved.is_file():
+        raise BridgeError("FileNotFound", f"project file does not exist: {resolved}")
+    overwrite_approved = False
+    if not must_exist and resolved.exists():
+        if not overwrite:
+            raise BridgeError("FileExists", f"file already exists; set overwrite=true to request approval: {resolved}")
+        if _bridge.config.require_approval_for_overwrite:
+            await _bridge.approvals.request("overwrite_project", {"tool": tool, "filepath": str(resolved)})
+        overwrite_approved = True
+    return resolved, approved_root, overwrite_approved
 
 
 @mcp.tool(description="Return the live Blender version, project, scene, and authenticated connection status.")
@@ -203,6 +242,84 @@ async def blender_set_lighting(
     if lights is not None:
         arguments["lights"] = lights
     return await _call_blender("blender_set_lighting", arguments, timeout_seconds)
+
+
+@mcp.tool(description="Render the active scene to a project-local image using a detected render engine/device.")
+async def blender_render(
+    engine: str = "CYCLES",
+    device: str = "CPU",
+    filepath: str = "renders/preview.png",
+    resolution_x: int = 1280,
+    resolution_y: int = 720,
+    resolution_percentage: int = 100,
+    samples: int = 32,
+    file_format: str = "PNG",
+    transparent: bool = False,
+    overwrite: bool = False,
+    timeout_seconds: int = 300,
+) -> dict[str, Any]:
+    """Render a real frame, honoring path and overwrite approval policy."""
+    try:
+        path, approved_root, overwrite_approved = await _project_path(
+            filepath, tool="blender_render", overwrite=overwrite
+        )
+        arguments: dict[str, Any] = {
+            "engine": engine,
+            "device": device,
+            "filepath": str(path),
+            "resolution_x": resolution_x,
+            "resolution_y": resolution_y,
+            "resolution_percentage": resolution_percentage,
+            "samples": samples,
+            "file_format": file_format,
+            "transparent": transparent,
+            "overwrite_approved": overwrite_approved,
+        }
+        if approved_root:
+            arguments["_approved_root"] = approved_root
+        return await _call_blender("blender_render", arguments, timeout_seconds)
+    except BridgeError as error:
+        return error.as_dict()
+
+
+@mcp.tool(description="Save the current Blender session as a workspace project; overwrites require a dashboard approval.")
+async def blender_save_project(
+    filepath: str = "projects/untitled.blend",
+    overwrite: bool = False,
+    timeout_seconds: int = 60,
+) -> dict[str, Any]:
+    """Save a .blend file inside the workspace or an explicitly approved path."""
+    try:
+        path, approved_root, overwrite_approved = await _project_path(
+            filepath, tool="blender_save_project", overwrite=overwrite
+        )
+        arguments: dict[str, Any] = {"filepath": str(path), "overwrite_approved": overwrite_approved}
+        if approved_root:
+            arguments["_approved_root"] = approved_root
+        return await _call_blender("blender_save_project", arguments, timeout_seconds)
+    except BridgeError as error:
+        return error.as_dict()
+
+
+@mcp.tool(description="Open an existing workspace .blend project; external paths require dashboard approval.")
+async def blender_open_project(filepath: str, timeout_seconds: int = 60) -> dict[str, Any]:
+    """Open a .blend file from the project workspace or an explicitly approved path."""
+    try:
+        path, approved_root, _overwrite_approved = await _project_path(
+            filepath, tool="blender_open_project", must_exist=True
+        )
+        arguments: dict[str, Any] = {"filepath": str(path)}
+        if approved_root:
+            arguments["_approved_root"] = approved_root
+        return await _call_blender("blender_open_project", arguments, timeout_seconds)
+    except BridgeError as error:
+        return error.as_dict()
+
+
+@mcp.tool(description="Return metadata and project-local filepath for the last successful render result.")
+async def blender_get_render_result(timeout_seconds: int = 10) -> dict[str, Any]:
+    """Get real metadata for the latest image rendered by Blender."""
+    return await _call_blender("blender_get_render_result", {}, timeout_seconds)
 
 
 def main() -> None:

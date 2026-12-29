@@ -9,6 +9,7 @@ import bpy
 
 MAX_CUSTOM_VERTICES = 100_000
 MAX_CUSTOM_FACES = 100_000
+_LAST_RENDER_RESULT: dict[str, Any] | None = None
 SUPPORTED_MODIFIERS = {"ARRAY", "BEVEL", "DECIMATE", "NODES", "SOLIDIFY", "SUBSURF", "WEIGHTED_NORMAL"}
 
 
@@ -539,6 +540,144 @@ def set_lighting(args: dict[str, Any]) -> dict[str, Any]:
     return {"preset": preset, "world": {"name": world.name, "color": list(world_color), "strength": world_strength}, "lights": [_update_light(light) for light in lights]}
 
 
+def _workspace_path(root: Path, requested: Any, approved_root: Any = None) -> Path:
+    from bridge.path_policy import resolve_workspace_path
+
+    approved_roots: list[Path] = []
+    if approved_root is not None:
+        approved_roots.append(Path(_required_name(approved_root, "approved root")).resolve())
+    return resolve_workspace_path(root, _required_name(requested, "filepath"), approved_roots)
+
+
+def save_project(args: dict[str, Any], root: Path) -> dict[str, Any]:
+    path = _workspace_path(root, args.get("filepath"), args.get("_approved_root"))
+    if path.suffix.lower() != ".blend":
+        raise ValueError("project filepath must end with .blend")
+    overwrite_approved = args.get("overwrite_approved", False)
+    if not isinstance(overwrite_approved, bool):
+        raise ValueError("overwrite approval state is invalid")
+    if path.exists() and not overwrite_approved:
+        raise ValueError("project file already exists; an explicit approval is required to overwrite it")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    result = bpy.ops.wm.save_as_mainfile(filepath=str(path), check_existing=False, compress=True)
+    if "FINISHED" not in result or not path.is_file():
+        raise RuntimeError("Blender did not save the requested project")
+    return {"saved": str(path), "bytes": path.stat().st_size, "project_file": bpy.data.filepath}
+
+
+def open_project(args: dict[str, Any], root: Path) -> dict[str, Any]:
+    path = _workspace_path(root, args.get("filepath"), args.get("_approved_root"))
+    if path.suffix.lower() != ".blend":
+        raise ValueError("project filepath must end with .blend")
+    if not path.is_file():
+        raise ValueError(f"project file does not exist: {path}")
+    result = bpy.ops.wm.open_mainfile(filepath=str(path), load_ui=False)
+    if "FINISHED" not in result:
+        raise RuntimeError("Blender did not open the requested project")
+    return {"opened": str(path), "project_file": bpy.data.filepath, "scene": bpy.context.scene.name}
+
+
+def _cycles_devices() -> tuple[list[Any], list[Any]]:
+    if not bpy.context.preferences.addons.get("cycles"):
+        result = bpy.ops.preferences.addon_enable(module="cycles")
+        if "FINISHED" not in result:
+            raise RuntimeError("Cycles add-on could not be enabled")
+    addon = bpy.context.preferences.addons.get("cycles")
+    if addon is None:
+        raise RuntimeError("Cycles preferences are unavailable")
+    addon.preferences.get_devices()
+    devices = list(addon.preferences.devices)
+    return [device for device in devices if device.type == "CPU"], [device for device in devices if device.type != "CPU"]
+
+
+def render_scene(args: dict[str, Any], root: Path) -> dict[str, Any]:
+    global _LAST_RENDER_RESULT
+    scene = bpy.context.scene
+    if scene.camera is None:
+        raise ValueError("scene has no active camera")
+    engine = str(args.get("engine", "CYCLES")).upper()
+    if engine == "AUTO":
+        engine = "CYCLES" if bpy.app.build_options.cycles else "BLENDER_EEVEE"
+    if engine not in {"BLENDER_EEVEE", "BLENDER_WORKBENCH", "CYCLES"}:
+        raise ValueError("engine must be AUTO, BLENDER_EEVEE, BLENDER_WORKBENCH, or CYCLES")
+    device = str(args.get("device", "CPU")).upper()
+    if device not in {"CPU", "GPU", "AUTO"}:
+        raise ValueError("device must be CPU, GPU, or AUTO")
+    selected_device = "CPU"
+    if engine == "CYCLES":
+        cpu_devices, gpu_devices = _cycles_devices()
+        if device == "GPU" and not gpu_devices:
+            raise RuntimeError("GPU rendering was requested, but Blender reported no GPU render device")
+        selected_device = "GPU" if device == "GPU" or (device == "AUTO" and gpu_devices) else "CPU"
+        addon = bpy.context.preferences.addons["cycles"]
+        for item in cpu_devices + gpu_devices:
+            item.use = (item.type != "CPU") if selected_device == "GPU" else (item.type == "CPU")
+        scene.cycles.device = selected_device
+    elif device == "GPU":
+        raise RuntimeError("GPU selection is not available for this non-Cycles engine")
+    resolution_x = args.get("resolution_x", 1280)
+    resolution_y = args.get("resolution_y", 720)
+    percentage = args.get("resolution_percentage", 100)
+    samples = args.get("samples", 32)
+    for field, value, minimum, maximum in (
+        ("resolution_x", resolution_x, 64, 16384),
+        ("resolution_y", resolution_y, 64, 16384),
+        ("resolution_percentage", percentage, 1, 100),
+        ("samples", samples, 1, 4096),
+    ):
+        if isinstance(value, bool) or not isinstance(value, int) or not minimum <= value <= maximum:
+            raise ValueError(f"{field} must be an integer in [{minimum}, {maximum}]")
+    filepath = _workspace_path(root, args.get("filepath", "renders/preview.png"), args.get("_approved_root"))
+    file_format = str(args.get("file_format", filepath.suffix.lstrip(".") or "PNG")).upper()
+    formats = {"PNG": ".png", "JPEG": ".jpg", "OPEN_EXR": ".exr"}
+    if file_format not in formats:
+        raise ValueError("file_format must be PNG, JPEG, or OPEN_EXR")
+    if filepath.suffix.lower() != formats[file_format]:
+        raise ValueError(f"filepath extension must match {file_format}")
+    overwrite_approved = args.get("overwrite_approved", False)
+    if not isinstance(overwrite_approved, bool):
+        raise ValueError("overwrite approval state is invalid")
+    if filepath.exists() and not overwrite_approved:
+        raise ValueError("render file already exists; an explicit approval is required to overwrite it")
+    filepath.parent.mkdir(parents=True, exist_ok=True)
+    scene.render.engine = engine
+    scene.render.resolution_x = resolution_x
+    scene.render.resolution_y = resolution_y
+    scene.render.resolution_percentage = percentage
+    if engine == "CYCLES":
+        scene.cycles.samples = samples
+    scene.render.image_settings.file_format = file_format
+    scene.render.image_settings.color_mode = "RGBA" if args.get("transparent", False) else "RGB"
+    scene.render.filepath = str(filepath)
+    result = bpy.ops.render.render(write_still=True)
+    if "FINISHED" not in result or not filepath.is_file():
+        raise RuntimeError("Blender render did not produce the requested image")
+    image_probe = bpy.data.images.load(str(filepath), check_existing=False)
+    dimensions = [int(image_probe.size[0]), int(image_probe.size[1])]
+    bpy.data.images.remove(image_probe)
+    if dimensions[0] <= 0 or dimensions[1] <= 0:
+        raise RuntimeError("Blender saved a render with invalid image dimensions")
+    _LAST_RENDER_RESULT = {
+        "filepath": str(filepath),
+        "width": dimensions[0],
+        "height": dimensions[1],
+        "bytes": filepath.stat().st_size,
+        "engine": engine,
+        "device": selected_device,
+        "samples": samples if engine == "CYCLES" else None,
+    }
+    return {"render": dict(_LAST_RENDER_RESULT), "scene": scene.name}
+
+
+def get_render_result(root: Path) -> dict[str, Any]:
+    if _LAST_RENDER_RESULT is None:
+        raise ValueError("no render result is available in this Blender session")
+    path = _workspace_path(root, _LAST_RENDER_RESULT["filepath"])
+    if not path.is_file():
+        raise ValueError("last render file is no longer available")
+    return {**_LAST_RENDER_RESULT, "exists": True}
+
+
 def dispatch_tool(tool: str, arguments: dict[str, Any], root: Path) -> dict[str, Any]:
     if tool == "blender_create_object":
         return create_object(arguments)
@@ -556,4 +695,12 @@ def dispatch_tool(tool: str, arguments: dict[str, Any], root: Path) -> dict[str,
         return create_camera(arguments)
     if tool == "blender_set_lighting":
         return set_lighting(arguments)
+    if tool == "blender_render":
+        return render_scene(arguments, root)
+    if tool == "blender_get_render_result":
+        return get_render_result(root)
+    if tool == "blender_save_project":
+        return save_project(arguments, root)
+    if tool == "blender_open_project":
+        return open_project(arguments, root)
     raise ValueError(f"Tool is not implemented by the Blender add-on: {tool}")

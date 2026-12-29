@@ -120,6 +120,10 @@ def execute_command(command: dict[str, Any]) -> dict[str, Any]:
         "blender_assign_material",
         "blender_create_camera",
         "blender_set_lighting",
+        "blender_render",
+        "blender_get_render_result",
+        "blender_save_project",
+        "blender_open_project",
     }:
         from .operations import dispatch_tool
 

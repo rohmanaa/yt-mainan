@@ -14,6 +14,7 @@ from urllib.parse import urlsplit
 from websockets.asyncio.server import ServerConnection, serve
 from websockets.http11 import Request, Response
 
+from bridge.approval import ApprovalManager
 from bridge.bus import CommandBus
 from bridge.config import BridgeConfig, PROJECT_ROOT
 from bridge.logging_setup import configure_logging
@@ -30,6 +31,7 @@ class BridgeServer:
     def __init__(self, config: BridgeConfig | None = None, *, start_http: bool = True) -> None:
         self.config = config or BridgeConfig.load_or_create(PROJECT_ROOT)
         self.bus = CommandBus(self.config.queue_limit)
+        self.approvals = ApprovalManager()
         self.logger = configure_logging(self.config.project_root)
         self.start_http = start_http
         self._loop: asyncio.AbstractEventLoop | None = None
@@ -186,6 +188,8 @@ class BridgeServer:
                         self._send(HTTPStatus.OK, self._dispatch("status"))
                     elif route == "/api/history":
                         self._send(HTTPStatus.OK, self._dispatch("history"))
+                    elif route == "/api/approvals":
+                        self._send(HTTPStatus.OK, self._dispatch("approvals"))
                     else:
                         self._send(HTTPStatus.NOT_FOUND, {"status": "error", "error": {"type": "NotFound", "message": "Unknown route"}})
                 except Exception as error:
@@ -205,10 +209,15 @@ class BridgeServer:
                         raise ValueError("Request body must be a JSON object")
                     route = urlsplit(self.path).path
                     action = {"/api/connect": "connect", "/api/disconnect": "disconnect"}.get(route)
-                    if action is None:
-                        self._send(HTTPStatus.NOT_FOUND, {"status": "error", "error": {"type": "NotFound", "message": "Unknown route"}})
+                    if action is not None:
+                        self._send(HTTPStatus.OK, self._dispatch(action))
                         return
-                    self._send(HTTPStatus.OK, self._dispatch(action))
+                    parts = route.strip("/").split("/")
+                    if len(parts) == 4 and parts[:2] == ["api", "approvals"] and parts[3] in {"approve", "deny"}:
+                        decision = {"approval_id": parts[2], "approved": parts[3] == "approve"}
+                        self._send(HTTPStatus.OK, self._dispatch("approval_decide", decision))
+                        return
+                    self._send(HTTPStatus.NOT_FOUND, {"status": "error", "error": {"type": "NotFound", "message": "Unknown route"}})
                 except (ValueError, json.JSONDecodeError) as error:
                     self._send(HTTPStatus.BAD_REQUEST, {"status": "error", "error": {"type": "InvalidRequest", "message": str(error)}})
                 except Exception as error:
@@ -234,6 +243,13 @@ class BridgeServer:
             return {"status": "ok", "bridge": self.bus.set_accepting(True)}
         if action == "disconnect":
             return {"status": "ok", "bridge": self.bus.set_accepting(False)}
+        if action == "approvals":
+            return {"status": "ok", "approvals": self.approvals.snapshot()}
+        if action == "approval_decide":
+            if not isinstance(argument, dict):
+                raise BridgeError("InvalidApproval", "approval decision must be an object")
+            resolution = self.approvals.resolve(argument.get("approval_id"), argument.get("approved"))
+            return {"status": "ok", "decision": resolution}
         raise BridgeError("UnknownDashboardAction", "Unsupported dashboard action")
 
 

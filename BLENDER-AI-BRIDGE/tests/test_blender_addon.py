@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import os
 import subprocess
+import uuid
 from pathlib import Path
 
 
@@ -10,8 +11,12 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 BLENDER_EXE = Path(r"D:\Blender Foundation\Blender 5.3\blender.exe")
 
 
-def test_addon_registers_and_executes_live_blender_operations() -> None:
+def test_addon_runs_model_material_lighting_render_and_file_roundtrip() -> None:
     assert BLENDER_EXE.is_file(), f"Blender executable not found: {BLENDER_EXE}"
+    test_id = uuid.uuid4().hex
+    texture_file = PROJECT_ROOT / "projects" / f"bridge_test_{test_id}.png"
+    render_file = PROJECT_ROOT / "renders" / f"bridge_test_{test_id}.png"
+    project_file = PROJECT_ROOT / "projects" / f"bridge_test_{test_id}.blend"
     expression = f"""
 import bpy, json, os, sys
 sys.path.insert(0, {str(PROJECT_ROOT)!r})
@@ -23,7 +28,7 @@ created = blender_addon.execute_command({{"request_id": "create-test", "tool": "
 transformed = blender_addon.execute_command({{"request_id": "transform-test", "tool": "blender_set_transform", "arguments": {{"name": "BridgeTest_Cube", "location": [3, 4, 5], "rotation_degrees": [0, 0, 90], "scale": [2, 2, 2]}}}})
 modified = blender_addon.execute_command({{"request_id": "modify-test", "tool": "blender_modify_object", "arguments": {{"name": "BridgeTest_Cube", "modifiers": [{{"type": "BEVEL", "name": "Bridge Bevel", "settings": {{"width": 0.1, "segments": 2}}}}]}}}})
 mesh_created = blender_addon.execute_command({{"request_id": "custom-mesh-test", "tool": "blender_create_object", "arguments": {{"primitive": "CUSTOM_MESH", "name": "BridgeTest_Mesh", "vertices": [[0, 0, 0], [1, 0, 0], [0, 1, 0]], "faces": [[0, 1, 2]], "collection": "BridgeTestCollection", "parent": "Camera"}}}})
-texture_path = {str(PROJECT_ROOT / 'projects' / 'bridge_test_texture.png')!r}
+texture_path = {str(texture_file)!r}
 test_image = bpy.data.images.new("BridgeTestTexture", width=2, height=2, alpha=True)
 test_image.pixels.foreach_set([1, 0, 0, 1] * 4)
 test_image.filepath_raw = texture_path
@@ -34,6 +39,13 @@ material_created = blender_addon.execute_command({{"request_id": "material-test"
 material_assigned = blender_addon.execute_command({{"request_id": "assign-material-test", "tool": "blender_assign_material", "arguments": {{"object_name": "BridgeTest_Cube", "material_name": "BridgeTest_Red"}}}})
 camera_created = blender_addon.execute_command({{"request_id": "camera-test", "tool": "blender_create_camera", "arguments": {{"name": "BridgeTest_Camera", "location": [4, -4, 3], "target": [0, 0, 0], "lens": 50, "set_active": True}}}})
 lighting = blender_addon.execute_command({{"request_id": "lighting-test", "tool": "blender_set_lighting", "arguments": {{"preset": "CUSTOM", "world_strength": 0.3, "lights": [{{"name": "BridgeTest_Area", "type": "AREA", "location": [4, -4, 4], "target": [0, 0, 0], "energy": 500, "size": 2}}, {{"name": "BridgeTest_Point", "type": "POINT", "location": [-2, -2, 1], "energy": 100}}, {{"name": "BridgeTest_Sun", "type": "SUN", "location": [0, 0, 5], "target": [0, 0, 0], "energy": 1, "angle": 0.1}}]}}}})
+render_path = {str(render_file)!r}
+project_path = {str(project_file)!r}
+rendered = blender_addon.execute_command({{"request_id": "render-test", "tool": "blender_render", "arguments": {{"engine": "CYCLES", "device": "CPU", "filepath": render_path, "resolution_x": 64, "resolution_y": 64, "samples": 1, "file_format": "PNG"}}}})
+render_info = blender_addon.execute_command({{"request_id": "render-result-test", "tool": "blender_get_render_result", "arguments": {{}}}})
+saved = blender_addon.execute_command({{"request_id": "save-test", "tool": "blender_save_project", "arguments": {{"filepath": project_path}}}})
+mutated = blender_addon.execute_command({{"request_id": "mutate-before-open", "tool": "blender_set_transform", "arguments": {{"name": "BridgeTest_Cube", "location": [99, 99, 99]}}}})
+opened = blender_addon.execute_command({{"request_id": "open-test", "tool": "blender_open_project", "arguments": {{"filepath": project_path}}}})
 updated = blender_addon.execute_command({{"request_id": "updated-scene", "tool": "blender_get_scene_info", "arguments": {{}}}})
 deleted = blender_addon.execute_command({{"request_id": "delete-test", "tool": "blender_delete_object", "arguments": {{"name": "BridgeTest_Cube"}}}})
 mesh_deleted = blender_addon.execute_command({{"request_id": "custom-mesh-delete-test", "tool": "blender_delete_object", "arguments": {{"name": "BridgeTest_Mesh", "recursive": True}}}})
@@ -43,18 +55,21 @@ bpy.context.scene.camera = bpy.data.objects.get("Camera")
 final_scene = blender_addon.execute_command({{"request_id": "final-scene", "tool": "blender_get_scene_info", "arguments": {{}}}})
 assert status["status"] == "ok" and status["result"]["blender_version"] == "5.3.1"
 assert scene["status"] == "ok" and scene["result"]["object_count"] == 3
-assert all(response["status"] == "ok" for response in (created, transformed, modified, deleted, mesh_created, mesh_deleted, material_created, material_assigned, camera_created, lighting, camera_deleted, *light_deletes))
+assert all(response["status"] == "ok" for response in (created, transformed, modified, deleted, mesh_created, mesh_deleted, material_created, material_assigned, camera_created, lighting, rendered, render_info, saved, mutated, opened, camera_deleted, *light_deletes))
 item = next(obj for obj in updated["result"]["objects"] if obj["name"] == "BridgeTest_Cube")
 mesh_item = next(obj for obj in updated["result"]["objects"] if obj["name"] == "BridgeTest_Mesh")
 assert item["location"] == [3.0, 4.0, 5.0] and item["dimensions"] == [2.0, 2.0, 2.0]
 assert "BridgeTest_Red" in item["materials"] and any(mod["name"] == "Bridge Bevel" for mod in item["modifiers"])
-assert os.path.basename(material_created["result"]["textures"]["base_color_texture"]) == "bridge_test_texture.png"
+assert os.path.basename(material_created["result"]["textures"]["base_color_texture"]) == os.path.basename(texture_path)
+assert render_info["result"]["width"] == 64 and render_info["result"]["height"] == 64
+assert render_info["result"]["device"] == "CPU" and saved["result"]["bytes"] > 0
+assert opened["result"]["project_file"] == project_path
 assert mesh_item["parent"] == "Camera" and mesh_item["collections"] == ["BridgeTestCollection"]
 assert updated["result"]["active_camera"] == "BridgeTest_Camera"
 assert {{light["type"] for light in lighting["result"]["lights"]}} == {{"AREA", "POINT", "SUN"}}
 assert mesh_deleted["result"]["deleted_count"] == 1 and final_scene["result"]["object_count"] == 3
 os.remove(texture_path)
-print("ADDON_STAGE07_TEST=" + json.dumps({{"status": status, "created": created, "transformed": transformed, "modified": modified, "deleted": deleted, "mesh_created": mesh_created, "mesh_deleted": mesh_deleted, "material_created": material_created, "material_assigned": material_assigned, "camera_created": camera_created, "lighting": lighting, "final_scene": final_scene}}))
+print("ADDON_STAGE08_TEST=" + json.dumps({{"status": status, "created": created, "transformed": transformed, "modified": modified, "deleted": deleted, "mesh_created": mesh_created, "mesh_deleted": mesh_deleted, "material_created": material_created, "material_assigned": material_assigned, "camera_created": camera_created, "lighting": lighting, "rendered": rendered, "render_info": render_info, "saved": saved, "opened": opened, "final_scene": final_scene}}))
 blender_addon.unregister()
 """
     env = os.environ.copy()
@@ -68,12 +83,12 @@ blender_addon.unregister()
         timeout=120,
         check=False,
     )
-    test_texture = PROJECT_ROOT / "projects" / "bridge_test_texture.png"
-    if test_texture.exists():
-        test_texture.unlink()
+    for artifact in (texture_file, render_file, project_file):
+        if artifact.exists():
+            artifact.unlink()
     assert result.returncode == 0, result.stdout + result.stderr
-    assert not test_texture.exists()
-    marker = next((line for line in result.stdout.splitlines() if line.startswith("ADDON_STAGE07_TEST=")), None)
+    assert not any(artifact.exists() for artifact in (texture_file, render_file, project_file))
+    marker = next((line for line in result.stdout.splitlines() if line.startswith("ADDON_STAGE08_TEST=")), None)
     assert marker is not None, result.stdout + result.stderr
     payload = json.loads(marker.partition("=")[2])
     assert payload["status"]["result"]["python_version"] == "3.13.13"

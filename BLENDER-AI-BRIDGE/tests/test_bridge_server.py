@@ -130,6 +130,12 @@ async def test_dashboard_api_requires_token_and_reports_status(tmp_path: Path) -
         with urlopen(request, timeout=2) as response:
             return json.loads(response.read())
 
+    def request_json(route: str, token: str | None) -> dict[str, object]:
+        headers = {"Authorization": f"Bearer {token}"} if token else {}
+        request = Request(f"http://127.0.0.1:{ports.dashboard}{route}", headers=headers)
+        with urlopen(request, timeout=2) as response:
+            return json.loads(response.read())
+
     def post(route: str, token: str | None) -> dict[str, object]:
         headers = {"Authorization": f"Bearer {token}"} if token else {}
         request = Request(f"http://127.0.0.1:{ports.dashboard}{route}", data=b"{}", headers=headers, method="POST")
@@ -150,6 +156,13 @@ async def test_dashboard_api_requires_token_and_reports_status(tmp_path: Path) -
         assert stopped["bridge"]["accepting_commands"] is False
         started = await asyncio.to_thread(post, "/api/connect", config.auth_token)
         assert started["bridge"]["accepting_commands"] is True
+        approval_task = asyncio.create_task(server.approvals.request("overwrite_project", {"filepath": "projects/test.blend"}))
+        await asyncio.sleep(0)
+        pending = await asyncio.to_thread(request_json, "/api/approvals", config.auth_token)
+        approval_id = pending["approvals"][0]["approval_id"]
+        decision = await asyncio.to_thread(post, f"/api/approvals/{approval_id}/approve", config.auth_token)
+        assert decision["status"] == "ok" and decision["decision"]["status"] == "approved"
+        assert await approval_task is True
     finally:
         await server.close()
 

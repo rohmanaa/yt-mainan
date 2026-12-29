@@ -10,7 +10,7 @@
           "BLENDER_AI_BRIDGE_ROOT": "E:\\shop\\BLENDER-AI-BRIDGE",
           "PYTHONUNBUFFERED": "1"
         },
-        "timeoutMs": 60000,
+        "timeoutMs": 360000,
         "enabled": true
       }
     }
