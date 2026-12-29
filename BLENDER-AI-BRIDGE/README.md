@@ -33,6 +33,7 @@ No project dependencies are installed into the Blender installation. The add-on 
 - Stage 01: complete; environment report committed.
 - Stage 02: project layout and project-local interpreter prepared; dependencies verified (`mcp` 1.30.0, `websockets` 15.0.1); 3 setup tests pass.
 - Stage 03: add-on registration and real Blender status/scene queries pass.
-- Stage 04: token-authenticated localhost WebSocket/HTTP bridge, queue, and auth controls pass 11 real-socket tests; live Blender add-on connection is pending end-to-end verification.
-- Stage 05: official MCP stdio server is tested; status and scene-info tools are registered. Workspace ZCode config is present; desktop discovery is pending session reload.
-- Stages 06–12: remaining 15 MCP tools, dashboard UI, modeling/render operations, approval workflow, and full integration workflow are not complete yet.
+- Stage 04: token-authenticated localhost WebSocket/HTTP bridge, queue, and auth controls pass 11 real-socket tests; add-on connection is pending end-to-end verification.
+- Stage 05: official MCP stdio server is tested; workspace ZCode config is present, with desktop discovery pending session reload.
+- Stage 06: six MCP tools pass real Blender tests for scene/status, primitives/custom mesh, transforms, modifiers/UV, hierarchy/collections, and object deletion.
+- Stages 07–12: material/camera/light tools, render/project/screenshot/diagnostic tools, approval UI, dashboard, and full integration workflow are not complete yet.

@@ -8,10 +8,17 @@ from mcp_server.server import _call_blender, mcp
 
 
 @pytest.mark.asyncio
-async def test_required_stage05_tools_are_registered() -> None:
+async def test_stage06_command_tools_are_registered() -> None:
     tools = await mcp.list_tools()
     names = {tool.name for tool in tools}
-    assert names == {"blender_get_status", "blender_get_scene_info"}
+    assert names == {
+        "blender_get_status",
+        "blender_get_scene_info",
+        "blender_create_object",
+        "blender_delete_object",
+        "blender_modify_object",
+        "blender_set_transform",
+    }
     assert all(tool.inputSchema["type"] == "object" for tool in tools)
 
 

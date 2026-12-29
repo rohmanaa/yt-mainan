@@ -68,6 +68,7 @@ def scene_snapshot() -> dict[str, Any]:
                 "materials": [material.name if material else None for material in obj.data.materials]
                 if hasattr(obj.data, "materials")
                 else [],
+                "modifiers": [{"name": modifier.name, "type": modifier.type} for modifier in obj.modifiers],
             }
         )
     return {
@@ -109,6 +110,15 @@ def execute_command(command: dict[str, Any]) -> dict[str, Any]:
         result = scene_snapshot()
     elif tool == "bridge_ping":
         result = {"pong": True, "blender_version": bpy.app.version_string}
+    elif tool in {
+        "blender_create_object",
+        "blender_delete_object",
+        "blender_modify_object",
+        "blender_set_transform",
+    }:
+        from .operations import dispatch_tool
+
+        result = dispatch_tool(tool, args, project_root())
     else:
         raise ValueError(f"Tool is not implemented by this add-on build: {tool}")
     return {"request_id": request_id, "status": "ok", "result": result}
