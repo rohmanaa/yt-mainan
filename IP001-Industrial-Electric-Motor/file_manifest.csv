@@ -1,0 +1,24 @@
+path,type,status
+source/IP001_motor_final.blend,Blender source,created
+exports/IP001_Industrial_Electric_Motor.glb,GLB export,created_and_reimported
+exports/IP001_Industrial_Electric_Motor.fbx,FBX export,created
+textures/IP001_BaseColor_Blue.png,Base Color texture,created
+textures/IP001_Normal.png,Normal texture,created
+textures/IP001_Metallic.png,Metallic texture,created
+textures/IP001_Roughness.png,Roughness texture,created
+textures/IP001_AO.png,Ambient Occlusion texture,created
+renders/IP001_hero.png,Hero preview,created
+renders/IP001_front.png,Front preview,created
+renders/IP001_rear.png,Rear preview,created
+renders/IP001_left.png,Left preview,created
+renders/IP001_right.png,Right preview,created
+renders/IP001_top.png,Top preview,created
+renders/IP001_bottom.png,Bottom preview,created
+renders/IP001_shaft_closeup.png,Shaft close-up,created
+renders/IP001_fan_closeup.png,Fan close-up,created
+renders/IP001_terminal_closeup.png,Terminal box close-up,created
+renders/IP001_mounting_closeup.png,Mounting close-up,created
+renders/IP001_wireframe.png,Wireframe preview,created
+renders/IP001_uv_layout.svg,UV layout,created
+renders/IP001_PBR_preview.png,PBR preview,created
+renders/IP001_turntable.mp4,Turntable video,created

@@ -1,0 +1,19 @@
+{
+  "title": "Industrial Three-Phase Electric Motor - Game-Ready 3D Asset",
+  "productScope": "one assembled motor, no bundle",
+  "priceUsd": 9.99,
+  "formats": ["blend", "glb", "fbx"],
+  "unit": "meters",
+  "upAxis": "Z",
+  "shaftAxis": "local +X",
+  "meshObjects": 79,
+  "vertices": 8800,
+  "faces": 7948,
+  "triangles": 17288,
+  "nameplate": "blank",
+  "unityTested": false,
+  "unrealTested": false,
+  "liveUrl": null,
+  "publicationStatus": "prepared_not_published",
+  "publicationBlocker": "Marketplace credentials/account action are not available to this session"
+}
