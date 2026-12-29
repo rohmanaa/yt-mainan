@@ -1,4 +1,4 @@
-# Topology and geometry report (pilot revision 2)
+# Topology and geometry report (pilot revision 3)
 
 | Asset | Triangles (v1 -> now) | Quads | Tri faces | N-gons | Non-manifold | Zero area | Envelope unchanged | Guided retopo parts |
 |---|---|---|---|---|---|---|---|---|
@@ -7,9 +7,9 @@
 | C01 | 8704 -> 14380 | 6789 | 802 | 0 | 0 | 0 | pass | Flange_P1, Flange_P2, GaugeBoss, PipeBody |
 | D04 | 2912 -> 3198 | 1256 | 686 | 0 | 0 | 0 | pass | - |
 | E04 | 13832 -> 25796 | 12304 | 1188 | 0 | 0 | 0 | pass | Flange_In, Flange_Out, Nozzle_In, Nozzle_Out, Shell |
-| F03 | 580 -> 628 | 235 | 158 | 0 | 0 | 0 | pass | - |
+| F03 | 580 -> 940 | 391 | 158 | 0 | 0 | 0 | pass | - |
 
-![Topology](../renders/ST001_Stage04_Pilot_Topology.jpg)
+![Topology](../renders/revision3/ST001_Stage04_Pilot_Topology.jpg)
 
 ## Method
 - **Guided retopology** is scripted and parametric (`scripts/retopo.py`), built from the Stage 03 dimensions. It is not hand retopology.
@@ -17,6 +17,7 @@
 - **Automated cleanup** (limited dissolve, n-gon triangulation, tri-to-quad, sharp-edge normals) for all other parts, including the revolved
   A05 hub, D04 case, E04 lid and clamp ring, which keep their Stage 03 layout.
 - D04 DialPlate is a new plain disc (printed dial instead of raised ticks). F03 gains `WarningMarking` (border and bolt), a part not in the Stage 02 manifest.
+- Revision 3: F03 `WarningMarking` receives a controlled 0.08 mm, two-segment bevel; dimensions and warning-face layout are unchanged.
 - High-poly / recovery source: the Stage 03 blend, unchanged.
 - Triangle counts went up on A05, C01 and E04 because the quad flow adds edge loops. No LODs or polygon budget have been applied.
 
@@ -29,4 +30,5 @@
 
 ## Known limits
 - Edges converge around the four A05 screw holes (visible in the wire view); shading is clean in the renders.
+- C01 GaugeBoss is the manifest-specified mid-span G1/2 gauge connection at (500, 0, 92.2) mm; the plug is a separate removable child. The Stage 03 manifest describes the body as solid in blockout, while the Stage 04 guided retopo creates a 3.6 mm wall and opens the boss port. The DN100/PN16 interface remains provisional and is not claimed to meet EN 1092-1.
 - C01 GaugeBoss and PipeBody intersect by 56 mm3 at the saddle (different segment counts, hidden inside the joint).

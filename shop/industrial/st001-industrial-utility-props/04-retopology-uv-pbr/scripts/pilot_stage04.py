@@ -1,7 +1,10 @@
 """ST001 Stage 04 pilot: cleanup, UV atlas, procedural PBR bake, GLB round trip, previews.
-One asset per category. Stage 03 blend is read only (kept as high-poly source). Run: python scripts/pilot_stage04.py [ID ...]"""
+One asset per category. Stage 03 blend is read only (kept as high-poly source). Run in Blender: blender --background --python scripts/pilot_stage04.py -- [ID ...]"""
 import os, sys, math, json, struct
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+deps = os.environ.get("ST001_BLENDER_DEPS")
+if deps and deps not in sys.path:
+    sys.path.insert(0, deps)
 import bpy, bmesh, numpy as np
 from mathutils import Vector, Matrix
 import manifold3d as m3
@@ -50,8 +53,8 @@ def material(name, fam, maps=None):
         if data: n.image.colorspace_settings.name = "Non-Color"
         return n.outputs["Color"]
     if fam == GL:
-        b.inputs["Transmission Weight"].default_value = 1; b.inputs["IOR"].default_value = 1.02
-        b.inputs["Alpha"].default_value = .12; m.surface_render_method = "BLENDED"
+        b.inputs["Transmission Weight"].default_value = 1; b.inputs["IOR"].default_value = 1.45
+        b.inputs["Alpha"].default_value = 1; m.surface_render_method = "BLENDED"
     elif maps:
         L = nt.links.new
         L(tex("BaseColor", False), b.inputs["Base Color"]); L(tex("Metallic"), b.inputs["Metallic"]); L(tex("Roughness"), b.inputs["Roughness"])
@@ -66,6 +69,18 @@ def material(name, fam, maps=None):
 def new_part(like, name, M):
     o = like.copy(); o.data = like.data.copy(); o.name = o.data.name = name
     like.users_collection[0].objects.link(o); M.write(o); return o
+
+def bevel_warning_marking(o):
+    bevel = o.modifiers.new("Controlled symbol edge bevel", "BEVEL")
+    bevel.width = .00008
+    bevel.segments = 2
+    bevel.limit_method = "ANGLE"
+    bevel.angle_limit = math.radians(30)
+    bevel.harden_normals = True
+    bpy.context.view_layer.objects.active = o
+    o.select_set(True)
+    bpy.ops.object.modifier_apply(modifier=bevel.name)
+    o.select_set(False)
 
 def extrude_xz(M, loops_front, y_front, y_back):
     """Closed prism(s) between matching outline loops in the XZ plane (builder frame)."""
@@ -102,7 +117,12 @@ def bar_angle(v):
 def dial_art(n=1400):
     im = Image.new("RGB", (n, n), (232, 232, 226)); d = ImageDraw.Draw(im); c = n / 2; k = c / DIAL_R
     pt = lambda r, a: (c + r * k * math.sin(a), c - r * k * math.cos(a))
-    font = lambda h: ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", int(h * k))
+    font_paths = [os.path.join(os.environ.get("WINDIR", "C:\\Windows"), "Fonts", "arialbd.ttf"),
+                  "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"]
+    font_path = next((path for path in font_paths if os.path.isfile(path)), None)
+    if font_path is None:
+        raise FileNotFoundError("Required dial font not found: " + ", ".join(font_paths))
+    font = lambda h: ImageFont.truetype(font_path, max(1, int(h * k)))
     def arc(r, a0, a1): d.line([pt(r, a0 + (a1 - a0) * i / 200) for i in range(201)], fill=(20, 20, 20), width=int(.0006 * k))
     arc(.0425, bar_angle(0), bar_angle(16))
     for half in range(33):
@@ -308,7 +328,9 @@ def run(aid, fams):
     bpy.context.view_layer.update()
     if aid == "F03":
         M = warning_marking(); M.shift = base_off
-        obs.append(new_part([o for o in obs if o.name.endswith("WarningSymbol")][0], "SM_ST001_F03_WarningMarking", M))
+        marking = new_part([o for o in obs if o.name.endswith("WarningSymbol")][0], "SM_ST001_F03_WarningMarking", M)
+        bevel_warning_marking(marking)
+        obs.append(marking)
     r["guided_retopo"] = sorted(guided)
     sol = {o.name: solid(o) for o in obs}
     r["volume_vs_highpoly_pct"] = {n.split("_", 3)[3]: round((sol[n].volume() / hp[n].volume() - 1) * 100, 2) for n in hp if n.split("_", 3)[3] in guided}
@@ -450,7 +472,8 @@ def run(aid, fams):
     print("DONE", aid, json.dumps(r)); return r
 
 if __name__ == "__main__":
-    ids = sys.argv[1:] or list(PILOT)
+    args = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:]
+    ids = args or list(PILOT)
     path = f"{OUT}/reports/pilot_metrics.json"
     res = json.load(open(path)) if os.path.exists(path) else {}
     for a in ids:

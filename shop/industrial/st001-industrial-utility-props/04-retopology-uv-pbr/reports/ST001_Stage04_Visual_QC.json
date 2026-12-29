@@ -1,0 +1,156 @@
+{
+  "blender": "5.0.1",
+  "assets": [
+    {
+      "asset": "A05",
+      "dimensions_m": [
+        1.0,
+        0.25,
+        1.0
+      ],
+      "mesh_objects": [
+        "SM_ST001_A05_Blades",
+        "SM_ST001_A05_Frame",
+        "SM_ST001_A05_GuardRings",
+        "SM_ST001_A05_GuardSpokes",
+        "SM_ST001_A05_HubMotor"
+      ],
+      "views": {
+        "hero": "renders\\revision3\\A05_hero.jpg",
+        "front_ortho": "renders\\revision3\\A05_front_ortho.jpg",
+        "side_ortho": "renders\\revision3\\A05_side_ortho.jpg",
+        "rear_ortho": "renders\\revision3\\A05_rear_ortho.jpg",
+        "detail_closeup": "renders\\revision3\\A05_detail_closeup.jpg",
+        "material_closeup": "renders\\revision3\\A05_material_closeup.jpg",
+        "topology": "renders\\revision3\\topology\\A05_topology.jpg"
+      }
+    },
+    {
+      "asset": "B04",
+      "dimensions_m": [
+        0.4,
+        0.192,
+        0.46
+      ],
+      "mesh_objects": [
+        "SM_ST001_B04_BoxBody",
+        "SM_ST001_B04_CableGlands",
+        "SM_ST001_B04_Cover",
+        "SM_ST001_B04_CoverLatch",
+        "SM_ST001_B04_CoverScrews"
+      ],
+      "views": {
+        "hero": "renders\\revision3\\B04_hero.jpg",
+        "front_ortho": "renders\\revision3\\B04_front_ortho.jpg",
+        "side_ortho": "renders\\revision3\\B04_side_ortho.jpg",
+        "rear_ortho": "renders\\revision3\\B04_rear_ortho.jpg",
+        "detail_closeup": "renders\\revision3\\B04_detail_closeup.jpg",
+        "material_closeup": "renders\\revision3\\B04_material_closeup.jpg",
+        "topology": "renders\\revision3\\topology\\B04_topology.jpg"
+      }
+    },
+    {
+      "asset": "C01",
+      "dimensions_m": [
+        1.0,
+        0.22,
+        0.22
+      ],
+      "mesh_objects": [
+        "SM_ST001_C01_Flange_P1",
+        "SM_ST001_C01_Flange_P2",
+        "SM_ST001_C01_GaugeBoss",
+        "SM_ST001_C01_GaugePlug",
+        "SM_ST001_C01_PipeBody"
+      ],
+      "views": {
+        "hero": "renders\\revision3\\C01_hero.jpg",
+        "front_ortho": "renders\\revision3\\C01_front_ortho.jpg",
+        "side_ortho": "renders\\revision3\\C01_side_ortho.jpg",
+        "rear_ortho": "renders\\revision3\\C01_rear_ortho.jpg",
+        "detail_closeup": "renders\\revision3\\C01_detail_closeup.jpg",
+        "material_closeup": "renders\\revision3\\C01_material_closeup.jpg",
+        "topology": "renders\\revision3\\topology\\C01_topology.jpg"
+      }
+    },
+    {
+      "asset": "D04",
+      "dimensions_m": [
+        0.104,
+        0.043,
+        0.166
+      ],
+      "mesh_objects": [
+        "SM_ST001_D04_Case",
+        "SM_ST001_D04_DialPlate",
+        "SM_ST001_D04_HexNut",
+        "SM_ST001_D04_Lens",
+        "SM_ST001_D04_Neck",
+        "SM_ST001_D04_Needle",
+        "SM_ST001_D04_ThreadStem"
+      ],
+      "views": {
+        "hero": "renders\\revision3\\D04_hero.jpg",
+        "front_ortho": "renders\\revision3\\D04_front_ortho.jpg",
+        "side_ortho": "renders\\revision3\\D04_side_ortho.jpg",
+        "rear_ortho": "renders\\revision3\\D04_rear_ortho.jpg",
+        "detail_closeup": "renders\\revision3\\D04_detail_closeup.jpg",
+        "material_closeup": "renders\\revision3\\D04_material_closeup.jpg",
+        "topology": "renders\\revision3\\topology\\D04_topology.jpg"
+      }
+    },
+    {
+      "asset": "E04",
+      "dimensions_m": [
+        0.66,
+        0.450001,
+        1.395
+      ],
+      "mesh_objects": [
+        "SM_ST001_E04_BasePlate",
+        "SM_ST001_E04_ClampRing",
+        "SM_ST001_E04_Flange_In",
+        "SM_ST001_E04_Flange_Out",
+        "SM_ST001_E04_Legs",
+        "SM_ST001_E04_Lid",
+        "SM_ST001_E04_Nozzle_In",
+        "SM_ST001_E04_Nozzle_Out",
+        "SM_ST001_E04_Shell"
+      ],
+      "views": {
+        "hero": "renders\\revision3\\E04_hero.jpg",
+        "front_ortho": "renders\\revision3\\E04_front_ortho.jpg",
+        "side_ortho": "renders\\revision3\\E04_side_ortho.jpg",
+        "rear_ortho": "renders\\revision3\\E04_rear_ortho.jpg",
+        "detail_closeup": "renders\\revision3\\E04_detail_closeup.jpg",
+        "material_closeup": "renders\\revision3\\E04_material_closeup.jpg",
+        "topology": "renders\\revision3\\topology\\E04_topology.jpg"
+      }
+    },
+    {
+      "asset": "F03",
+      "dimensions_m": [
+        0.5,
+        0.286,
+        0.65
+      ],
+      "mesh_objects": [
+        "SM_ST001_F03_BoxBody",
+        "SM_ST001_F03_Door",
+        "SM_ST001_F03_Handle",
+        "SM_ST001_F03_Hinges",
+        "SM_ST001_F03_WarningMarking",
+        "SM_ST001_F03_WarningSymbol"
+      ],
+      "views": {
+        "hero": "renders\\revision3\\F03_hero.jpg",
+        "front_ortho": "renders\\revision3\\F03_front_ortho.jpg",
+        "side_ortho": "renders\\revision3\\F03_side_ortho.jpg",
+        "rear_ortho": "renders\\revision3\\F03_rear_ortho.jpg",
+        "detail_closeup": "renders\\revision3\\F03_detail_closeup.jpg",
+        "material_closeup": "renders\\revision3\\F03_material_closeup.jpg",
+        "topology": "renders\\revision3\\topology\\F03_topology.jpg"
+      }
+    }
+  ]
+}

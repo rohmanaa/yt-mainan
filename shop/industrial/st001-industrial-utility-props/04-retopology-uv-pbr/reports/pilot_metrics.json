@@ -37,14 +37,14 @@
   "sockets": 1,
   "resolution": 2048,
   "uv": {
-   "texel_density_px_per_m": 6880,
-   "density_cv_pct": 5.8,
-   "stretch_mean": 1.118,
-   "area_pct_stretch_over_1_5": 3.39,
-   "uv_fill_pct": 65.6,
+   "texel_density_px_per_m": 6959,
+   "density_cv_pct": 5.9,
+   "stretch_mean": 1.119,
+   "area_pct_stretch_over_1_5": 3.68,
+   "uv_fill_pct": 67.2,
    "degenerate_uv_tris": 0,
    "overlap_texels": 0,
-   "covered_texels": 2752800
+   "covered_texels": 2817504
   },
   "glb_check": {
    "embedded_images": 4,
@@ -66,16 +66,16 @@
    "all_primitives_have_uv": true,
    "reimported_images_loaded": true,
    "source_blend_image_paths": {
-    "T_ST001_D04_AO.png": "//../textures/D04/T_ST001_D04_AO.png",
-    "T_ST001_D04_BaseColor.png": "//../textures/D04/T_ST001_D04_BaseColor.png",
-    "T_ST001_D04_Metallic.png": "//../textures/D04/T_ST001_D04_Metallic.png",
-    "T_ST001_D04_Normal.png": "//../textures/D04/T_ST001_D04_Normal.png",
-    "T_ST001_D04_Roughness.png": "//../textures/D04/T_ST001_D04_Roughness.png"
+    "T_ST001_D04_AO.png": "//..\\textures\\D04\\T_ST001_D04_AO.png",
+    "T_ST001_D04_BaseColor.png": "//..\\textures\\D04\\T_ST001_D04_BaseColor.png",
+    "T_ST001_D04_Metallic.png": "//..\\textures\\D04\\T_ST001_D04_Metallic.png",
+    "T_ST001_D04_Normal.png": "//..\\textures\\D04\\T_ST001_D04_Normal.png",
+    "T_ST001_D04_Roughness.png": "//..\\textures\\D04\\T_ST001_D04_Roughness.png"
    },
    "source_blend_paths_relative_and_exist": true
   },
   "glb": {
-   "bytes": 1599940,
+   "bytes": 1666116,
    "objects_match": true,
    "triangles_match": true,
    "max_dim_error_mm": 0.0,
@@ -458,12 +458,12 @@
   "volume_vs_highpoly_pct": {},
   "part_overlaps_mm3": {},
   "optimized": {
-   "verts": 328,
-   "faces": 393,
+   "verts": 484,
+   "faces": 549,
    "tris_faces": 158,
-   "quads": 235,
+   "quads": 391,
    "ngons": 0,
-   "triangles": 628,
+   "triangles": 940,
    "non_manifold_edges": 0,
    "zero_area": 0
   },
@@ -475,14 +475,14 @@
   "sockets": 0,
   "resolution": 2048,
   "uv": {
-   "texel_density_px_per_m": 1094,
-   "density_cv_pct": 2.6,
-   "stretch_mean": 1.146,
-   "area_pct_stretch_over_1_5": 0.03,
-   "uv_fill_pct": 66.8,
+   "texel_density_px_per_m": 1122,
+   "density_cv_pct": 2.5,
+   "stretch_mean": 1.198,
+   "area_pct_stretch_over_1_5": 0.02,
+   "uv_fill_pct": 70.3,
    "degenerate_uv_tris": 0,
    "overlap_texels": 0,
-   "covered_texels": 2803864
+   "covered_texels": 2949854
   },
   "glb_check": {
    "embedded_images": 4,
@@ -498,16 +498,16 @@
    "all_primitives_have_uv": true,
    "reimported_images_loaded": true,
    "source_blend_image_paths": {
-    "T_ST001_F03_AO.png": "//../textures/F03/T_ST001_F03_AO.png",
-    "T_ST001_F03_BaseColor.png": "//../textures/F03/T_ST001_F03_BaseColor.png",
-    "T_ST001_F03_Metallic.png": "//../textures/F03/T_ST001_F03_Metallic.png",
-    "T_ST001_F03_Normal.png": "//../textures/F03/T_ST001_F03_Normal.png",
-    "T_ST001_F03_Roughness.png": "//../textures/F03/T_ST001_F03_Roughness.png"
+    "T_ST001_F03_AO.png": "//..\\textures\\F03\\T_ST001_F03_AO.png",
+    "T_ST001_F03_BaseColor.png": "//..\\textures\\F03\\T_ST001_F03_BaseColor.png",
+    "T_ST001_F03_Metallic.png": "//..\\textures\\F03\\T_ST001_F03_Metallic.png",
+    "T_ST001_F03_Normal.png": "//..\\textures\\F03\\T_ST001_F03_Normal.png",
+    "T_ST001_F03_Roughness.png": "//..\\textures\\F03\\T_ST001_F03_Roughness.png"
    },
    "source_blend_paths_relative_and_exist": true
   },
   "glb": {
-   "bytes": 2380716,
+   "bytes": 2452120,
    "objects_match": true,
    "triangles_match": true,
    "max_dim_error_mm": 0.0,
