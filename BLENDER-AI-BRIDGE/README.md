@@ -36,4 +36,5 @@ No project dependencies are installed into the Blender installation. The add-on 
 - Stage 04: token-authenticated localhost WebSocket/HTTP bridge, queue, and auth controls pass 11 real-socket tests; add-on connection is pending end-to-end verification.
 - Stage 05: official MCP stdio server is tested; workspace ZCode config is present, with desktop discovery pending session reload.
 - Stage 06: six MCP tools pass real Blender tests for scene/status, primitives/custom mesh, transforms, modifiers/UV, hierarchy/collections, and object deletion.
-- Stages 07–12: material/camera/light tools, render/project/screenshot/diagnostic tools, approval UI, dashboard, and full integration workflow are not complete yet.
+- Stage 07: 10 MCP tools now include PBR materials/textures, assignment, cameras, and studio/custom area-point-sun lighting; the Blender integration test passes.
+- Stages 08–12: render/save/open, screenshot/diagnostics/script approval, dashboard, and full live MCP-to-Blender integration remain outstanding.

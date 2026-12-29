@@ -278,6 +278,267 @@ def _object_summary(obj: bpy.types.Object) -> dict[str, Any]:
     }
 
 
+def _color(value: Any, field: str, default: tuple[float, float, float, float]) -> tuple[float, float, float, float]:
+    if value is None:
+        return default
+    if not isinstance(value, (list, tuple)) or len(value) not in {3, 4}:
+        raise ValueError(f"{field} must contain three or four normalized channel values")
+    channels = list(value) + ([1.0] if len(value) == 3 else [])
+    if any(isinstance(channel, bool) or not isinstance(channel, (int, float)) or not math.isfinite(float(channel)) or not 0 <= float(channel) <= 1 for channel in channels):
+        raise ValueError(f"{field} channels must be finite numbers in [0, 1]")
+    return tuple(float(channel) for channel in channels)  # type: ignore[return-value]
+
+
+def _bounded_float(value: Any, field: str, default: float, minimum: float, maximum: float) -> float:
+    if value is None:
+        return default
+    if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(float(value)) or not minimum <= float(value) <= maximum:
+        raise ValueError(f"{field} must be a finite number in [{minimum}, {maximum}]")
+    return float(value)
+
+
+def _resolve_image_path(root: Path, requested: Any, label: str) -> Path:
+    from bridge.path_policy import resolve_workspace_path
+
+    path = resolve_workspace_path(root, _required_name(requested, label))
+    if not path.is_file():
+        raise ValueError(f"{label} file does not exist: {path}")
+    return path
+
+
+def create_material(args: dict[str, Any], root: Path) -> dict[str, Any]:
+    name = _required_name(args.get("name"), "material name")
+    if bpy.data.materials.get(name):
+        raise ValueError(f"Material already exists: {name}")
+    values = {
+        "Base Color": _color(args.get("base_color"), "base_color", (0.8, 0.8, 0.8, 1.0)),
+        "Metallic": _bounded_float(args.get("metallic"), "metallic", 0, 0, 1),
+        "Roughness": _bounded_float(args.get("roughness"), "roughness", 0.5, 0, 1),
+        "IOR": _bounded_float(args.get("ior"), "ior", 1.45, 1, 2.5),
+        "Alpha": _bounded_float(args.get("alpha"), "alpha", 1, 0, 1),
+        "Transmission Weight": _bounded_float(args.get("transmission"), "transmission", 0, 0, 1),
+    }
+    texture_specs = {
+        "base_color_texture": ("Base Color", False),
+        "metallic_texture": ("Metallic", True),
+        "roughness_texture": ("Roughness", True),
+        "normal_texture": ("Normal", True),
+    }
+    paths: dict[str, Path] = {}
+    for argument in texture_specs:
+        if args.get(argument) is not None:
+            paths[argument] = _resolve_image_path(root, args[argument], argument)
+    images_before = set(bpy.data.images.keys())
+    images: dict[str, bpy.types.Image] = {}
+    try:
+        for argument, path in paths.items():
+            images[argument] = bpy.data.images.load(str(path), check_existing=True)
+    except Exception:
+        for image_name in set(bpy.data.images.keys()) - images_before:
+            image = bpy.data.images.get(image_name)
+            if image is not None and image.users == 0:
+                bpy.data.images.remove(image)
+        raise
+    material = bpy.data.materials.new(name)
+    try:
+        material.use_nodes = True
+        nodes = material.node_tree.nodes
+        shader = nodes.get("Principled BSDF")
+        if shader is None:
+            shader = nodes.new("ShaderNodeBsdfPrincipled")
+        output = nodes.get("Material Output") or nodes.new("ShaderNodeOutputMaterial")
+        links = material.node_tree.links
+        if not any(link.from_node is shader and link.to_node is output for link in links):
+            links.new(shader.outputs["BSDF"], output.inputs["Surface"])
+        for socket_name, value in values.items():
+            if socket_name in shader.inputs:
+                shader.inputs[socket_name].default_value = value
+        for argument, image in images.items():
+            socket_name, non_color = texture_specs[argument]
+            image_node = nodes.new("ShaderNodeTexImage")
+            image_node.image = image
+            if non_color:
+                image.colorspace_settings.name = "Non-Color"
+            if argument == "normal_texture":
+                normal_node = nodes.new("ShaderNodeNormalMap")
+                links.new(image_node.outputs["Color"], normal_node.inputs["Color"])
+                links.new(normal_node.outputs["Normal"], shader.inputs["Normal"])
+            else:
+                links.new(image_node.outputs["Color"], shader.inputs[socket_name])
+    except Exception:
+        bpy.data.materials.remove(material)
+        raise
+    return {
+        "name": material.name,
+        "base_color": list(values["Base Color"]),
+        "metallic": values["Metallic"],
+        "roughness": values["Roughness"],
+        "ior": values["IOR"],
+        "alpha": values["Alpha"],
+        "textures": {argument: str(path) for argument, path in paths.items()},
+    }
+
+
+def assign_material(args: dict[str, Any]) -> dict[str, Any]:
+    obj = _find_object(args.get("object_name"))
+    if not hasattr(obj.data, "materials"):
+        raise ValueError(f"Object {obj.name} does not support materials")
+    material_name = _required_name(args.get("material_name"), "material name")
+    material = bpy.data.materials.get(material_name)
+    if material is None:
+        raise ValueError(f"Material not found: {material_name}")
+    slot_index = args.get("slot_index")
+    if slot_index is None:
+        obj.data.materials.append(material)
+        slot_index = len(obj.data.materials) - 1
+    else:
+        if isinstance(slot_index, bool) or not isinstance(slot_index, int) or not 0 <= slot_index <= len(obj.data.materials):
+            raise ValueError("slot_index must be between zero and the current material slot count")
+        if slot_index == len(obj.data.materials):
+            obj.data.materials.append(material)
+        else:
+            obj.data.materials[slot_index] = material
+    return {"object": obj.name, "material": material.name, "slot_index": slot_index, "slot_count": len(obj.data.materials)}
+
+
+def create_camera(args: dict[str, Any]) -> dict[str, Any]:
+    name = _required_name(args.get("name", "BridgeCamera"), "camera name")
+    if bpy.data.objects.get(name):
+        raise ValueError(f"Object already exists: {name}")
+    location = _vector(args.get("location"), "location", (7, -7, 5))
+    rotation = _vector(args.get("rotation_degrees"), "rotation_degrees", (63, 0, 45))
+    lens = _bounded_float(args.get("lens"), "lens", 50, 1, 500)
+    target_value = args.get("target")
+    target = _vector(target_value, "target", (0, 0, 0)) if target_value is not None else None
+    if target is not None and math.dist(target, location) < 1e-6:
+        raise ValueError("camera target must differ from camera location")
+    set_active = args.get("set_active", True)
+    if not isinstance(set_active, bool):
+        raise ValueError("set_active must be a boolean")
+    camera_data = bpy.data.cameras.new(f"{name}_Data")
+    camera_data.lens = lens
+    camera = bpy.data.objects.new(name, camera_data)
+    bpy.context.scene.collection.objects.link(camera)
+    camera.location = location
+    camera.rotation_euler = tuple(math.radians(value) for value in rotation)
+    if target is not None:
+        from mathutils import Vector
+
+        direction = Vector(target) - camera.location
+        camera.rotation_euler = direction.to_track_quat("-Z", "Y").to_euler()
+    if args.get("collection") is not None:
+        _link_collection(camera, args["collection"])
+    if set_active:
+        bpy.context.scene.camera = camera
+    return {"name": camera.name, "lens": camera_data.lens, "active": bpy.context.scene.camera is camera, **_object_summary(camera)}
+
+
+def _light_target(light: bpy.types.Object, target: tuple[float, float, float] | None) -> None:
+    if target is None:
+        return
+    from mathutils import Vector
+
+    direction = Vector(target) - light.location
+    if direction.length < 1e-6:
+        raise ValueError("light target must differ from light location")
+    light.rotation_euler = direction.to_track_quat("-Z", "Y").to_euler()
+
+
+def _validate_light_spec(spec: dict[str, Any]) -> tuple[str, str]:
+    if not isinstance(spec, dict):
+        raise ValueError("each light definition must be an object")
+    name = _required_name(spec.get("name"), "light name")
+    light_type = str(spec.get("type", "AREA")).upper()
+    if light_type not in {"AREA", "POINT", "SUN"}:
+        raise ValueError("light type must be AREA, POINT, or SUN")
+    existing = bpy.data.objects.get(name)
+    if existing is not None and existing.type != "LIGHT":
+        raise ValueError(f"Object already exists and is not a light: {name}")
+    if existing is not None and existing.data.type != light_type:
+        raise ValueError(f"Light {name} already exists with type {existing.data.type}")
+    location = _vector(spec.get("location"), f"{name}.location", (0, 0, 5))
+    _vector(spec.get("rotation_degrees"), f"{name}.rotation_degrees", (0, 0, 0))
+    _bounded_float(spec.get("energy"), f"{name}.energy", 1000, 0, 1e8)
+    _color(spec.get("color"), f"{name}.color", (1, 1, 1, 1))
+    if light_type == "AREA":
+        if str(spec.get("shape", "DISK")).upper() not in {"DISK", "SQUARE", "RECTANGLE", "ELLIPSE"}:
+            raise ValueError("area light shape is invalid")
+        _bounded_float(spec.get("size"), f"{name}.size", 3, 0.01, 1000)
+    elif light_type == "SUN":
+        _bounded_float(spec.get("angle"), f"{name}.angle", 0.1, 0, math.pi)
+    if spec.get("target") is not None:
+        target = _vector(spec["target"], f"{name}.target", (0, 0, 0))
+        if math.dist(target, location) < 1e-6:
+            raise ValueError(f"{name} target must differ from light location")
+    if spec.get("collection") is not None:
+        _required_name(spec["collection"], "collection")
+    return name, light_type
+
+
+def _update_light(spec: dict[str, Any]) -> dict[str, Any]:
+    name, light_type = _validate_light_spec(spec)
+    existing = bpy.data.objects.get(name)
+    if existing is None:
+        light_data = bpy.data.lights.new(f"{name}_Data", light_type)
+        light = bpy.data.objects.new(name, light_data)
+        bpy.context.scene.collection.objects.link(light)
+    else:
+        light = existing
+        light_data = light.data
+    light.location = _vector(spec.get("location"), f"{name}.location", (0, 0, 5))
+    rotation = _vector(spec.get("rotation_degrees"), f"{name}.rotation_degrees", (0, 0, 0))
+    light.rotation_euler = tuple(math.radians(value) for value in rotation)
+    light_data.energy = _bounded_float(spec.get("energy"), f"{name}.energy", 1000, 0, 1e8)
+    light_data.color = _color(spec.get("color"), f"{name}.color", (1, 1, 1, 1))[:3]
+    if light_type == "AREA":
+        light_data.shape = str(spec.get("shape", "DISK")).upper()
+        if light_data.shape not in {"DISK", "SQUARE", "RECTANGLE", "ELLIPSE"}:
+            raise ValueError("area light shape is invalid")
+        light_data.size = _bounded_float(spec.get("size"), f"{name}.size", 3, 0.01, 1000)
+    elif light_type == "SUN":
+        light_data.angle = _bounded_float(spec.get("angle"), f"{name}.angle", 0.1, 0, math.pi)
+    target = spec.get("target")
+    _light_target(light, _vector(target, f"{name}.target", (0, 0, 0)) if target is not None else None)
+    if spec.get("collection") is not None:
+        _link_collection(light, spec["collection"])
+    return {"name": light.name, "type": light_data.type, "energy": light_data.energy, "color": list(light_data.color)}
+
+
+def set_lighting(args: dict[str, Any]) -> dict[str, Any]:
+    preset = str(args.get("preset", "STUDIO")).upper()
+    if preset not in {"STUDIO", "SOFTBOX", "CINEMATIC", "CUSTOM"}:
+        raise ValueError("preset must be STUDIO, SOFTBOX, CINEMATIC, or CUSTOM")
+    world_color = _color(args.get("world_color"), "world_color", (0.08, 0.08, 0.08, 1))
+    world_strength = _bounded_float(args.get("world_strength"), "world_strength", 0.5, 0, 100)
+    lights = args.get("lights")
+    if lights is None:
+        if preset == "CUSTOM":
+            raise ValueError("CUSTOM preset requires an explicit lights list")
+        key_energy = 1800 if preset == "CINEMATIC" else 1200
+        fill_energy = 350 if preset == "CINEMATIC" else 600
+        lights = [
+            {"name": "Bridge_Key", "type": "AREA", "location": [4, -4, 5], "target": [0, 0, 0], "energy": key_energy, "size": 4},
+            {"name": "Bridge_Fill", "type": "AREA", "location": [-4, -2, 2.5], "target": [0, 0, 0], "energy": fill_energy, "size": 4},
+            {"name": "Bridge_Rim", "type": "AREA", "location": [0, 4, 4], "target": [0, 0, 0], "energy": key_energy, "size": 3},
+        ]
+    if not isinstance(lights, list) or not 1 <= len(lights) <= 16:
+        raise ValueError("lights must contain between 1 and 16 definitions")
+    validated = [_validate_light_spec(light) for light in lights]
+    if len({name for name, _light_type in validated}) != len(validated):
+        raise ValueError("light names must be unique within a lighting request")
+    world = bpy.context.scene.world
+    if world is None:
+        world = bpy.data.worlds.new("BridgeWorld")
+        bpy.context.scene.world = world
+    world.use_nodes = True
+    background = world.node_tree.nodes.get("Background")
+    if background is None:
+        background = world.node_tree.nodes.new("ShaderNodeBackground")
+    background.inputs["Color"].default_value = world_color
+    background.inputs["Strength"].default_value = world_strength
+    return {"preset": preset, "world": {"name": world.name, "color": list(world_color), "strength": world_strength}, "lights": [_update_light(light) for light in lights]}
+
+
 def dispatch_tool(tool: str, arguments: dict[str, Any], root: Path) -> dict[str, Any]:
     if tool == "blender_create_object":
         return create_object(arguments)
@@ -287,4 +548,12 @@ def dispatch_tool(tool: str, arguments: dict[str, Any], root: Path) -> dict[str,
         return modify_object(arguments)
     if tool == "blender_set_transform":
         return set_transform(arguments)
+    if tool == "blender_create_material":
+        return create_material(arguments, root)
+    if tool == "blender_assign_material":
+        return assign_material(arguments)
+    if tool == "blender_create_camera":
+        return create_camera(arguments)
+    if tool == "blender_set_lighting":
+        return set_lighting(arguments)
     raise ValueError(f"Tool is not implemented by the Blender add-on: {tool}")

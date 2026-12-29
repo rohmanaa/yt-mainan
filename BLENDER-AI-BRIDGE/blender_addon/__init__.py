@@ -75,6 +75,7 @@ def scene_snapshot() -> dict[str, Any]:
         "scene": scene.name,
         "project_file": bpy.data.filepath or None,
         "render_engine": scene.render.engine,
+        "active_camera": scene.camera.name if scene.camera else None,
         "resolution": [scene.render.resolution_x, scene.render.resolution_y],
         "objects": objects,
         "object_count": len(objects),
@@ -115,6 +116,10 @@ def execute_command(command: dict[str, Any]) -> dict[str, Any]:
         "blender_delete_object",
         "blender_modify_object",
         "blender_set_transform",
+        "blender_create_material",
+        "blender_assign_material",
+        "blender_create_camera",
+        "blender_set_lighting",
     }:
         from .operations import dispatch_tool
 

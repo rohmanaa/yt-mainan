@@ -125,6 +125,86 @@ async def blender_set_transform(
     return await _call_blender("blender_set_transform", arguments, timeout_seconds)
 
 
+@mcp.tool(description="Create a Principled BSDF PBR material with normalized color, metallic, roughness, transmission, IOR, and workspace-local texture maps.")
+async def blender_create_material(
+    name: str,
+    base_color: list[float] | None = None,
+    metallic: float = 0,
+    roughness: float = 0.5,
+    transmission: float = 0,
+    ior: float = 1.45,
+    alpha: float = 1,
+    base_color_texture: str | None = None,
+    metallic_texture: str | None = None,
+    roughness_texture: str | None = None,
+    normal_texture: str | None = None,
+    timeout_seconds: int = 30,
+) -> dict[str, Any]:
+    """Create a validated PBR material and optionally load project-local maps."""
+    arguments: dict[str, Any] = {
+        "name": name,
+        "metallic": metallic,
+        "roughness": roughness,
+        "transmission": transmission,
+        "ior": ior,
+        "alpha": alpha,
+    }
+    for key, value in (("base_color", base_color), ("base_color_texture", base_color_texture), ("metallic_texture", metallic_texture), ("roughness_texture", roughness_texture), ("normal_texture", normal_texture)):
+        if value is not None:
+            arguments[key] = value
+    return await _call_blender("blender_create_material", arguments, timeout_seconds)
+
+
+@mcp.tool(description="Assign an existing material to a mesh object, appending or replacing one slot.")
+async def blender_assign_material(
+    object_name: str,
+    material_name: str,
+    slot_index: int | None = None,
+    timeout_seconds: int = 30,
+) -> dict[str, Any]:
+    """Assign a material by name to a mesh object's material slot."""
+    arguments: dict[str, Any] = {"object_name": object_name, "material_name": material_name}
+    if slot_index is not None:
+        arguments["slot_index"] = slot_index
+    return await _call_blender("blender_assign_material", arguments, timeout_seconds)
+
+
+@mcp.tool(description="Create a camera with lens, transform, optional target, collection, and active-scene selection.")
+async def blender_create_camera(
+    name: str = "BridgeCamera",
+    location: list[float] | None = None,
+    rotation_degrees: list[float] | None = None,
+    target: list[float] | None = None,
+    lens: float = 50,
+    collection: str | None = None,
+    set_active: bool = True,
+    timeout_seconds: int = 30,
+) -> dict[str, Any]:
+    """Create and optionally activate a camera object."""
+    arguments: dict[str, Any] = {"name": name, "lens": lens, "set_active": set_active}
+    for key, value in (("location", location), ("rotation_degrees", rotation_degrees), ("target", target), ("collection", collection)):
+        if value is not None:
+            arguments[key] = value
+    return await _call_blender("blender_create_camera", arguments, timeout_seconds)
+
+
+@mcp.tool(description="Set world color/strength and create or update a validated area, point, or sun lighting rig.")
+async def blender_set_lighting(
+    preset: str = "STUDIO",
+    world_color: list[float] | None = None,
+    world_strength: float = 0.5,
+    lights: list[dict[str, Any]] | None = None,
+    timeout_seconds: int = 30,
+) -> dict[str, Any]:
+    """Configure world lighting and a built-in or custom light rig."""
+    arguments: dict[str, Any] = {"preset": preset, "world_strength": world_strength}
+    if world_color is not None:
+        arguments["world_color"] = world_color
+    if lights is not None:
+        arguments["lights"] = lights
+    return await _call_blender("blender_set_lighting", arguments, timeout_seconds)
+
+
 def main() -> None:
     mcp.run(transport="stdio")
 
