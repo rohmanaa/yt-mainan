@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local authentication material and machine-specific settings.
+config/local.toml
+.env
+
+# Runtime artifacts remain inside the project but are not source-controlled.
+logs/*
+!logs/.gitkeep
+renders/*
+!renders/.gitkeep
+projects/*
+!projects/.gitkeep
