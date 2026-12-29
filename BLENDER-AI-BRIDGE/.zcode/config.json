@@ -1,0 +1,18 @@
+{
+  "mcp": {
+    "servers": {
+      "blender-ai-bridge": {
+        "type": "stdio",
+        "command": "E:\\shop\\BLENDER-AI-BRIDGE\\.venv\\Scripts\\python.exe",
+        "args": ["-m", "mcp_server.server"],
+        "cwd": "E:\\shop\\BLENDER-AI-BRIDGE",
+        "env": {
+          "BLENDER_AI_BRIDGE_ROOT": "E:\\shop\\BLENDER-AI-BRIDGE",
+          "PYTHONUNBUFFERED": "1"
+        },
+        "timeoutMs": 60000,
+        "enabled": true
+      }
+    }
+  }
+}
