@@ -1,0 +1,21 @@
+IP001 Technical QC Report
+Blender: 5.3.1
+Units: meters
+Up axis: Z
+Shaft axis: local +X
+Mesh objects: 79
+Vertices: 8800
+Faces: 7948
+Triangles: 17288
+Non-manifold edges: 0
+Degenerate faces: 0
+Degenerate objects: none
+Inverted/invalid normals: 0
+Objects missing UV: 0
+Duplicate object names: none
+GLB re-import mesh objects: 79
+GLB bounds: (Vector((-0.33500000834465027, -0.20250001549720764, 0.05000000447034836)), Vector((0.38750001788139343, 0.20250001549720764, 0.5990000367164612)))
+FBX export exists: True
+OBJ export: not produced (Blender 5.3 operator unavailable)
+Unity compatibility: untested
+Unreal compatibility: untested

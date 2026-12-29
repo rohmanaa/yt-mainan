@@ -1,0 +1,12 @@
+Asset: IP001 Industrial Electric Motor
+Units: meters
+Up axis: Z
+Shaft axis: local +X
+Root origin: <Vector (0.0000, 0.0000, 0.0000)>
+Mesh objects: 79
+Vertices: 8800
+Faces: 7948
+Triangles: 17288
+UV maps: 79 mesh objects with UVs
+GLB: True
+FBX: True
