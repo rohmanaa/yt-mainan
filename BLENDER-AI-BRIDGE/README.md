@@ -32,4 +32,5 @@ No project dependencies are installed into the Blender installation. The add-on 
 
 - Stage 01: complete; environment report committed.
 - Stage 02: project layout and project-local interpreter prepared; dependencies verified (`mcp` 1.30.0, `websockets` 15.0.1); 3 setup tests pass.
-- Stages 03–12: not yet complete. The dashboard, authenticated bridge, MCP tools, and integration test must not be treated as available until their real Blender tests pass.
+- Stage 03: add-on registration and real Blender status/scene queries pass; the live bridge connection is not implemented yet.
+- Stages 04–12: not yet complete. The authenticated server, MCP tools, dashboard, and full integration workflow must not be treated as available until their real tests pass.
