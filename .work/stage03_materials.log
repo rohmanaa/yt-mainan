@@ -1,0 +1,993 @@
+Blender 4.5.18 LTS (hash 4b433dc91dcc built 2026-12-15 01:34:15)
+Read blend: "E:\shop\istock\AI_Server_Rack_001_PREVIEW_03.blend"
+Fra:1 Mem:123.36M (Peak 125.42M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame post | X-0.375 Y-0.565
+Fra:1 Mem:123.36M (Peak 125.42M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear structural crossmember | Z0.075
+Fra:1 Mem:124.37M (Peak 125.42M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side crossmember | X-0.375 Z0.075
+Fra:1 Mem:125.50M (Peak 125.50M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Front structural crossmember | Z1.925
+Fra:1 Mem:125.49M (Peak 125.50M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U01
+Fra:1 Mem:125.60M (Peak 125.60M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U01.001
+Fra:1 Mem:125.59M (Peak 125.60M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U02
+Fra:1 Mem:125.61M (Peak 125.61M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U02.001
+Fra:1 Mem:125.61M (Peak 125.61M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U03
+Fra:1 Mem:125.59M (Peak 125.61M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U05
+Fra:1 Mem:125.58M (Peak 125.61M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U05.001
+Fra:1 Mem:125.59M (Peak 125.61M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U06.001
+Fra:1 Mem:125.59M (Peak 125.61M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U07
+Fra:1 Mem:125.61M (Peak 125.61M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U08
+Fra:1 Mem:125.61M (Peak 125.61M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U08.001
+Fra:1 Mem:125.61M (Peak 125.61M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U09.001
+Fra:1 Mem:125.61M (Peak 125.61M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U10
+Fra:1 Mem:125.62M (Peak 125.62M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U11
+Fra:1 Mem:125.63M (Peak 125.63M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U11.001
+Fra:1 Mem:125.63M (Peak 125.63M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U12
+Fra:1 Mem:125.64M (Peak 125.64M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U13
+Fra:1 Mem:125.64M (Peak 125.64M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U14
+Fra:1 Mem:125.65M (Peak 125.65M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U14.001
+Fra:1 Mem:125.65M (Peak 125.65M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U15
+Fra:1 Mem:125.65M (Peak 125.65M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U15.001
+Fra:1 Mem:125.66M (Peak 125.66M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U16
+Fra:1 Mem:125.66M (Peak 125.66M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U16.001
+Fra:1 Mem:125.67M (Peak 125.67M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U17.001
+Fra:1 Mem:125.68M (Peak 125.68M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U18
+Fra:1 Mem:125.68M (Peak 125.68M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U18.001
+Fra:1 Mem:125.68M (Peak 125.68M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U19.001
+Fra:1 Mem:125.69M (Peak 125.69M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U20
+Fra:1 Mem:125.69M (Peak 125.69M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U20.001
+Fra:1 Mem:125.70M (Peak 125.70M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U21
+Fra:1 Mem:125.70M (Peak 125.70M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U21.001
+Fra:1 Mem:125.71M (Peak 125.71M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U22
+Fra:1 Mem:125.71M (Peak 125.71M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U22.001
+Fra:1 Mem:125.71M (Peak 125.71M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U24
+Fra:1 Mem:125.72M (Peak 125.72M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U24.001
+Fra:1 Mem:125.73M (Peak 125.74M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U25
+Fra:1 Mem:125.73M (Peak 125.74M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U25.001
+Fra:1 Mem:125.74M (Peak 125.74M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U26.001
+Fra:1 Mem:125.74M (Peak 125.74M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U27
+Fra:1 Mem:125.74M (Peak 125.74M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U27.001
+Fra:1 Mem:125.75M (Peak 125.75M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U28
+Fra:1 Mem:125.77M (Peak 125.77M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U28.001
+Fra:1 Mem:125.76M (Peak 125.77M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U29
+Fra:1 Mem:125.77M (Peak 125.77M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U30
+Fra:1 Mem:125.77M (Peak 125.77M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U31
+Fra:1 Mem:125.77M (Peak 125.77M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U31.001
+Fra:1 Mem:125.78M (Peak 125.78M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U32
+Fra:1 Mem:125.78M (Peak 125.78M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U32.001
+Fra:1 Mem:125.78M (Peak 125.78M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U33
+Fra:1 Mem:125.79M (Peak 125.79M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U33.001
+Fra:1 Mem:125.80M (Peak 125.80M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U35
+Fra:1 Mem:125.80M (Peak 125.80M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U35.001
+Fra:1 Mem:125.81M (Peak 125.81M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U36
+Fra:1 Mem:125.81M (Peak 125.81M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U36.001
+Fra:1 Mem:125.81M (Peak 125.81M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U37
+Fra:1 Mem:125.82M (Peak 125.82M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U37.001
+Fra:1 Mem:125.83M (Peak 125.83M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U38
+Fra:1 Mem:125.83M (Peak 125.83M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U39
+Fra:1 Mem:125.83M (Peak 125.83M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U39.001
+Fra:1 Mem:125.84M (Peak 125.84M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U40
+Fra:1 Mem:125.84M (Peak 125.84M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U40.001
+Fra:1 Mem:125.85M (Peak 125.85M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U41
+Fra:1 Mem:125.85M (Peak 125.85M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U41.001
+Fra:1 Mem:125.86M (Peak 125.86M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | -0.241 U42
+Fra:1 Mem:125.86M (Peak 125.86M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | 19-inch mounting rail | X+0.2413
+Fra:1 Mem:125.86M (Peak 125.86M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U01
+Fra:1 Mem:125.87M (Peak 125.87M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U01.001
+Fra:1 Mem:125.87M (Peak 125.87M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U02
+Fra:1 Mem:125.88M (Peak 125.88M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U02.001
+Fra:1 Mem:125.88M (Peak 125.88M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U03.001
+Fra:1 Mem:125.92M (Peak 125.92M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U04
+Fra:1 Mem:125.91M (Peak 125.92M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U04.001
+Fra:1 Mem:125.91M (Peak 125.92M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U05.001
+Fra:1 Mem:125.93M (Peak 125.93M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U06
+Fra:1 Mem:125.92M (Peak 125.93M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U07
+Fra:1 Mem:125.92M (Peak 125.93M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U08
+Fra:1 Mem:125.93M (Peak 125.93M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U08.001
+Fra:1 Mem:125.95M (Peak 125.95M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U09
+Fra:1 Mem:125.94M (Peak 125.95M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U10
+Fra:1 Mem:125.94M (Peak 125.95M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U10.001
+Fra:1 Mem:125.95M (Peak 125.95M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U11
+Fra:1 Mem:125.95M (Peak 125.95M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U11.001
+Fra:1 Mem:125.95M (Peak 125.95M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U12
+Fra:1 Mem:125.96M (Peak 125.96M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U12.001
+Fra:1 Mem:125.96M (Peak 125.96M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U13
+Fra:1 Mem:125.97M (Peak 125.97M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U13.001
+Fra:1 Mem:125.97M (Peak 125.97M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U14
+Fra:1 Mem:125.97M (Peak 125.97M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U14.001
+Fra:1 Mem:125.98M (Peak 125.98M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U15
+Fra:1 Mem:125.98M (Peak 125.98M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U15.001
+Fra:1 Mem:125.98M (Peak 125.98M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U16
+Fra:1 Mem:125.99M (Peak 125.99M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U16.001
+Fra:1 Mem:125.99M (Peak 125.99M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U17
+Fra:1 Mem:126.00M (Peak 126.00M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U17.001
+Fra:1 Mem:126.02M (Peak 126.02M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U18
+Fra:1 Mem:126.01M (Peak 126.02M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U19
+Fra:1 Mem:126.03M (Peak 126.03M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U19.001
+Fra:1 Mem:126.02M (Peak 126.03M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U20.001
+Fra:1 Mem:126.02M (Peak 126.03M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U21
+Fra:1 Mem:126.03M (Peak 126.03M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U21.001
+Fra:1 Mem:126.03M (Peak 126.03M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U22
+Fra:1 Mem:126.03M (Peak 126.03M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U22.001
+Fra:1 Mem:126.04M (Peak 126.04M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U23
+Fra:1 Mem:126.04M (Peak 126.04M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U23.001
+Fra:1 Mem:126.05M (Peak 126.05M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U24.001
+Fra:1 Mem:126.05M (Peak 126.05M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U25
+Fra:1 Mem:126.06M (Peak 126.06M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U25.001
+Fra:1 Mem:126.07M (Peak 126.07M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U26
+Fra:1 Mem:126.07M (Peak 126.07M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U27
+Fra:1 Mem:126.07M (Peak 126.07M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U27.001
+Fra:1 Mem:126.08M (Peak 126.08M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U28
+Fra:1 Mem:126.08M (Peak 126.08M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U28.001
+Fra:1 Mem:126.09M (Peak 126.09M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U29.001
+Fra:1 Mem:126.10M (Peak 126.10M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U30.001
+Fra:1 Mem:126.10M (Peak 126.10M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U31
+Fra:1 Mem:126.10M (Peak 126.10M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U31.001
+Fra:1 Mem:126.11M (Peak 126.11M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U32
+Fra:1 Mem:126.11M (Peak 126.11M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U33
+Fra:1 Mem:126.12M (Peak 126.12M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U33.001
+Fra:1 Mem:126.12M (Peak 126.12M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U34
+Fra:1 Mem:126.12M (Peak 126.12M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U34.001
+Fra:1 Mem:126.13M (Peak 126.13M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U35.001
+Fra:1 Mem:126.14M (Peak 126.14M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U36
+Fra:1 Mem:126.14M (Peak 126.14M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U36.001
+Fra:1 Mem:126.15M (Peak 126.15M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U37.001
+Fra:1 Mem:126.16M (Peak 126.16M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U38
+Fra:1 Mem:126.15M (Peak 126.16M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U38.001
+Fra:1 Mem:126.15M (Peak 126.16M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U39
+Fra:1 Mem:126.16M (Peak 126.16M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U39.001
+Fra:1 Mem:126.16M (Peak 126.16M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U40
+Fra:1 Mem:126.16M (Peak 126.16M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U40.001
+Fra:1 Mem:126.17M (Peak 126.17M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U41.001
+Fra:1 Mem:126.17M (Peak 126.17M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U42
+Fra:1 Mem:126.46M (Peak 126.46M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rail captive screw | +0.241 U42.001
+Fra:1 Mem:126.46M (Peak 126.46M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Depth brace | Z0.10 Y-0.53
+Fra:1 Mem:126.47M (Peak 126.47M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Depth brace | Z1.90 Y-0.53
+Fra:1 Mem:126.47M (Peak 126.47M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Left side closed service panel
+Fra:1 Mem:126.48M (Peak 126.48M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bottom support plinth
+Fra:1 Mem:126.54M (Peak 126.54M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Front glass | smoked tempered pane
+Fra:1 Mem:126.59M (Peak 126.59M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Front door perimeter stile | X-0.375
+Fra:1 Mem:126.61M (Peak 126.61M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Front door perimeter rail | Z0.06
+Fra:1 Mem:127.21M (Peak 127.21M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Glass retaining bead | X-0.345
+Fra:1 Mem:127.22M (Peak 127.22M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Glass retaining bead | X+0.345
+Fra:1 Mem:127.28M (Peak 127.28M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Front door vertical pull handle
+Fra:1 Mem:127.50M (Peak 127.50M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Front door lock cylinder housing
+Fra:1 Mem:127.83M (Peak 127.83M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Front door key barrel
+Fra:1 Mem:127.84M (Peak 127.84M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Front door hinge leaf | Z0.28
+Fra:1 Mem:127.82M (Peak 127.84M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Front door hinge pin | Z0.28
+Fra:1 Mem:127.84M (Peak 127.84M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Front door hinge pin | Z0.74
+Fra:1 Mem:127.84M (Peak 127.84M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Front door hinge leaf | Z1.26
+Fra:1 Mem:127.87M (Peak 127.87M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Front door hinge leaf | Z1.72
+Fra:1 Mem:127.87M (Peak 127.87M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear access panel | graphite
+Fra:1 Mem:127.90M (Peak 127.90M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear perforated vent section | Z0.32
+Fra:1 Mem:127.92M (Peak 127.92M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 00
+Fra:1 Mem:127.93M (Peak 127.93M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 01
+Fra:1 Mem:127.96M (Peak 127.96M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 02
+Fra:1 Mem:127.96M (Peak 127.96M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 03
+Fra:1 Mem:128.00M (Peak 128.00M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 04
+Fra:1 Mem:127.99M (Peak 128.00M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 05
+Fra:1 Mem:127.98M (Peak 128.00M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 07
+Fra:1 Mem:128.00M (Peak 128.00M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 09
+Fra:1 Mem:128.03M (Peak 128.03M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 10
+Fra:1 Mem:128.07M (Peak 128.07M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 11
+Fra:1 Mem:128.15M (Peak 128.15M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 12
+Fra:1 Mem:128.15M (Peak 128.15M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 13
+Fra:1 Mem:128.13M (Peak 128.15M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 14
+Fra:1 Mem:128.16M (Peak 128.16M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 15
+Fra:1 Mem:128.17M (Peak 128.17M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 17
+Fra:1 Mem:128.22M (Peak 128.22M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 18
+Fra:1 Mem:128.25M (Peak 128.25M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 19
+Fra:1 Mem:128.22M (Peak 128.25M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 21
+Fra:1 Mem:128.26M (Peak 128.26M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 22
+Fra:1 Mem:128.45M (Peak 128.45M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.32 / 24
+Fra:1 Mem:128.52M (Peak 128.52M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear perforated vent section | Z0.52
+Fra:1 Mem:128.57M (Peak 128.57M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 00
+Fra:1 Mem:128.56M (Peak 128.57M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 01
+Fra:1 Mem:128.57M (Peak 128.57M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 02
+Fra:1 Mem:128.57M (Peak 128.57M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 03
+Fra:1 Mem:128.61M (Peak 128.61M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 05
+Fra:1 Mem:128.61M (Peak 128.61M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 06
+Fra:1 Mem:128.63M (Peak 128.63M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 07
+Fra:1 Mem:128.65M (Peak 128.65M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 08
+Fra:1 Mem:128.64M (Peak 128.65M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 09
+Fra:1 Mem:128.66M (Peak 128.66M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 10
+Fra:1 Mem:128.70M (Peak 128.70M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 11
+Fra:1 Mem:128.69M (Peak 128.70M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 12
+Fra:1 Mem:128.75M (Peak 128.75M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 13
+Fra:1 Mem:128.72M (Peak 128.75M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 14
+Fra:1 Mem:128.67M (Peak 128.75M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 16
+Fra:1 Mem:128.70M (Peak 128.75M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 17
+Fra:1 Mem:128.69M (Peak 128.75M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 19
+Fra:1 Mem:128.78M (Peak 128.78M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 20
+Fra:1 Mem:128.79M (Peak 128.79M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 21
+Fra:1 Mem:128.79M (Peak 128.79M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 22
+Fra:1 Mem:128.80M (Peak 128.80M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 23
+Fra:1 Mem:128.79M (Peak 128.80M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 0.52 / 24
+Fra:1 Mem:128.81M (Peak 128.81M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 00
+Fra:1 Mem:128.85M (Peak 128.85M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 01
+Fra:1 Mem:128.87M (Peak 128.87M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 02
+Fra:1 Mem:128.88M (Peak 128.88M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 03
+Fra:1 Mem:128.88M (Peak 128.88M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 04
+Fra:1 Mem:128.89M (Peak 128.89M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 05
+Fra:1 Mem:128.91M (Peak 128.91M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 07
+Fra:1 Mem:128.91M (Peak 128.91M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 08
+Fra:1 Mem:128.96M (Peak 128.96M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 09
+Fra:1 Mem:128.96M (Peak 128.96M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 10
+Fra:1 Mem:128.98M (Peak 128.98M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 11
+Fra:1 Mem:128.99M (Peak 128.99M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 12
+Fra:1 Mem:128.99M (Peak 128.99M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 13
+Fra:1 Mem:129.01M (Peak 129.01M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 14
+Fra:1 Mem:129.02M (Peak 129.02M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 15
+Fra:1 Mem:129.06M (Peak 129.06M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 16
+Fra:1 Mem:129.06M (Peak 129.06M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 17
+Fra:1 Mem:129.07M (Peak 129.07M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 18
+Fra:1 Mem:129.08M (Peak 129.08M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 19
+Fra:1 Mem:129.10M (Peak 129.10M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 20
+Fra:1 Mem:129.11M (Peak 129.11M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 21
+Fra:1 Mem:129.12M (Peak 129.12M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 22
+Fra:1 Mem:129.14M (Peak 129.14M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 23
+Fra:1 Mem:129.14M (Peak 129.14M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.48 / 24
+Fra:1 Mem:129.16M (Peak 129.16M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear perforated vent section | Z1.68
+Fra:1 Mem:129.15M (Peak 129.16M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 00
+Fra:1 Mem:129.19M (Peak 129.19M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 01
+Fra:1 Mem:129.21M (Peak 129.21M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 02
+Fra:1 Mem:129.21M (Peak 129.21M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 03
+Fra:1 Mem:129.24M (Peak 129.24M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 04
+Fra:1 Mem:129.23M (Peak 129.24M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 05
+Fra:1 Mem:129.24M (Peak 129.24M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 06
+Fra:1 Mem:129.25M (Peak 129.25M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 08
+Fra:1 Mem:129.28M (Peak 129.28M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 09
+Fra:1 Mem:129.27M (Peak 129.28M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 10
+Fra:1 Mem:129.28M (Peak 129.28M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 11
+Fra:1 Mem:129.31M (Peak 129.31M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 12
+Fra:1 Mem:129.33M (Peak 129.33M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 13
+Fra:1 Mem:129.32M (Peak 129.33M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 14
+Fra:1 Mem:129.34M (Peak 129.34M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 15
+Fra:1 Mem:129.34M (Peak 129.34M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 16
+Fra:1 Mem:129.37M (Peak 129.37M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 17
+Fra:1 Mem:129.37M (Peak 129.37M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 18
+Fra:1 Mem:129.40M (Peak 129.40M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 19
+Fra:1 Mem:129.40M (Peak 129.40M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 20
+Fra:1 Mem:129.44M (Peak 129.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 21
+Fra:1 Mem:129.43M (Peak 129.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 22
+Fra:1 Mem:129.46M (Peak 129.46M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear vent slot | 1.68 / 23
+Fra:1 Mem:129.45M (Peak 129.46M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable manager | X-0.30
+Fra:1 Mem:129.46M (Peak 129.46M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | -0.30 / 0.25
+Fra:1 Mem:129.52M (Peak 129.52M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | -0.30 / 0.37
+Fra:1 Mem:129.50M (Peak 129.52M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | -0.30 / 0.49
+Fra:1 Mem:129.54M (Peak 129.54M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | -0.30 / 0.61
+Fra:1 Mem:129.52M (Peak 129.54M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | -0.30 / 0.73
+Fra:1 Mem:129.54M (Peak 129.54M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | -0.30 / 0.85
+Fra:1 Mem:129.57M (Peak 129.57M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | -0.30 / 0.97
+Fra:1 Mem:129.57M (Peak 129.57M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | -0.30 / 1.09
+Fra:1 Mem:129.56M (Peak 129.57M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | -0.30 / 1.21
+Fra:1 Mem:129.86M (Peak 129.86M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | -0.30 / 1.33
+Fra:1 Mem:129.84M (Peak 129.86M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | -0.30 / 1.45
+Fra:1 Mem:129.85M (Peak 129.86M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | -0.30 / 1.57
+Fra:1 Mem:129.90M (Peak 129.90M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | -0.30 / 1.69
+Fra:1 Mem:129.87M (Peak 129.90M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | +0.30 / 0.25
+Fra:1 Mem:129.89M (Peak 129.90M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | +0.30 / 0.37
+Fra:1 Mem:129.93M (Peak 129.93M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | +0.30 / 0.49
+Fra:1 Mem:129.95M (Peak 129.95M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | +0.30 / 0.61
+Fra:1 Mem:129.93M (Peak 129.95M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | +0.30 / 0.73
+Fra:1 Mem:129.97M (Peak 129.97M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | +0.30 / 0.85
+Fra:1 Mem:130.08M (Peak 130.08M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | +0.30 / 0.97
+Fra:1 Mem:130.07M (Peak 130.08M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | +0.30 / 1.09
+Fra:1 Mem:130.10M (Peak 130.10M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | +0.30 / 1.21
+Fra:1 Mem:130.12M (Peak 130.12M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | +0.30 / 1.33
+Fra:1 Mem:130.13M (Peak 130.13M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | +0.30 / 1.45
+Fra:1 Mem:130.12M (Peak 130.13M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | +0.30 / 1.57
+Fra:1 Mem:130.17M (Peak 130.17M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear cable tie slot | +0.30 / 1.69
+Fra:1 Mem:130.17M (Peak 130.17M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear access door pull
+Fra:1 Mem:130.16M (Peak 130.17M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rear door lock
+Fra:1 Mem:130.18M (Peak 130.18M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Right side solid panel | Z0.10
+Fra:1 Mem:130.19M (Peak 130.19M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Right side solid panel | Z1.79
+Fra:1 Mem:130.20M (Peak 130.20M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Right side panel margin | Y-0.49
+Fra:1 Mem:130.44M (Peak 130.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Right side panel margin | Y+0.49
+Fra:1 Mem:130.26M (Peak 130.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side vent vertical frame | Y-0.36
+Fra:1 Mem:130.25M (Peak 130.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side vent vertical frame | Y+0.36
+Fra:1 Mem:130.25M (Peak 130.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side vent horizontal frame | Z0.33
+Fra:1 Mem:130.28M (Peak 130.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side vent horizontal frame | Z1.67
+Fra:1 Mem:130.28M (Peak 130.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top recessed vent frame
+Fra:1 Mem:130.30M (Peak 130.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top vent slot | 01
+Fra:1 Mem:130.33M (Peak 130.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top vent slot | 02
+Fra:1 Mem:130.32M (Peak 130.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top vent slot | 03
+Fra:1 Mem:130.34M (Peak 130.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top vent slot | 04
+Fra:1 Mem:130.35M (Peak 130.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top vent slot | 05
+Fra:1 Mem:130.35M (Peak 130.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top vent slot | 06
+Fra:1 Mem:130.38M (Peak 130.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top vent slot | 07
+Fra:1 Mem:130.40M (Peak 130.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top vent slot | 08
+Fra:1 Mem:130.43M (Peak 130.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top vent slot | 09
+Fra:1 Mem:130.45M (Peak 130.45M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top vent slot | 10
+Fra:1 Mem:130.46M (Peak 130.46M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top vent slot | 11
+Fra:1 Mem:130.46M (Peak 130.46M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top vent slot | 12
+Fra:1 Mem:130.48M (Peak 130.48M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top vent slot | 13
+Fra:1 Mem:130.49M (Peak 130.49M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top vent slot | 14
+Fra:1 Mem:130.50M (Peak 130.50M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top vent slot | 16
+Fra:1 Mem:130.52M (Peak 130.52M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top vent slot | 17
+Fra:1 Mem:130.52M (Peak 130.52M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling plenum chassis
+Fra:1 Mem:130.54M (Peak 130.54M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | front grille frame
+Fra:1 Mem:130.54M (Peak 130.54M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 01
+Fra:1 Mem:130.59M (Peak 130.59M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 02
+Fra:1 Mem:130.58M (Peak 130.59M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 03
+Fra:1 Mem:130.62M (Peak 130.62M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 04
+Fra:1 Mem:130.63M (Peak 130.63M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 05
+Fra:1 Mem:130.65M (Peak 130.65M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 06
+Fra:1 Mem:130.65M (Peak 130.65M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 07
+Fra:1 Mem:130.69M (Peak 130.69M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 08
+Fra:1 Mem:130.68M (Peak 130.69M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 09
+Fra:1 Mem:130.69M (Peak 130.69M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 10
+Fra:1 Mem:130.71M (Peak 130.71M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 11
+Fra:1 Mem:130.71M (Peak 130.71M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 12
+Fra:1 Mem:130.76M (Peak 130.76M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 13
+Fra:1 Mem:130.75M (Peak 130.76M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 14
+Fra:1 Mem:130.76M (Peak 130.76M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 15
+Fra:1 Mem:130.77M (Peak 130.77M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 16
+Fra:1 Mem:130.78M (Peak 130.78M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 17
+Fra:1 Mem:130.78M (Peak 130.78M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 18
+Fra:1 Mem:130.82M (Peak 130.82M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 19
+Fra:1 Mem:130.82M (Peak 130.82M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 20
+Fra:1 Mem:130.84M (Peak 130.84M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 21
+Fra:1 Mem:130.85M (Peak 130.85M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 22
+Fra:1 Mem:130.89M (Peak 130.89M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 23
+Fra:1 Mem:130.90M (Peak 130.90M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | cooling grille slot 24
+Fra:1 Mem:130.89M (Peak 130.90M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | U37-42 | mounting flange -0.24
+Fra:1 Mem:130.91M (Peak 130.91M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | full-depth chassis
+Fra:1 Mem:130.91M (Peak 130.91M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | metal faceplate
+Fra:1 Mem:130.94M (Peak 130.94M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | mounting ear
+Fra:1 Mem:130.94M (Peak 130.94M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | captive mount screw
+Fra:1 Mem:130.97M (Peak 130.97M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | captive mount screw.001
+Fra:1 Mem:130.97M (Peak 130.97M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | mounting ear.001
+Fra:1 Mem:130.97M (Peak 130.97M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | captive mount screw.003
+Fra:1 Mem:130.97M (Peak 130.97M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | captive mount screw.004
+Fra:1 Mem:130.99M (Peak 130.99M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | side wall seam
+Fra:1 Mem:131.00M (Peak 131.00M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | side wall seam.001
+Fra:1 Mem:130.99M (Peak 131.00M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | status LED 1
+Fra:1 Mem:130.99M (Peak 131.00M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | status LED 3
+Fra:1 Mem:131.05M (Peak 131.05M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | drive bay 1 | tray
+Fra:1 Mem:131.04M (Peak 131.05M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | drive bay 2 | tray
+Fra:1 Mem:131.14M (Peak 131.14M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | drive bay 2 | dark face
+Fra:1 Mem:131.10M (Peak 131.14M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | drive bay 3 | tray
+Fra:1 Mem:131.17M (Peak 131.17M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | drive bay 3 | dark face
+Fra:1 Mem:131.14M (Peak 131.17M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 00-00
+Fra:1 Mem:131.16M (Peak 131.17M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 00-01
+Fra:1 Mem:131.21M (Peak 131.21M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 00-02
+Fra:1 Mem:131.21M (Peak 131.21M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 00-04
+Fra:1 Mem:131.27M (Peak 131.27M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 00-05
+Fra:1 Mem:131.25M (Peak 131.27M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 00-06
+Fra:1 Mem:131.26M (Peak 131.27M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 00-07
+Fra:1 Mem:131.28M (Peak 131.28M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 01-00
+Fra:1 Mem:131.29M (Peak 131.29M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 01-01
+Fra:1 Mem:131.30M (Peak 131.29M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 01-03
+Fra:1 Mem:131.35M (Peak 131.35M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 01-04
+Fra:1 Mem:131.34M (Peak 131.35M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 01-05
+Fra:1 Mem:131.37M (Peak 131.37M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 01-06
+Fra:1 Mem:131.38M (Peak 131.38M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 01-07
+Fra:1 Mem:131.40M (Peak 131.40M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 02-00
+Fra:1 Mem:131.39M (Peak 131.40M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 02-01
+Fra:1 Mem:131.41M (Peak 131.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 02-02
+Fra:1 Mem:131.44M (Peak 131.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 02-03
+Fra:1 Mem:131.44M (Peak 131.44M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 02-04
+Fra:1 Mem:131.45M (Peak 131.45M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 02-05
+Fra:1 Mem:131.48M (Peak 131.48M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 02-06
+Fra:1 Mem:131.50M (Peak 131.50M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 02-07
+Fra:1 Mem:131.49M (Peak 131.50M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 03-00
+Fra:1 Mem:131.49M (Peak 131.50M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 03-01
+Fra:1 Mem:131.54M (Peak 131.54M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 03-02
+Fra:1 Mem:131.54M (Peak 131.54M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 03-03
+Fra:1 Mem:131.54M (Peak 131.54M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 03-04
+Fra:1 Mem:131.56M (Peak 131.56M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 03-05
+Fra:1 Mem:131.58M (Peak 131.58M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 03-06
+Fra:1 Mem:131.56M (Peak 131.58M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 03-07
+Fra:1 Mem:131.60M (Peak 131.60M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 04-00
+Fra:1 Mem:131.64M (Peak 131.65M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 04-01
+Fra:1 Mem:131.63M (Peak 131.65M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 04-02
+Fra:1 Mem:131.64M (Peak 131.65M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 04-03
+Fra:1 Mem:131.65M (Peak 131.65M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 04-04
+Fra:1 Mem:131.68M (Peak 131.68M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 04-05
+Fra:1 Mem:131.69M (Peak 131.69M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 04-06
+Fra:1 Mem:131.69M (Peak 131.69M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 01 | intake perforation 04-07
+Fra:1 Mem:131.73M (Peak 131.72M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | full-depth chassis
+Fra:1 Mem:131.72M (Peak 131.72M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | metal faceplate
+Fra:1 Mem:131.72M (Peak 131.72M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | mounting ear
+Fra:1 Mem:131.77M (Peak 131.77M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | captive mount screw
+Fra:1 Mem:131.76M (Peak 131.77M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | captive mount screw.001
+Fra:1 Mem:131.76M (Peak 131.77M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | captive mount screw.002
+Fra:1 Mem:131.75M (Peak 131.77M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | captive mount screw.003
+Fra:1 Mem:131.76M (Peak 131.77M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | captive mount screw.004
+Fra:1 Mem:131.77M (Peak 131.77M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | captive mount screw.005
+Fra:1 Mem:131.78M (Peak 131.78M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | side wall seam.001
+Fra:1 Mem:131.78M (Peak 131.78M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | rear I/O plate
+Fra:1 Mem:131.79M (Peak 131.79M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | status LED 2
+Fra:1 Mem:131.83M (Peak 131.83M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | status LED 3
+Fra:1 Mem:131.85M (Peak 131.85M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | drive bay 1 | tray
+Fra:1 Mem:131.84M (Peak 131.85M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | drive bay 1 | dark face
+Fra:1 Mem:131.84M (Peak 131.85M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | drive bay 2 | tray
+Fra:1 Mem:131.86M (Peak 131.86M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | drive bay 2 | dark face
+Fra:1 Mem:131.88M (Peak 131.88M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | drive bay 2 | release tab
+Fra:1 Mem:131.90M (Peak 131.90M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | drive bay 3 | tray
+Fra:1 Mem:131.94M (Peak 131.94M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | drive bay 3 | dark face
+Fra:1 Mem:131.94M (Peak 131.94M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | drive bay 3 | release tab
+Fra:1 Mem:131.95M (Peak 131.95M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 00-00
+Fra:1 Mem:131.97M (Peak 131.97M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 00-02
+Fra:1 Mem:131.98M (Peak 131.98M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 00-03
+Fra:1 Mem:131.98M (Peak 131.98M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 00-04
+Fra:1 Mem:132.04M (Peak 132.04M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 00-05
+Fra:1 Mem:132.03M (Peak 132.04M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 00-07
+Fra:1 Mem:132.05M (Peak 132.05M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 01-00
+Fra:1 Mem:132.09M (Peak 132.09M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 01-01
+Fra:1 Mem:132.09M (Peak 132.09M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 01-03
+Fra:1 Mem:132.14M (Peak 132.14M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 01-04
+Fra:1 Mem:132.13M (Peak 132.14M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 01-05
+Fra:1 Mem:132.13M (Peak 132.14M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 01-06
+Fra:1 Mem:132.16M (Peak 132.16M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 01-07
+Fra:1 Mem:132.18M (Peak 132.18M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 02-00
+Fra:1 Mem:132.19M (Peak 132.19M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 02-03
+Fra:1 Mem:132.20M (Peak 132.20M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 02-04
+Fra:1 Mem:132.22M (Peak 132.22M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 02-05
+Fra:1 Mem:132.26M (Peak 132.26M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 02-06
+Fra:1 Mem:132.27M (Peak 132.27M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 02-07
+Fra:1 Mem:132.28M (Peak 132.28M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 03-00
+Fra:1 Mem:132.30M (Peak 132.30M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 03-02
+Fra:1 Mem:132.30M (Peak 132.30M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 03-03
+Fra:1 Mem:132.32M (Peak 132.32M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 03-04
+Fra:1 Mem:132.36M (Peak 132.36M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 03-05
+Fra:1 Mem:132.36M (Peak 132.36M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 03-06
+Fra:1 Mem:132.40M (Peak 132.40M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 03-07
+Fra:1 Mem:132.38M (Peak 132.40M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 04-00
+Fra:1 Mem:132.39M (Peak 132.40M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 04-01
+Fra:1 Mem:132.40M (Peak 132.40M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 04-03
+Fra:1 Mem:132.46M (Peak 132.46M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 04-04
+Fra:1 Mem:132.45M (Peak 132.46M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 04-05
+Fra:1 Mem:132.48M (Peak 132.48M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 04-06
+Fra:1 Mem:132.48M (Peak 132.48M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 02 | intake perforation 04-07
+Fra:1 Mem:132.48M (Peak 132.48M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | full-depth chassis
+Fra:1 Mem:132.50M (Peak 132.50M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | mounting ear
+Fra:1 Mem:132.53M (Peak 132.53M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | captive mount screw
+Fra:1 Mem:132.54M (Peak 132.54M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | captive mount screw.001
+Fra:1 Mem:132.55M (Peak 132.55M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | captive mount screw.002
+Fra:1 Mem:132.54M (Peak 132.55M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | mounting ear.001
+Fra:1 Mem:132.56M (Peak 132.56M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | captive mount screw.003
+Fra:1 Mem:132.56M (Peak 132.56M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | captive mount screw.004
+Fra:1 Mem:132.58M (Peak 132.58M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | captive mount screw.005
+Fra:1 Mem:132.55M (Peak 132.58M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | rear I/O plate
+Fra:1 Mem:132.55M (Peak 132.58M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | status LED 2
+Fra:1 Mem:132.57M (Peak 132.58M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | status LED 3
+Fra:1 Mem:132.60M (Peak 132.60M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | drive bay 1 | tray
+Fra:1 Mem:132.61M (Peak 132.61M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | drive bay 1 | dark face
+Fra:1 Mem:132.63M (Peak 132.63M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | drive bay 1 | release tab
+Fra:1 Mem:132.68M (Peak 132.68M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | intake rib 1
+Fra:1 Mem:132.67M (Peak 132.68M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | drive bay 2 | tray
+Fra:1 Mem:132.68M (Peak 132.68M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | drive bay 2 | dark face
+Fra:1 Mem:132.70M (Peak 132.70M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | intake rib 2
+Fra:1 Mem:132.71M (Peak 132.71M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | drive bay 3 | tray
+Fra:1 Mem:132.73M (Peak 132.73M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | drive bay 3 | dark face
+Fra:1 Mem:132.72M (Peak 132.73M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | drive bay 3 | release tab
+Fra:1 Mem:132.76M (Peak 132.76M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | intake rib 3
+Fra:1 Mem:132.77M (Peak 132.77M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 00-01
+Fra:1 Mem:132.76M (Peak 132.77M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | intake rib 4
+Fra:1 Mem:132.80M (Peak 132.80M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 00-03
+Fra:1 Mem:132.79M (Peak 132.80M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 00-04
+Fra:1 Mem:132.81M (Peak 132.81M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | intake rib 5
+Fra:1 Mem:132.81M (Peak 132.81M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 00-05
+Fra:1 Mem:132.81M (Peak 132.81M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 00-07
+Fra:1 Mem:132.83M (Peak 132.83M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | intake rib 6
+Fra:1 Mem:132.84M (Peak 132.84M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 01-00
+Fra:1 Mem:132.86M (Peak 132.86M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 01-01
+Fra:1 Mem:132.87M (Peak 132.87M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 01-02
+Fra:1 Mem:132.91M (Peak 132.91M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | intake rib 7
+Fra:1 Mem:132.91M (Peak 132.91M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 01-03
+Fra:1 Mem:132.92M (Peak 132.92M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 01-04
+Fra:1 Mem:132.92M (Peak 132.92M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 01-05
+Fra:1 Mem:132.93M (Peak 132.93M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 01-06
+Fra:1 Mem:132.94M (Peak 132.94M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 01-07
+Fra:1 Mem:132.96M (Peak 132.96M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 02-00
+Fra:1 Mem:132.99M (Peak 132.99M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | intake rib 1.001
+Fra:1 Mem:132.98M (Peak 132.99M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 02-01
+Fra:1 Mem:133.00M (Peak 133.00M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 02-02
+Fra:1 Mem:133.02M (Peak 133.02M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 02-03
+Fra:1 Mem:133.03M (Peak 133.03M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 02-04
+Fra:1 Mem:133.05M (Peak 133.05M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 02-06
+Fra:1 Mem:133.04M (Peak 133.05M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 02-07
+Fra:1 Mem:133.06M (Peak 133.06M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | intake rib 3.001
+Fra:1 Mem:133.07M (Peak 133.07M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 03-00
+Fra:1 Mem:133.12M (Peak 133.12M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 03-01
+Fra:1 Mem:133.11M (Peak 133.12M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | intake rib 4.001
+Fra:1 Mem:133.11M (Peak 133.12M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 03-03
+Fra:1 Mem:133.11M (Peak 133.12M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 03-04
+Fra:1 Mem:133.13M (Peak 133.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | intake rib 5.001
+Fra:1 Mem:133.18M (Peak 133.18M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 03-06
+Fra:1 Mem:133.18M (Peak 133.18M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 03-07
+Fra:1 Mem:133.18M (Peak 133.18M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | intake rib 6.001
+Fra:1 Mem:133.22M (Peak 133.22M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 04-00
+Fra:1 Mem:133.21M (Peak 133.22M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 04-01
+Fra:1 Mem:133.20M (Peak 133.22M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 04-02
+Fra:1 Mem:133.23M (Peak 133.23M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | intake rib 7.001
+Fra:1 Mem:133.23M (Peak 133.23M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 04-04
+Fra:1 Mem:133.26M (Peak 133.26M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 04-05
+Fra:1 Mem:133.26M (Peak 133.26M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 04-06
+Fra:1 Mem:133.29M (Peak 133.29M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | intake rib 8.001
+Fra:1 Mem:133.29M (Peak 133.29M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Compute Server 03 | intake perforation 04-07
+Fra:1 Mem:133.30M (Peak 133.30M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | full-depth chassis
+Fra:1 Mem:133.32M (Peak 133.32M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | metal faceplate
+Fra:1 Mem:133.33M (Peak 133.33M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | mounting ear
+Fra:1 Mem:133.35M (Peak 133.35M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | captive mount screw
+Fra:1 Mem:133.35M (Peak 133.35M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | captive mount screw.001
+Fra:1 Mem:133.34M (Peak 133.35M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | mounting ear.001
+Fra:1 Mem:133.36M (Peak 133.36M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | captive mount screw.003
+Fra:1 Mem:133.36M (Peak 133.36M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | captive mount screw.005
+Fra:1 Mem:133.35M (Peak 133.36M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | side wall seam.001
+Fra:1 Mem:133.36M (Peak 133.36M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | status LED 1
+Fra:1 Mem:133.36M (Peak 133.36M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | status LED 2
+Fra:1 Mem:133.37M (Peak 133.37M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | intake rib 1
+Fra:1 Mem:133.42M (Peak 133.42M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray inset 01
+Fra:1 Mem:133.43M (Peak 133.43M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray latch 01
+Fra:1 Mem:133.43M (Peak 133.43M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | individual drive tray 02
+Fra:1 Mem:133.47M (Peak 133.47M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | intake rib 2
+Fra:1 Mem:133.50M (Peak 133.50M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray inset 02
+Fra:1 Mem:133.50M (Peak 133.50M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray latch 02
+Fra:1 Mem:133.51M (Peak 133.51M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | individual drive tray 03
+Fra:1 Mem:133.53M (Peak 133.53M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | intake rib 3
+Fra:1 Mem:133.55M (Peak 133.55M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray inset 03
+Fra:1 Mem:133.55M (Peak 133.55M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray latch 03
+Fra:1 Mem:133.55M (Peak 133.55M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | intake rib 4
+Fra:1 Mem:133.56M (Peak 133.56M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | individual drive tray 04
+Fra:1 Mem:133.58M (Peak 133.58M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray inset 04
+Fra:1 Mem:133.55M (Peak 133.58M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray latch 04
+Fra:1 Mem:133.59M (Peak 133.59M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | individual drive tray 05
+Fra:1 Mem:133.60M (Peak 133.60M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray inset 05
+Fra:1 Mem:133.60M (Peak 133.60M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | intake rib 6
+Fra:1 Mem:133.63M (Peak 133.63M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | individual drive tray 06
+Fra:1 Mem:133.64M (Peak 133.64M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray inset 06
+Fra:1 Mem:133.67M (Peak 133.67M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | intake rib 7
+Fra:1 Mem:133.66M (Peak 133.67M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray latch 06
+Fra:1 Mem:133.68M (Peak 133.68M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | individual drive tray 07
+Fra:1 Mem:133.68M (Peak 133.68M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | intake rib 8
+Fra:1 Mem:133.72M (Peak 133.72M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray latch 07
+Fra:1 Mem:133.70M (Peak 133.72M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | individual drive tray 08
+Fra:1 Mem:133.72M (Peak 133.72M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray inset 08
+Fra:1 Mem:133.75M (Peak 133.75M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray latch 08
+Fra:1 Mem:133.76M (Peak 133.76M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | intake rib 1.001
+Fra:1 Mem:133.78M (Peak 133.78M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | individual drive tray 09
+Fra:1 Mem:133.76M (Peak 133.78M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray inset 09
+Fra:1 Mem:133.80M (Peak 133.80M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | intake rib 2.001
+Fra:1 Mem:133.79M (Peak 133.80M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray latch 09
+Fra:1 Mem:133.78M (Peak 133.80M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray inset 10
+Fra:1 Mem:133.80M (Peak 133.80M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray latch 10
+Fra:1 Mem:133.83M (Peak 133.83M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | individual drive tray 11
+Fra:1 Mem:133.84M (Peak 133.84M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray inset 11
+Fra:1 Mem:133.84M (Peak 133.84M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray latch 11
+Fra:1 Mem:133.87M (Peak 133.87M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | intake rib 4.001
+Fra:1 Mem:133.90M (Peak 133.90M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | individual drive tray 12
+Fra:1 Mem:133.90M (Peak 133.90M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray inset 12
+Fra:1 Mem:133.89M (Peak 133.90M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | intake rib 5.001
+Fra:1 Mem:133.92M (Peak 133.92M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 01 | tray latch 12
+Fra:1 Mem:133.93M (Peak 133.93M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | intake rib 6.001
+Fra:1 Mem:133.93M (Peak 133.93M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | mounting ear
+Fra:1 Mem:133.92M (Peak 133.93M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | captive mount screw
+Fra:1 Mem:133.95M (Peak 133.95M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | intake rib 7.001
+Fra:1 Mem:133.98M (Peak 133.98M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | captive mount screw.001
+Fra:1 Mem:133.98M (Peak 133.98M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | captive mount screw.002
+Fra:1 Mem:133.96M (Peak 133.98M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | captive mount screw.003
+Fra:1 Mem:133.97M (Peak 133.98M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | intake rib 8.001
+Fra:1 Mem:134.00M (Peak 134.00M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | captive mount screw.004
+Fra:1 Mem:133.99M (Peak 134.00M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | captive mount screw.005
+Fra:1 Mem:133.98M (Peak 134.00M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | rear I/O plate
+Fra:1 Mem:133.98M (Peak 134.00M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | status LED 1
+Fra:1 Mem:134.01M (Peak 134.01M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | status LED 2
+Fra:1 Mem:134.05M (Peak 134.05M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | status LED 3
+Fra:1 Mem:134.04M (Peak 134.05M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray latch 01
+Fra:1 Mem:134.05M (Peak 134.05M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | individual drive tray 02
+Fra:1 Mem:134.09M (Peak 134.09M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray inset 02
+Fra:1 Mem:134.13M (Peak 134.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray latch 02
+Fra:1 Mem:134.13M (Peak 134.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | individual drive tray 03
+Fra:1 Mem:134.16M (Peak 134.16M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray inset 03
+Fra:1 Mem:134.16M (Peak 134.16M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray inset 04
+Fra:1 Mem:134.15M (Peak 134.16M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray latch 04
+Fra:1 Mem:134.18M (Peak 134.18M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | individual drive tray 05
+Fra:1 Mem:134.20M (Peak 134.20M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray inset 05
+Fra:1 Mem:134.26M (Peak 134.26M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray latch 05
+Fra:1 Mem:134.26M (Peak 134.26M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | individual drive tray 06
+Fra:1 Mem:134.26M (Peak 134.26M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray inset 06
+Fra:1 Mem:134.30M (Peak 134.30M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray latch 06
+Fra:1 Mem:134.30M (Peak 134.31M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | individual drive tray 07
+Fra:1 Mem:134.29M (Peak 134.31M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray latch 07
+Fra:1 Mem:134.33M (Peak 134.33M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | individual drive tray 08
+Fra:1 Mem:134.36M (Peak 134.36M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray inset 08
+Fra:1 Mem:134.37M (Peak 134.36M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray latch 08
+Fra:1 Mem:134.38M (Peak 134.38M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | individual drive tray 09
+Fra:1 Mem:134.38M (Peak 134.38M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray inset 09
+Fra:1 Mem:134.41M (Peak 134.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | individual drive tray 10
+Fra:1 Mem:134.41M (Peak 134.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray inset 10
+Fra:1 Mem:134.46M (Peak 134.46M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray latch 10
+Fra:1 Mem:134.46M (Peak 134.46M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | individual drive tray 11
+Fra:1 Mem:134.48M (Peak 134.48M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray inset 11
+Fra:1 Mem:134.49M (Peak 134.49M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray latch 11
+Fra:1 Mem:134.51M (Peak 134.51M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | individual drive tray 12
+Fra:1 Mem:134.50M (Peak 134.51M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Storage Server 02 | tray latch 12
+Fra:1 Mem:134.56M (Peak 134.56M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | full-depth chassis
+Fra:1 Mem:134.55M (Peak 134.56M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | metal faceplate
+Fra:1 Mem:134.57M (Peak 134.57M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | mounting ear
+Fra:1 Mem:134.57M (Peak 134.57M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | captive mount screw
+Fra:1 Mem:134.58M (Peak 134.58M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | captive mount screw.001
+Fra:1 Mem:134.58M (Peak 134.58M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | captive mount screw.003
+Fra:1 Mem:134.59M (Peak 134.59M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | captive mount screw.004
+Fra:1 Mem:134.62M (Peak 134.62M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | side wall seam
+Fra:1 Mem:134.61M (Peak 134.62M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | side wall seam.001
+Fra:1 Mem:134.61M (Peak 134.62M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | status LED 1
+Fra:1 Mem:134.61M (Peak 134.62M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | status LED 2
+Fra:1 Mem:134.63M (Peak 134.63M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | status LED 3
+Fra:1 Mem:134.62M (Peak 134.63M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | intake fan surround
+Fra:1 Mem:134.64M (Peak 134.64M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | intake fan hub
+Fra:1 Mem:134.70M (Peak 134.70M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | intake fan surround.001
+Fra:1 Mem:134.74M (Peak 134.74M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | intake fan dark core.001
+Fra:1 Mem:134.75M (Peak 134.75M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 01 | GPU intake divider
+Fra:1 Mem:134.85M (Peak 134.85M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | full-depth chassis
+Fra:1 Mem:134.87M (Peak 134.87M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | captive mount screw
+Fra:1 Mem:134.83M (Peak 134.87M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | captive mount screw.001
+Fra:1 Mem:134.89M (Peak 134.89M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | captive mount screw.002
+Fra:1 Mem:134.88M (Peak 134.89M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | mounting ear.001
+Fra:1 Mem:134.88M (Peak 134.89M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | captive mount screw.003
+Fra:1 Mem:134.91M (Peak 134.91M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | captive mount screw.004
+Fra:1 Mem:134.90M (Peak 134.91M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | captive mount screw.005
+Fra:1 Mem:134.89M (Peak 134.91M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | side wall seam
+Fra:1 Mem:134.90M (Peak 134.91M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | rear I/O plate
+Fra:1 Mem:134.91M (Peak 134.91M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | status LED 1
+Fra:1 Mem:134.96M (Peak 134.96M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | status LED 2
+Fra:1 Mem:134.95M (Peak 134.96M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | status LED 3
+Fra:1 Mem:135.01M (Peak 135.01M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | intake fan surround
+Fra:1 Mem:135.04M (Peak 135.04M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | intake fan dark core
+Fra:1 Mem:135.01M (Peak 135.04M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | intake fan hub
+Fra:1 Mem:135.05M (Peak 135.05M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | intake fan surround.001
+Fra:1 Mem:135.02M (Peak 135.05M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GPU Server 02 | GPU intake divider
+Fra:1 Mem:135.03M (Peak 135.05M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | metal faceplate
+Fra:1 Mem:135.12M (Peak 135.12M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | mounting ear
+Fra:1 Mem:135.20M (Peak 135.20M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | captive mount screw
+Fra:1 Mem:135.21M (Peak 135.21M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | captive mount screw.001
+Fra:1 Mem:135.17M (Peak 135.21M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | captive mount screw.002
+Fra:1 Mem:135.17M (Peak 135.21M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | mounting ear.001
+Fra:1 Mem:135.16M (Peak 135.21M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | captive mount screw.005
+Fra:1 Mem:135.18M (Peak 135.21M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | side wall seam
+Fra:1 Mem:135.20M (Peak 135.21M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | side wall seam.001
+Fra:1 Mem:135.19M (Peak 135.21M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | rear I/O plate
+Fra:1 Mem:135.19M (Peak 135.21M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | status LED 1
+Fra:1 Mem:135.25M (Peak 135.25M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | status LED 2
+Fra:1 Mem:135.24M (Peak 135.25M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | status LED 3
+Fra:1 Mem:135.25M (Peak 135.25M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | RJ45 port 01 bezel
+Fra:1 Mem:135.28M (Peak 135.28M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | RJ45 port 01 cavity
+Fra:1 Mem:135.30M (Peak 135.32M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | port 01 activity
+Fra:1 Mem:135.32M (Peak 135.32M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | RJ45 port 02 cavity
+Fra:1 Mem:135.28M (Peak 135.32M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | port 02 activity
+Fra:1 Mem:135.27M (Peak 135.32M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | RJ45 port 03 cavity
+Fra:1 Mem:135.35M (Peak 135.35M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | port 03 activity
+Fra:1 Mem:135.33M (Peak 135.35M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | RJ45 port 04 bezel
+Fra:1 Mem:135.34M (Peak 135.35M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | RJ45 port 04 cavity
+Fra:1 Mem:135.37M (Peak 135.37M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | port 04 activity
+Fra:1 Mem:135.36M (Peak 135.37M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | RJ45 port 05 bezel
+Fra:1 Mem:135.39M (Peak 135.39M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | RJ45 port 05 cavity
+Fra:1 Mem:135.38M (Peak 135.39M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | port 05 activity
+Fra:1 Mem:135.40M (Peak 135.40M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | RJ45 port 06 cavity
+Fra:1 Mem:135.40M (Peak 135.40M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ethernet cable 01 | Network Switch 01 P01
+Fra:1 Mem:135.42M (Peak 135.42M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | port 06 activity
+Fra:1 Mem:135.44M (Peak 135.44M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 00-00
+Fra:1 Mem:135.45M (Peak 135.45M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 00-01
+Fra:1 Mem:135.52M (Peak 135.52M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 00-02
+Fra:1 Mem:135.53M (Peak 135.53M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 00-03
+Fra:1 Mem:135.55M (Peak 135.55M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 00-04
+Fra:1 Mem:135.58M (Peak 135.58M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 00-05
+Fra:1 Mem:135.59M (Peak 135.59M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 00-06
+Fra:1 Mem:135.62M (Peak 135.62M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 00-07
+Fra:1 Mem:135.62M (Peak 135.62M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 00-08
+Fra:1 Mem:135.66M (Peak 135.66M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 00-09
+Fra:1 Mem:135.69M (Peak 135.69M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 00-10
+Fra:1 Mem:135.69M (Peak 135.69M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 00-11
+Fra:1 Mem:135.71M (Peak 135.71M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 00-12
+Fra:1 Mem:135.72M (Peak 135.72M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ethernet cable 02 | Network Switch 01 P02
+Fra:1 Mem:135.73M (Peak 135.73M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 00-14
+Fra:1 Mem:135.74M (Peak 135.74M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 00-16
+Fra:1 Mem:135.86M (Peak 135.86M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 00-17
+Fra:1 Mem:135.88M (Peak 135.88M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 01-00
+Fra:1 Mem:135.89M (Peak 135.89M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 01-01
+Fra:1 Mem:135.93M (Peak 135.93M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 01-02
+Fra:1 Mem:135.92M (Peak 135.93M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 01-03
+Fra:1 Mem:135.93M (Peak 135.93M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 01-04
+Fra:1 Mem:135.96M (Peak 135.96M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 01-05
+Fra:1 Mem:135.96M (Peak 135.96M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 01-06
+Fra:1 Mem:135.97M (Peak 135.97M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 01-07
+Fra:1 Mem:136.00M (Peak 136.00M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 01-08
+Fra:1 Mem:136.02M (Peak 136.02M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 01-09
+Fra:1 Mem:136.05M (Peak 136.05M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ethernet cable 03 | Network Switch 01 P03
+Fra:1 Mem:136.05M (Peak 136.05M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 01-11
+Fra:1 Mem:136.06M (Peak 136.06M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 01-12
+Fra:1 Mem:136.13M (Peak 136.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 01-13
+Fra:1 Mem:136.18M (Peak 136.18M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 01-14
+Fra:1 Mem:136.17M (Peak 136.18M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 01-15
+Fra:1 Mem:136.22M (Peak 136.22M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 01-16
+Fra:1 Mem:136.24M (Peak 136.24M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 01-17
+Fra:1 Mem:136.23M (Peak 136.24M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 02-00
+Fra:1 Mem:136.25M (Peak 136.25M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 02-01
+Fra:1 Mem:136.25M (Peak 136.25M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 02-02
+Fra:1 Mem:136.26M (Peak 136.26M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 02-03
+Fra:1 Mem:136.29M (Peak 136.29M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 02-04
+Fra:1 Mem:136.32M (Peak 136.32M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 02-05
+Fra:1 Mem:136.35M (Peak 136.35M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 02-06
+Fra:1 Mem:136.35M (Peak 136.35M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ethernet cable 04 | Network Switch 01 P04
+Fra:1 Mem:136.35M (Peak 136.35M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 02-08
+Fra:1 Mem:136.38M (Peak 136.38M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 02-09
+Fra:1 Mem:136.43M (Peak 136.43M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 02-10
+Fra:1 Mem:136.47M (Peak 136.47M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 02-11
+Fra:1 Mem:136.48M (Peak 136.48M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 02-12
+Fra:1 Mem:136.55M (Peak 136.55M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 02-13
+Fra:1 Mem:136.56M (Peak 136.56M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 02-14
+Fra:1 Mem:136.57M (Peak 136.57M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 02-15
+Fra:1 Mem:136.56M (Peak 136.57M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 02-16
+Fra:1 Mem:136.61M (Peak 136.61M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 02-17
+Fra:1 Mem:136.60M (Peak 136.61M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 03-00
+Fra:1 Mem:136.61M (Peak 136.61M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 03-01
+Fra:1 Mem:136.63M (Peak 136.63M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 03-02
+Fra:1 Mem:136.67M (Peak 136.67M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 03-03
+Fra:1 Mem:136.65M (Peak 136.67M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ethernet cable 05 | Network Switch 01 P05
+Fra:1 Mem:136.67M (Peak 136.67M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 03-05
+Fra:1 Mem:136.69M (Peak 136.69M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 03-06
+Fra:1 Mem:136.74M (Peak 136.74M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 03-07
+Fra:1 Mem:136.81M (Peak 136.81M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 03-08
+Fra:1 Mem:136.81M (Peak 136.81M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 03-09
+Fra:1 Mem:136.85M (Peak 136.85M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 03-10
+Fra:1 Mem:136.90M (Peak 136.90M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 03-11
+Fra:1 Mem:136.86M (Peak 136.90M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 03-12
+Fra:1 Mem:136.88M (Peak 136.90M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 03-13
+Fra:1 Mem:136.90M (Peak 136.90M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 03-14
+Fra:1 Mem:136.90M (Peak 136.90M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 03-15
+Fra:1 Mem:136.94M (Peak 136.94M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 03-16
+Fra:1 Mem:136.94M (Peak 136.94M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | vent slot 03-17
+Fra:1 Mem:136.99M (Peak 136.99M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 01 | mounting ear grip
+Fra:1 Mem:136.97M (Peak 136.99M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ethernet cable 06 | Network Switch 01 P06
+Fra:1 Mem:136.98M (Peak 136.99M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | full-depth chassis
+Fra:1 Mem:136.99M (Peak 136.99M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | metal faceplate
+Fra:1 Mem:137.02M (Peak 137.02M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | mounting ear
+Fra:1 Mem:137.10M (Peak 137.10M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | captive mount screw
+Fra:1 Mem:137.13M (Peak 137.13M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | captive mount screw.001
+Fra:1 Mem:137.15M (Peak 137.15M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | captive mount screw.002
+Fra:1 Mem:137.14M (Peak 137.15M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | captive mount screw.003
+Fra:1 Mem:137.15M (Peak 137.15M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | captive mount screw.004
+Fra:1 Mem:137.17M (Peak 137.17M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | captive mount screw.005
+Fra:1 Mem:137.17M (Peak 137.17M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | side wall seam
+Fra:1 Mem:137.15M (Peak 137.17M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | status LED 1
+Fra:1 Mem:137.17M (Peak 137.17M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | status LED 3
+Fra:1 Mem:137.25M (Peak 137.25M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | RJ45 port 01 bezel
+Fra:1 Mem:137.23M (Peak 137.25M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | RJ45 port 02 bezel
+Fra:1 Mem:137.28M (Peak 137.28M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | RJ45 port 02 cavity
+Fra:1 Mem:137.31M (Peak 137.31M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ethernet cable 07 | Network Switch 02 P01
+Fra:1 Mem:137.28M (Peak 137.31M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | RJ45 port 03 cavity
+Fra:1 Mem:137.31M (Peak 137.31M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | port 03 activity
+Fra:1 Mem:137.34M (Peak 137.34M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | RJ45 port 04 bezel
+Fra:1 Mem:137.35M (Peak 137.35M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | RJ45 port 04 cavity
+Fra:1 Mem:137.39M (Peak 137.39M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | RJ45 port 05 bezel
+Fra:1 Mem:137.48M (Peak 137.48M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | RJ45 port 05 cavity
+Fra:1 Mem:137.50M (Peak 137.50M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | port 05 activity
+Fra:1 Mem:137.50M (Peak 137.50M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | RJ45 port 06 bezel
+Fra:1 Mem:137.49M (Peak 137.50M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | RJ45 port 06 cavity
+Fra:1 Mem:137.50M (Peak 137.50M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | port 06 activity
+Fra:1 Mem:137.52M (Peak 137.52M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 00-00
+Fra:1 Mem:137.52M (Peak 137.52M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 00-02
+Fra:1 Mem:137.55M (Peak 137.55M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 00-03
+Fra:1 Mem:137.61M (Peak 137.61M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 00-04
+Fra:1 Mem:137.60M (Peak 137.61M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 00-05
+Fra:1 Mem:137.61M (Peak 137.61M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 00-06
+Fra:1 Mem:137.62M (Peak 137.62M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ethernet cable 08 | Network Switch 02 P02
+Fra:1 Mem:137.64M (Peak 137.64M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 00-07
+Fra:1 Mem:137.66M (Peak 137.66M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 00-09
+Fra:1 Mem:137.70M (Peak 137.70M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 00-10
+Fra:1 Mem:137.75M (Peak 137.75M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 00-11
+Fra:1 Mem:137.79M (Peak 137.79M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 00-12
+Fra:1 Mem:137.81M (Peak 137.81M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 00-13
+Fra:1 Mem:137.83M (Peak 137.83M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 00-14
+Fra:1 Mem:137.85M (Peak 137.85M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 00-15
+Fra:1 Mem:137.81M (Peak 137.85M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 00-16
+Fra:1 Mem:137.85M (Peak 137.85M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 01-00
+Fra:1 Mem:137.89M (Peak 137.89M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 01-01
+Fra:1 Mem:137.91M (Peak 137.91M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 01-02
+Fra:1 Mem:137.95M (Peak 137.95M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 01-03
+Fra:1 Mem:137.93M (Peak 137.95M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 01-04
+Fra:1 Mem:137.95M (Peak 137.95M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 01-05
+Fra:1 Mem:137.97M (Peak 137.97M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 01-07
+Fra:1 Mem:137.98M (Peak 137.98M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 01-08
+Fra:1 Mem:137.99M (Peak 138.00M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 01-09
+Fra:1 Mem:138.14M (Peak 138.14M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 01-10
+Fra:1 Mem:138.14M (Peak 138.14M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 01-11
+Fra:1 Mem:138.15M (Peak 138.15M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 01-12
+Fra:1 Mem:138.17M (Peak 138.17M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 01-13
+Fra:1 Mem:138.14M (Peak 138.17M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 01-14
+Fra:1 Mem:138.18M (Peak 138.18M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 01-16
+Fra:1 Mem:138.20M (Peak 138.20M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 01-17
+Fra:1 Mem:138.24M (Peak 138.24M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 02-00
+Fra:1 Mem:138.27M (Peak 138.27M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 02-01
+Fra:1 Mem:138.25M (Peak 138.27M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 02-02
+Fra:1 Mem:138.29M (Peak 138.29M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ethernet cable 10 | Network Switch 02 P04
+Fra:1 Mem:138.29M (Peak 138.29M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 02-04
+Fra:1 Mem:138.30M (Peak 138.30M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 02-06
+Fra:1 Mem:138.34M (Peak 138.34M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 02-07
+Fra:1 Mem:138.46M (Peak 138.45M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 02-08
+Fra:1 Mem:138.44M (Peak 138.45M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 02-09
+Fra:1 Mem:138.49M (Peak 138.49M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 02-10
+Fra:1 Mem:138.50M (Peak 138.50M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 02-12
+Fra:1 Mem:138.47M (Peak 138.50M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 02-13
+Fra:1 Mem:138.51M (Peak 138.51M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 02-14
+Fra:1 Mem:138.53M (Peak 138.53M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 02-15
+Fra:1 Mem:138.53M (Peak 138.53M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 02-16
+Fra:1 Mem:138.57M (Peak 138.57M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 02-17
+Fra:1 Mem:138.60M (Peak 138.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 03-00
+Fra:1 Mem:138.62M (Peak 138.62M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 03-01
+Fra:1 Mem:138.62M (Peak 138.62M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ethernet cable 11 | Network Switch 02 P05
+Fra:1 Mem:138.63M (Peak 138.63M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 03-03
+Fra:1 Mem:138.64M (Peak 138.65M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 03-04
+Fra:1 Mem:138.77M (Peak 138.77M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 03-05
+Fra:1 Mem:138.81M (Peak 138.81M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 03-06
+Fra:1 Mem:138.80M (Peak 138.81M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 03-07
+Fra:1 Mem:138.82M (Peak 138.82M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 03-08
+Fra:1 Mem:138.80M (Peak 138.82M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 03-09
+Fra:1 Mem:138.83M (Peak 138.83M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 03-11
+Fra:1 Mem:138.83M (Peak 138.83M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 03-12
+Fra:1 Mem:138.89M (Peak 138.89M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 03-13
+Fra:1 Mem:138.90M (Peak 138.90M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 03-14
+Fra:1 Mem:138.92M (Peak 138.92M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 03-15
+Fra:1 Mem:138.93M (Peak 138.93M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Ethernet cable 12 | Network Switch 02 P06
+Fra:1 Mem:138.94M (Peak 138.94M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 03-16
+Fra:1 Mem:138.95M (Peak 138.95M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | vent slot 03-17
+Fra:1 Mem:139.02M (Peak 139.02M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | mounting ear grip
+Fra:1 Mem:139.05M (Peak 139.05M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Network Switch 02 | mounting ear grip.001
+Fra:1 Mem:139.09M (Peak 139.09M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 01 | shell
+Fra:1 Mem:139.09M (Peak 139.09M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 01 | latch
+Fra:1 Mem:139.11M (Peak 139.11M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 01 | blue boot
+Fra:1 Mem:139.13M (Peak 139.13M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 02 | shell
+Fra:1 Mem:139.13M (Peak 139.13M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 02 | latch
+Fra:1 Mem:139.14M (Peak 139.14M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 02 | blue boot
+Fra:1 Mem:139.16M (Peak 139.16M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 03 | shell
+Fra:1 Mem:139.20M (Peak 139.21M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 03 | latch
+Fra:1 Mem:139.20M (Peak 139.21M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 03 | blue boot
+Fra:1 Mem:139.21M (Peak 139.21M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 04 | shell
+Fra:1 Mem:139.23M (Peak 139.23M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 04 | latch
+Fra:1 Mem:139.25M (Peak 139.25M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 04 | blue boot
+Fra:1 Mem:139.25M (Peak 139.25M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 05 | shell
+Fra:1 Mem:139.27M (Peak 139.27M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 05 | latch
+Fra:1 Mem:139.29M (Peak 139.29M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 05 | blue boot
+Fra:1 Mem:139.28M (Peak 139.29M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 06 | shell
+Fra:1 Mem:139.30M (Peak 139.30M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 06 | latch
+Fra:1 Mem:139.32M (Peak 139.32M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 06 | blue boot
+Fra:1 Mem:139.34M (Peak 139.34M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 07 | shell
+Fra:1 Mem:139.36M (Peak 139.36M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 07 | latch
+Fra:1 Mem:139.36M (Peak 139.36M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 07 | blue boot
+Fra:1 Mem:139.37M (Peak 139.37M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 08 | shell
+Fra:1 Mem:139.39M (Peak 139.39M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 08 | latch
+Fra:1 Mem:139.41M (Peak 139.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 08 | blue boot
+Fra:1 Mem:139.41M (Peak 139.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 09 | shell
+Fra:1 Mem:139.43M (Peak 139.43M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 09 | latch
+Fra:1 Mem:139.45M (Peak 139.45M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 09 | blue boot
+Fra:1 Mem:139.46M (Peak 139.46M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 10 | shell
+Fra:1 Mem:139.45M (Peak 139.46M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 11 | latch
+Fra:1 Mem:139.55M (Peak 139.55M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 11 | blue boot
+Fra:1 Mem:139.54M (Peak 139.55M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 12 | shell
+Fra:1 Mem:139.59M (Peak 139.59M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RJ45 plug 12 | latch
+Fra:1 Mem:139.55M (Peak 139.59M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cable tie locking tab 01
+Fra:1 Mem:139.56M (Peak 139.59M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cable bundle tie 02
+Fra:1 Mem:139.61M (Peak 139.61M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cable tie locking tab 02
+Fra:1 Mem:139.63M (Peak 139.63M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cable bundle tie 03
+Fra:1 Mem:139.66M (Peak 139.66M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cable tie locking tab 03
+Fra:1 Mem:139.67M (Peak 139.67M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Right interior cable management channel
+Fra:1 Mem:139.68M (Peak 139.68M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Right cable manager tie point | Z0.24
+Fra:1 Mem:139.68M (Peak 139.68M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Right cable manager tie point | Z0.36
+Fra:1 Mem:139.71M (Peak 139.71M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Right cable manager tie point | Z0.60
+Fra:1 Mem:139.71M (Peak 139.71M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Right cable manager tie point | Z0.72
+Fra:1 Mem:139.76M (Peak 139.76M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Right cable manager tie point | Z0.84
+Fra:1 Mem:139.77M (Peak 139.77M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Right cable manager tie point | Z0.96
+Fra:1 Mem:139.76M (Peak 139.77M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Right cable manager tie point | Z1.08
+Fra:1 Mem:139.78M (Peak 139.78M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Right cable manager tie point | Z1.20
+Fra:1 Mem:139.81M (Peak 139.81M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Right cable manager tie point | Z1.32
+Fra:1 Mem:139.79M (Peak 139.81M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Right cable manager tie point | Z1.56
+Fra:1 Mem:139.86M (Peak 139.86M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Right cable manager tie point | Z1.68
+Fra:1 Mem:139.87M (Peak 139.87M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 01 | outer shroud
+Fra:1 Mem:139.88M (Peak 139.88M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 01 | aluminum ring
+Fra:1 Mem:139.88M (Peak 139.88M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 01 | dark rotor cavity
+Fra:1 Mem:139.91M (Peak 139.91M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 01 | Blade 01 of 8
+Fra:1 Mem:139.91M (Peak 139.91M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 01 | Blade 02 of 8
+Fra:1 Mem:140.00M (Peak 140.00M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Blue floor accent strip | Z0.05
+Fra:1 Mem:140.08M (Peak 140.08M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 01 | Blade 04 of 8
+Fra:1 Mem:140.15M (Peak 140.15M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 01 | Blade 05 of 8
+Fra:1 Mem:140.19M (Peak 140.19M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Navy studio backdrop
+Fra:1 Mem:140.17M (Peak 140.19M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 01 | Blade 06 of 8
+Fra:1 Mem:140.17M (Peak 140.19M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 01 | Blade 07 of 8
+Fra:1 Mem:140.21M (Peak 140.21M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top softbox
+Fra:1 Mem:140.25M (Peak 140.25M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 01 | Blade 08 of 8
+Fra:1 Mem:140.20M (Peak 140.25M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Front fill panel
+Fra:1 Mem:140.23M (Peak 140.25M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 01 | hub cap
+Fra:1 Mem:140.24M (Peak 140.25M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Blue right rim
+Fra:1 Mem:140.25M (Peak 140.25M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Large soft key
+Fra:1 Mem:140.27M (Peak 140.27M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Foot threaded stem | +0.34 +0.50
+Fra:1 Mem:140.37M (Peak 140.37M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 01 | shroud fastener 1
+Fra:1 Mem:140.39M (Peak 140.39M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 01 | shroud fastener 2
+Fra:1 Mem:140.43M (Peak 140.43M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 01 | shroud fastener 3
+Fra:1 Mem:140.44M (Peak 140.44M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 01 | shroud fastener 4
+Fra:1 Mem:140.41M (Peak 140.44M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 02 | outer shroud
+Fra:1 Mem:140.43M (Peak 140.44M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 02 | aluminum ring
+Fra:1 Mem:140.36M (Peak 140.44M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 02 | dark rotor cavity
+Fra:1 Mem:140.73M (Peak 140.73M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 02 | Blade 01 of 8
+Fra:1 Mem:140.64M (Peak 140.73M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 02 | Blade 02 of 8
+Fra:1 Mem:140.68M (Peak 140.73M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 02 | Blade 03 of 8
+Fra:1 Mem:140.73M (Peak 140.73M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Adjustable leveling foot | +0.34 +0.50
+Fra:1 Mem:140.61M (Peak 140.73M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 02 | Blade 04 of 8
+Fra:1 Mem:140.69M (Peak 140.73M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 02 | Blade 05 of 8
+Fra:1 Mem:140.73M (Peak 140.73M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 02 | Blade 06 of 8
+Fra:1 Mem:140.73M (Peak 140.73M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 02 | Blade 07 of 8
+Fra:1 Mem:140.78M (Peak 140.78M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 02 | Blade 08 of 8
+Fra:1 Mem:140.80M (Peak 140.80M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 02 | central hub
+Fra:1 Mem:140.82M (Peak 140.82M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 02 | hub cap
+Fra:1 Mem:140.88M (Peak 140.88M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 02 | shroud fastener 1
+Fra:1 Mem:140.93M (Peak 140.93M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 02 | shroud fastener 2
+Fra:1 Mem:141.04M (Peak 141.04M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 02 | shroud fastener 3
+Fra:1 Mem:141.06M (Peak 141.06M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 02 | shroud fastener 4
+Fra:1 Mem:141.02M (Peak 141.06M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 03 | outer shroud
+Fra:1 Mem:140.89M (Peak 141.06M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 03 | aluminum ring
+Fra:1 Mem:140.92M (Peak 141.06M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 03 | Blade 01 of 8
+Fra:1 Mem:141.16M (Peak 141.16M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 03 | Blade 02 of 8
+Fra:1 Mem:141.21M (Peak 141.21M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Adjustable leveling foot | +0.34 -0.50
+Fra:1 Mem:141.23M (Peak 141.23M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 03 | Blade 03 of 8
+Fra:1 Mem:141.20M (Peak 141.23M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 03 | Blade 04 of 8
+Fra:1 Mem:141.24M (Peak 141.24M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 03 | Blade 05 of 8
+Fra:1 Mem:141.27M (Peak 141.27M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 03 | Blade 06 of 8
+Fra:1 Mem:141.28M (Peak 141.28M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 03 | Blade 07 of 8
+Fra:1 Mem:141.29M (Peak 141.29M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 03 | Blade 08 of 8
+Fra:1 Mem:141.34M (Peak 141.34M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 03 | central hub
+Fra:1 Mem:141.36M (Peak 141.36M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 03 | hub cap
+Fra:1 Mem:141.31M (Peak 141.36M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Foot threaded stem | -0.34 +0.50
+Fra:1 Mem:141.37M (Peak 141.37M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 03 | shroud fastener 1
+Fra:1 Mem:141.55M (Peak 141.55M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 03 | shroud fastener 2
+Fra:1 Mem:141.51M (Peak 141.55M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 03 | shroud fastener 3
+Fra:1 Mem:141.47M (Peak 141.55M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fan 03 | shroud fastener 4
+Fra:1 Mem:141.48M (Peak 141.55M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Adjustable leveling foot | -0.34 -0.50
+Fra:1 Mem:141.50M (Peak 141.55M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Foot threaded stem | -0.34 -0.50
+Fra:1 Mem:141.44M (Peak 141.55M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Adjustable leveling foot | -0.34 +0.50
+Fra:1 Mem:141.58M (Peak 141.58M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:85.68M (Peak 141.58M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:85.68M (Peak 141.58M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:85.68M (Peak 141.58M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:85.68M (Peak 141.58M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:85.78M (Peak 141.58M) | Time:00:00.26 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:85.78M (Peak 141.58M) | Time:00:00.26 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:85.78M (Peak 141.58M) | Time:00:00.26 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:85.78M (Peak 141.58M) | Time:00:00.26 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:85.78M (Peak 141.58M) | Time:00:00.26 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:85.78M (Peak 141.58M) | Time:00:00.26 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:86.04M (Peak 141.58M) | Time:00:00.26 | Mem:0.27M, Peak:0.27M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:86.04M (Peak 141.58M) | Time:00:00.26 | Mem:0.27M, Peak:0.27M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:86.04M (Peak 141.58M) | Time:00:00.26 | Mem:0.27M, Peak:0.27M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:86.04M (Peak 141.58M) | Time:00:00.26 | Mem:0.27M, Peak:0.27M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:86.04M (Peak 141.58M) | Time:00:00.26 | Mem:0.27M, Peak:0.27M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:88.78M (Peak 141.58M) | Time:00:00.26 | Mem:0.34M, Peak:0.34M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:88.66M (Peak 141.58M) | Time:00:00.26 | Mem:2.88M, Peak:2.88M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:88.67M (Peak 141.58M) | Time:00:00.26 | Mem:2.88M, Peak:2.88M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:88.67M (Peak 141.58M) | Time:00:00.27 | Mem:7.61M, Peak:7.61M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:88.67M (Peak 141.58M) | Time:00:00.28 | Mem:12.74M, Peak:17.46M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:88.67M (Peak 141.58M) | Time:00:00.28 | Mem:12.74M, Peak:17.46M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:96.12M (Peak 141.58M) | Time:00:00.28 | Mem:12.74M, Peak:17.46M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:96.12M (Peak 141.58M) | Time:00:00.28 | Mem:20.19M, Peak:20.19M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:96.12M (Peak 141.58M) | Time:00:00.28 | Mem:20.20M, Peak:20.20M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:96.12M (Peak 141.58M) | Time:00:00.28 | Mem:20.20M, Peak:20.20M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:96.12M (Peak 141.58M) | Time:00:00.28 | Mem:20.20M, Peak:20.20M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:96.12M (Peak 141.58M) | Time:00:00.28 | Mem:20.20M, Peak:20.20M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:96.12M (Peak 141.58M) | Time:00:00.28 | Mem:20.28M, Peak:20.28M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:96.12M (Peak 141.58M) | Time:00:00.28 | Mem:20.28M, Peak:20.28M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:96.26M (Peak 141.58M) | Time:00:00.29 | Mem:20.42M, Peak:20.42M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:96.26M (Peak 141.58M) | Time:00:00.29 | Mem:20.42M, Peak:20.42M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:96.27M (Peak 141.58M) | Time:00:00.29 | Mem:20.34M, Peak:20.42M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:96.27M (Peak 141.58M) | Time:00:00.29 | Mem:20.43M, Peak:20.43M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:96.27M (Peak 141.58M) | Time:00:00.29 | Mem:20.43M, Peak:20.43M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:96.29M (Peak 141.58M) | Time:00:00.29 | Mem:20.43M, Peak:20.43M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:96.29M (Peak 141.58M) | Time:00:00.29 | Mem:20.43M, Peak:20.43M | Scene, ViewLayer | Sample 0/48
+Fra:1 Mem:163.18M (Peak 163.18M) | Time:00:01.60 | Remaining:01:01.74 | Mem:87.22M, Peak:87.22M | Scene, ViewLayer | Sample 1/48
+Fra:1 Mem:163.18M (Peak 163.18M) | Time:00:21.15 | Remaining:00:38.04 | Mem:87.22M, Peak:87.22M | Scene, ViewLayer | Sample 17/48
+Fra:1 Mem:191.30M (Peak 233.49M) | Time:01:03.77 | Mem:87.22M, Peak:87.22M | Scene, ViewLayer | Sample 48/48
+Fra:1 Mem:191.30M (Peak 233.49M) | Time:01:03.77 | Mem:87.22M, Peak:87.22M | Scene, ViewLayer | Finished
+Saved: 'E:\shop\istock\AI_Server_Rack_001_STAGE03_PREVIEW.png'
+Time: 01:04.11 (Saving: 00:00.32)
+
+Info: Saved as "AI_Server_Rack_001_STAGE03.blend"
+STAGE03_OK E:\shop\istock\AI_Server_Rack_001_STAGE03.blend E:\shop\istock\AI_Server_Rack_001_STAGE03_PREVIEW.png geometry_objects 1121 camera_unchanged True preview 1280 720
+
+Blender quit

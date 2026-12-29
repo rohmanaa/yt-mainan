@@ -322,6 +322,76 @@ async def blender_get_render_result(timeout_seconds: int = 10) -> dict[str, Any]
     return await _call_blender("blender_get_render_result", {}, timeout_seconds)
 
 
+@mcp.tool(description="Capture an actual Blender viewport screenshot in interactive mode or a rendered PNG preview in render mode.")
+async def blender_take_screenshot(
+    mode: str = "VIEWPORT",
+    filepath: str = "renders/screenshot.png",
+    engine: str = "CYCLES",
+    device: str = "CPU",
+    resolution_x: int = 1280,
+    resolution_y: int = 720,
+    samples: int = 16,
+    transparent: bool = False,
+    overwrite: bool = False,
+    timeout_seconds: int = 120,
+) -> dict[str, Any]:
+    """Save a workspace-contained viewport screenshot or camera render preview."""
+    try:
+        path, approved_root, overwrite_approved = await _project_path(
+            filepath, tool="blender_take_screenshot", overwrite=overwrite
+        )
+        arguments: dict[str, Any] = {
+            "mode": mode,
+            "filepath": str(path),
+            "engine": engine,
+            "device": device,
+            "resolution_x": resolution_x,
+            "resolution_y": resolution_y,
+            "samples": samples,
+            "transparent": transparent,
+            "overwrite_approved": overwrite_approved,
+        }
+        if approved_root:
+            arguments["_approved_root"] = approved_root
+        return await _call_blender("blender_take_screenshot", arguments, timeout_seconds)
+    except BridgeError as error:
+        return error.as_dict()
+
+
+@mcp.tool(description="Execute approved Blender Python source on Blender's main thread with a line/time budget. This is unrestricted code after approval.")
+async def blender_run_script(source: str, timeout_seconds: int = 30) -> dict[str, Any]:
+    """Run unrestricted Blender Python only after explicit dashboard approval."""
+    if _bridge is None:
+        return BridgeError("BridgeNotStarted", "The MCP bridge lifespan is not running").as_dict()
+    if not isinstance(source, str) or not source.strip() or len(source.encode("utf-8")) > 64 * 1024:
+        return BridgeError("InvalidScript", "source must contain 1 to 65536 UTF-8 bytes").as_dict()
+    if isinstance(timeout_seconds, bool) or not 1 <= timeout_seconds <= 300:
+        return BridgeError("InvalidTimeout", "timeout_seconds must be between 1 and 300").as_dict()
+    approved = not _bridge.config.require_approval_for_script
+    if not approved:
+        import hashlib
+
+        try:
+            await _bridge.approvals.request(
+                "run_script",
+                {"sha256": hashlib.sha256(source.encode("utf-8")).hexdigest(), "source_bytes": len(source.encode("utf-8"))},
+            )
+            approved = True
+        except BridgeError as error:
+            return error.as_dict()
+    return await _call_blender(
+        "blender_run_script",
+        {"source": source, "timeout_seconds": timeout_seconds, "_approval_granted": approved},
+        min(600, timeout_seconds + 5),
+    )
+
+
+@mcp.tool(description="Return bridge-captured Blender operation exceptions; this is not a full Blender console transcript.")
+async def blender_get_console_errors(clear: bool = False, timeout_seconds: int = 10) -> dict[str, Any]:
+    """Read or clear structured errors captured from add-on operations."""
+    return await _call_blender("blender_get_console_errors", {"clear": clear}, timeout_seconds)
+
+
 def main() -> None:
     mcp.run(transport="stdio")
 

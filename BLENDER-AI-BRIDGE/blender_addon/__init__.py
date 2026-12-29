@@ -14,6 +14,8 @@ import json
 import os
 import queue
 import sys
+import time
+from collections import deque
 import threading
 import time
 import tomllib
@@ -39,6 +41,7 @@ _MAX_PENDING_COMMANDS = 64
 _PUMP_INTERVAL_SECONDS = 0.05
 _client: BridgeClient | None = None
 _last_error: dict[str, str] | None = None
+_console_errors: deque[dict[str, Any]] = deque(maxlen=100)
 
 
 def project_root() -> Path:
@@ -124,6 +127,9 @@ def execute_command(command: dict[str, Any]) -> dict[str, Any]:
         "blender_get_render_result",
         "blender_save_project",
         "blender_open_project",
+        "blender_take_screenshot",
+        "blender_run_script",
+        "blender_get_console_errors",
     }:
         from .operations import dispatch_tool
 
@@ -258,6 +264,14 @@ def _pump_commands() -> float:
                 _last_error = None
             except Exception as error:
                 _last_error = {"type": type(error).__name__, "message": str(error)}
+                _console_errors.append(
+                    {
+                        "timestamp": time.time(),
+                        "tool": command.get("tool") if isinstance(command, dict) else None,
+                        "request_id": command.get("request_id") if isinstance(command, dict) else None,
+                        **_last_error,
+                    }
+                )
                 response = {
                     "request_id": command.get("request_id") if isinstance(command, dict) else None,
                     "status": "error",

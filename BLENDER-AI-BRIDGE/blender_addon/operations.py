@@ -678,6 +678,106 @@ def get_render_result(root: Path) -> dict[str, Any]:
     return {**_LAST_RENDER_RESULT, "exists": True}
 
 
+def take_screenshot(args: dict[str, Any], root: Path) -> dict[str, Any]:
+    mode = str(args.get("mode", "VIEWPORT")).upper()
+    if mode not in {"VIEWPORT", "RENDER"}:
+        raise ValueError("mode must be VIEWPORT or RENDER")
+    path = _workspace_path(root, args.get("filepath", "renders/screenshot.png"), args.get("_approved_root"))
+    if path.suffix.lower() != ".png":
+        raise ValueError("screenshot filepath must use the .png extension")
+    overwrite_approved = args.get("overwrite_approved", False)
+    if not isinstance(overwrite_approved, bool):
+        raise ValueError("overwrite approval state is invalid")
+    if path.exists() and not overwrite_approved:
+        raise ValueError("screenshot file already exists; an explicit approval is required to overwrite it")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if mode == "VIEWPORT":
+        if bpy.app.background or bpy.context.window is None:
+            raise RuntimeError("viewport screenshots require an interactive Blender window")
+        result = bpy.ops.screen.screenshot(filepath=str(path))
+        if "FINISHED" not in result:
+            raise RuntimeError("Blender viewport screenshot operator did not finish")
+    else:
+        render_args = {
+            "engine": args.get("engine", "CYCLES"),
+            "device": args.get("device", "CPU"),
+            "filepath": str(path),
+            "resolution_x": args.get("resolution_x", 1280),
+            "resolution_y": args.get("resolution_y", 720),
+            "resolution_percentage": args.get("resolution_percentage", 100),
+            "samples": args.get("samples", 16),
+            "file_format": "PNG",
+            "transparent": args.get("transparent", False),
+            "overwrite_approved": overwrite_approved,
+            "_approved_root": args.get("_approved_root"),
+        }
+        render_scene(render_args, root)
+    if not path.is_file():
+        raise RuntimeError("Blender did not create the requested screenshot")
+    image = bpy.data.images.load(str(path), check_existing=False)
+    dimensions = [int(image.size[0]), int(image.size[1])]
+    bpy.data.images.remove(image)
+    return {"filepath": str(path), "mode": mode, "width": dimensions[0], "height": dimensions[1], "bytes": path.stat().st_size}
+
+
+def _json_safe(value: Any, depth: int = 0) -> Any:
+    if depth > 8:
+        return repr(value)[:1000]
+    if value is None or isinstance(value, (str, bool, int, float)):
+        return value
+    if isinstance(value, (list, tuple)):
+        return [_json_safe(item, depth + 1) for item in value[:1000]]
+    if isinstance(value, dict):
+        return {str(key)[:200]: _json_safe(item, depth + 1) for key, item in list(value.items())[:1000]}
+    return repr(value)[:1000]
+
+
+def run_script(args: dict[str, Any]) -> dict[str, Any]:
+    source = args.get("source")
+    if not isinstance(source, str) or not source.strip() or len(source.encode("utf-8")) > 64 * 1024:
+        raise ValueError("source must contain 1 to 65536 UTF-8 bytes")
+    if args.get("_approval_granted") is not True:
+        raise PermissionError("arbitrary Blender scripts require an explicit dashboard approval")
+    timeout_seconds = args.get("timeout_seconds", 30)
+    if isinstance(timeout_seconds, bool) or not isinstance(timeout_seconds, int) or not 1 <= timeout_seconds <= 300:
+        raise ValueError("timeout_seconds must be an integer in [1, 300]")
+    filename = "<blender_ai_bridge_approved_script>"
+    code = compile(source, filename, "exec")
+    namespace: dict[str, Any] = {"__name__": "__blender_ai_bridge_script__", "bpy": bpy, "result": None}
+    deadline = time.monotonic() + timeout_seconds
+    line_events = 0
+    max_line_events = 1_000_000
+
+    def trace(frame: Any, event: str, arg: Any) -> Any:
+        nonlocal line_events
+        if frame.f_code.co_filename == filename and event == "line":
+            line_events += 1
+            if line_events > max_line_events or time.monotonic() > deadline:
+                raise TimeoutError("approved script exceeded its execution budget")
+        return trace
+
+    previous_trace = sys.gettrace()
+    started = time.monotonic()
+    try:
+        sys.settrace(trace)
+        exec(code, namespace, namespace)
+    finally:
+        sys.settrace(previous_trace)
+    return {"executed": True, "duration_ms": round((time.monotonic() - started) * 1000, 3), "line_events": line_events, "result": _json_safe(namespace.get("result"))}
+
+
+def get_console_errors(args: dict[str, Any]) -> dict[str, Any]:
+    from . import _console_errors
+
+    clear = args.get("clear", False)
+    if not isinstance(clear, bool):
+        raise ValueError("clear must be a boolean")
+    errors = list(_console_errors)
+    if clear:
+        _console_errors.clear()
+    return {"source": "Blender AI Bridge operation exceptions", "errors": errors, "count": len(errors), "cleared": clear}
+
+
 def dispatch_tool(tool: str, arguments: dict[str, Any], root: Path) -> dict[str, Any]:
     if tool == "blender_create_object":
         return create_object(arguments)
@@ -703,4 +803,10 @@ def dispatch_tool(tool: str, arguments: dict[str, Any], root: Path) -> dict[str,
         return save_project(arguments, root)
     if tool == "blender_open_project":
         return open_project(arguments, root)
+    if tool == "blender_take_screenshot":
+        return take_screenshot(arguments, root)
+    if tool == "blender_run_script":
+        return run_script(arguments)
+    if tool == "blender_get_console_errors":
+        return get_console_errors(arguments)
     raise ValueError(f"Tool is not implemented by the Blender add-on: {tool}")
