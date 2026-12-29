@@ -1,0 +1,120 @@
+{
+  "assetId": "IP001",
+  "product": "Industrial Three-phase Electric Motor",
+  "units": "meters",
+  "upAxis": "Z",
+  "shaftAxis": "local X",
+  "rootOrigin": "center of mounting-foot contact plane",
+  "status": "specification-provisional",
+  "scope": "one assembled motor, no bundle",
+  "components": [
+    {
+      "name": "IP001_MOTOR_ROOT",
+      "role": "Empty parent/root",
+      "required": true,
+      "provisional": false
+    },
+    {
+      "name": "MOTOR_HOUSING",
+      "role": "Main cast-metal body",
+      "required": true,
+      "provisional": false
+    },
+    {
+      "name": "COOLING_FINS",
+      "role": "Longitudinal cooling fins",
+      "required": true,
+      "provisional": false
+    },
+    {
+      "name": "FRONT_END_SHIELD",
+      "role": "Front cover and shaft side",
+      "required": true,
+      "provisional": false
+    },
+    {
+      "name": "REAR_END_SHIELD",
+      "role": "Rear cover",
+      "required": true,
+      "provisional": false
+    },
+    {
+      "name": "ROTOR_SHAFT",
+      "role": "Exposed shaft",
+      "required": true,
+      "provisional": false
+    },
+    {
+      "name": "SHAFT_SHOULDERS",
+      "role": "Shaft bearing and step surfaces",
+      "required": true,
+      "provisional": false
+    },
+    {
+      "name": "BEARING_CAP",
+      "role": "Front bearing cover",
+      "required": true,
+      "provisional": false
+    },
+    {
+      "name": "TERMINAL_BOX",
+      "role": "Upper terminal enclosure",
+      "required": true,
+      "provisional": false
+    },
+    {
+      "name": "TERMINAL_BOX_LID",
+      "role": "Terminal-box lid",
+      "required": true,
+      "provisional": false
+    },
+    {
+      "name": "TERMINAL_BOX_GLAND",
+      "role": "Cable entry",
+      "required": false,
+      "provisional": true
+    },
+    {
+      "name": "MOUNTING_FEET",
+      "role": "Four integrated mounting feet",
+      "required": true,
+      "provisional": false
+    },
+    {
+      "name": "MOUNTING_HOLE_BORES",
+      "role": "Mounting openings",
+      "required": true,
+      "provisional": true
+    },
+    {
+      "name": "FAN_COWL",
+      "role": "Rear fan support cover",
+      "required": true,
+      "provisional": false
+    },
+    {
+      "name": "COOLING_FAN_GRILLE",
+      "role": "Rear grille and openings",
+      "required": true,
+      "provisional": false
+    },
+    {
+      "name": "FASTENERS",
+      "role": "End-shield and terminal-box fasteners",
+      "required": true,
+      "provisional": false
+    },
+    {
+      "name": "LIFTING_EYE",
+      "role": "Lifting lug",
+      "required": false,
+      "provisional": true
+    },
+    {
+      "name": "NAMEPLATE",
+      "role": "Blank or verified nameplate",
+      "required": true,
+      "provisional": false
+    }
+  ]
+}
